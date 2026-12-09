@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --base: #080d0b;
+  --base-2: #101a15;
+  --forest: #14221a;
+  --card: #17261e;
+  --emerald: #18a66a;
+  --sage: #8dbfa3;
+  --mint: #b5e8cb;
+  --ink: #f3f7f4;
+  --muted: #a5b2aa;
+  --line: #26382d;
+}
+
+* {
+  border-color: var(--line);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--base);
+  color: var(--ink);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(24, 166, 106, 0.32);
+  color: #f3f7f4;
+}
+
+:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1180px] px-5 sm:px-8;
+  }
+
+  .display {
+    @apply font-display font-extrabold leading-[1.04] tracking-[-0.04em] text-ink;
+    font-size: clamp(2.25rem, 5vw, 4.5rem);
+  }
+
+  .h2 {
+    @apply font-display font-bold leading-[1.08] tracking-[-0.035em] text-ink;
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+
+  .h3 {
+    @apply font-display font-semibold leading-snug tracking-[-0.02em] text-ink;
+    font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  }
+
+  .lead {
+    @apply text-[1rem] leading-[1.6] text-muted sm:text-[1.0625rem];
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-line bg-white/[0.02] px-3.5 py-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-sage;
+  }
+
+  .btn {
+    @apply inline-flex min-h-[3rem] items-center justify-center gap-2 rounded-full px-6 text-[0.95rem] font-semibold transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply btn bg-emerald text-[#04170e] shadow-emerald hover:-translate-y-0.5 hover:bg-[#1cbb79];
+  }
+
+  .btn-ghost {
+    @apply btn border border-line bg-white/[0.03] text-ink hover:-translate-y-0.5 hover:border-sage/40 hover:bg-white/[0.06];
+  }
+
+  .btn-sm {
+    @apply min-h-[2.5rem] px-5 text-[0.85rem];
+  }
+
+  .card {
+    @apply rounded-3xl border border-line bg-card;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:border-sage/35 hover:bg-[#1a2c22];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-white/[0.03] px-3 py-1 text-[0.75rem] font-medium text-sage;
+  }
+
+  .section {
+    @apply relative py-16 sm:py-20 lg:py-24;
+  }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-base2 px-4 py-3 text-[1rem] text-ink placeholder:text-muted/60 transition-colors focus:border-emerald/60 focus:outline-none;
+  }
+
+  .label {
+    @apply mb-2 block text-[0.78rem] font-semibold uppercase tracking-[0.1em] text-sage;
+  }
+
+  .link-arrow {
+    @apply inline-flex items-center gap-1.5 text-[0.9rem] font-semibold text-mint transition-colors hover:text-white;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-line to-transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .panel-grid {
+    background-image:
+      linear-gradient(to right, rgba(38, 56, 45, 0.45) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(38, 56, 45, 0.45) 1px, transparent 1px);
+    background-size: 46px 46px;
+  }
+
+  .glow-emerald {
+    background: radial-gradient(closest-side, rgba(24, 166, 106, 0.28), transparent 100%);
+  }
+
+  .fade-bottom {
+    mask-image: linear-gradient(to bottom, black 62%, transparent 100%);
+  }
+
+  .surface-sheen {
+    background-image: radial-gradient(
+        120% 120% at 15% 0%,
+        rgba(24, 166, 106, 0.16),
+        transparent 55%
+      ),
+      radial-gradient(100% 100% at 100% 0%, rgba(181, 232, 203, 0.07), transparent 60%);
+  }
+
+  .pulse-soft {
+    animation: pulseSoft 2.8s ease-in-out infinite;
+  }
+}
+
+@keyframes pulseSoft {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(24, 166, 106, 0);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(24, 166, 106, 0.16);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
