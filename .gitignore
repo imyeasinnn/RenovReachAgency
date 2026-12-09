@@ -16,6 +16,10 @@ dist/
 .env.local
 .env*.local
 
+# local QA screenshots and export zips
+screenshots/
+*.zip
+
 # misc
 .DS_Store
 *.pem
