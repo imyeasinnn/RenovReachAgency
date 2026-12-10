@@ -117,7 +117,7 @@ export function FinalCta() {
       <div className="wrap relative py-16 text-center sm:py-20">
         <Reveal>
           <h2 className="h2 mx-auto max-w-xl text-balance">
-            Ready to stop losing calls?
+            Ready to Grow Your Business?
           </h2>
         </Reveal>
         <Reveal delay={0.08}>

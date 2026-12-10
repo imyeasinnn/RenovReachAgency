@@ -38,6 +38,8 @@ export function BookButton({
       data-cal-link={CAL_LINK}
       data-cal-config={CAL_CONFIG}
       onClick={(event) => {
+        // Let the header close the mobile menu (and its scroll lock) first.
+        window.dispatchEvent(new CustomEvent("renov:book"));
         if (!calFailed()) return;
         event.preventDefault();
         window.open(CAL_URL, "_blank", "noopener,noreferrer");

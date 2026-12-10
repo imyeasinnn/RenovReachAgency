@@ -30,7 +30,7 @@ export const services: Service[] = [
     navTitle: "Website Design",
     icon: "layout",
     short: "A fast site that turns visitors into quote requests.",
-    headline: "A website that books work.",
+    headline: "A website that books jobs.",
     description:
       "A fast, mobile-first site built to turn visitors into quote requests.",
     benefit: "Fast, credible, mobile-first",
@@ -77,7 +77,7 @@ export const services: Service[] = [
     navTitle: "Missed-Call Text-Back",
     icon: "phone-missed",
     short: "Automatic text back when you cannot answer.",
-    headline: "Never lose a missed call.",
+    headline: "Never lose a job to a missed call.",
     description: "An automatic text keeps the conversation alive when you cannot pick up.",
     benefit: "Missed calls answered",
     features: [

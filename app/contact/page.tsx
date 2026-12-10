@@ -26,7 +26,7 @@ export default function ContactPage() {
 
           <div className="flex h-full flex-col gap-4">
             <div className="rounded-2xl border border-line bg-base2/60 p-6">
-              <h3 className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-sage">
+              <h3 className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-muted">
                 Email
               </h3>
               <a
@@ -43,7 +43,7 @@ export default function ContactPage() {
             </div>
 
             <div className="rounded-2xl border border-line bg-base2/60 p-6">
-              <h3 className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-sage">
+              <h3 className="text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-muted">
                 Ask about
               </h3>
               <ul className="mt-2.5 grid gap-1.5 sm:grid-cols-2">

@@ -54,7 +54,13 @@ export const staggerChild: Variants = {
  * The timer stops when the element leaves the viewport, so nothing runs
  * off screen and the sequence starts again from step 1 on the next visit.
  */
-export function useCycle(count: number, ms = 2400, active = true) {
+export function useCycle(
+  count: number,
+  ms = 2400,
+  active = true,
+  paused = false,
+  speed = 1
+) {
   const reduce = useReducedMotion();
   const [step, setStep] = useState(0);
 
@@ -67,23 +73,11 @@ export function useCycle(count: number, ms = 2400, active = true) {
       setStep(0);
       return;
     }
-    const id = window.setInterval(() => setStep((s) => (s + 1) % count), ms);
+    // Paused holds the current step: it does not rewind.
+    if (paused) return;
+    const id = window.setInterval(() => setStep((s) => (s + 1) % count), ms / speed);
     return () => window.clearInterval(id);
-  }, [active, count, ms, reduce]);
-
-  return reduce ? count - 1 : step;
-}
-
-/** The one calm loop on the site: the hero visual. Runs only while visible. */
-export function useLoop(count: number, ms = 3000, active = true) {
-  const reduce = useReducedMotion();
-  const [step, setStep] = useState(0);
-
-  useEffect(() => {
-    if (reduce || !active) return;
-    const id = window.setInterval(() => setStep((s) => (s + 1) % count), ms);
-    return () => window.clearInterval(id);
-  }, [count, ms, reduce, active]);
+  }, [active, count, ms, reduce, paused, speed]);
 
   return reduce ? count - 1 : step;
 }

@@ -19,7 +19,12 @@ export const DEMO_EASE = [0.22, 1, 0.36, 1] as const;
  * - jumps to the last beat for reduced motion
  * - `cycle` goes up at each restart, so demos can fade in cleanly
  */
-export function useStory(steps: readonly number[], active: boolean) {
+export function useStory(
+  steps: readonly number[],
+  active: boolean,
+  paused = false,
+  speed = 1
+) {
   const reduce = useReducedMotion();
   const last = steps.length - 1;
   const sig = steps.join(",");
@@ -34,15 +39,17 @@ export function useStory(steps: readonly number[], active: boolean) {
       setState({ beat: 0, cycle: 0 });
       return;
     }
+    // Paused holds the current beat: it does not rewind.
+    if (paused) return;
     const id = window.setTimeout(() => {
       setState((s) =>
         s.beat >= last ? { beat: 0, cycle: s.cycle + 1 } : { beat: s.beat + 1, cycle: s.cycle }
       );
-    }, steps[state.beat] ?? 900);
+    }, (steps[state.beat] ?? 900) / speed);
     return () => window.clearTimeout(id);
     // `sig` stands in for the steps array, which demos create on each render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, state.beat, state.cycle, last, reduce, sig]);
+  }, [active, paused, speed, state.beat, state.cycle, last, reduce, sig]);
 
   return { beat: reduce ? last : state.beat, cycle: state.cycle };
 }
@@ -58,17 +65,25 @@ export function useTypewriter({
   startBeat,
   active,
   msPerChar = 55,
+  paused = false,
 }: {
   text: string;
   beat: number;
   startBeat: number;
   active: boolean;
   msPerChar?: number;
+  paused?: boolean;
 }) {
   const [n, setN] = useState(0);
 
   useEffect(() => {
-    if (!active || beat < startBeat) {
+    if (!active) {
+      setN(0);
+      return;
+    }
+    // Paused keeps the characters typed so far.
+    if (paused) return;
+    if (beat < startBeat) {
       setN(0);
       return;
     }

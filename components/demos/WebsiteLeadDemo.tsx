@@ -121,9 +121,18 @@ function Field({
   );
 }
 
-export function WebsiteLeadDemo() {
+export function WebsiteLeadDemo({
+  paused = false,
+  speed = 1,
+  scale = 1,
+}: {
+  paused?: boolean;
+  speed?: number;
+  /** Set when a parent scales this demo, so the cursor stays on target. */
+  scale?: number;
+}) {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const { beat, cycle } = useStory(STEPS, inView);
+  const { beat, cycle } = useStory(STEPS, inView, paused, speed);
   const reduce = useReducedMotion();
 
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -153,10 +162,14 @@ export function WebsiteLeadDemo() {
       const el = refs[key].current;
       if (!el) return;
       const b = el.getBoundingClientRect();
-      next[key] = { x: b.left - base.left + b.width / 2, y: b.top - base.top + b.height / 2 };
+      // Screen pixels divided by the parent scale gives layout pixels.
+      next[key] = {
+        x: (b.left - base.left + b.width / 2) / scale,
+        y: (b.top - base.top + b.height / 2) / scale,
+      };
     });
     setPos(next);
-  }, []);
+  }, [scale]);
 
   useEffect(() => {
     measure();
@@ -189,18 +202,21 @@ export function WebsiteLeadDemo() {
     beat,
     startBeat: B.typeName,
     active: inView,
+    paused,
   });
   const typedPhone = useTypewriter({
     text: LEAD.phone,
     beat,
     startBeat: B.typePhone,
     active: inView,
+    paused,
   });
   const typedMessage = useTypewriter({
     text: LEAD.message,
     beat,
     startBeat: B.typeMessage,
     active: inView,
+    paused,
   });
 
   const cursor = ((): { key: TargetKey; visible: boolean } => {
