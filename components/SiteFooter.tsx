@@ -101,13 +101,9 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-line/70">
-        <div className="wrap flex flex-col gap-3 pb-24 pt-6 text-[0.78rem] text-muted/80 sm:flex-row sm:items-center sm:justify-between lg:pb-6">
+        <div className="wrap pb-24 pt-6 text-[0.78rem] text-muted/80 lg:pb-6">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
-          </p>
-          <p className="max-w-xl text-pretty">
-            Product and dashboard views shown on this site are illustrative simulations using
-            fictional sample data, not live customer records.
           </p>
         </div>
       </div>

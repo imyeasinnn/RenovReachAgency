@@ -106,16 +106,21 @@ export const services: Service[] = [
     demo: "reviews",
   },
   {
-    slug: "quote-request-forms",
-    title: "Lead Capture & Quote Request Forms",
-    navTitle: "Quote Forms",
-    icon: "file-text",
-    short: "Forms that collect the details before you call.",
-    headline: "Better details, faster quotes.",
-    description: "Short forms that collect the job details before you pick up the phone.",
-    benefit: "Fewer back-and-forth messages",
-    features: ["Custom forms", "Validation", "Photo uploads", "CRM routing"],
-    demo: "quote",
+    slug: "all-in-one-inbox",
+    title: "All-in-One Inbox",
+    navTitle: "All-in-One Inbox",
+    icon: "inbox",
+    short: "Facebook, Instagram, texts and calls in one inbox.",
+    headline: "Every message. One inbox.",
+    description:
+      "Facebook, Instagram, text messages, and phone calls all land in one place, inside your CRM.",
+    benefit: "Every message in one place",
+    features: [
+      "Facebook & Instagram. Answer DMs without switching apps.",
+      "Texts and calls. Every text and missed call shows up too.",
+      "One customer record. Each conversation is saved in your CRM.",
+    ],
+    demo: "inbox",
   },
   {
     slug: "crm-unified-inbox",
@@ -161,39 +166,6 @@ export const planIncludes = [
   "Lead CRM",
   "One inbox",
   "Edits and support",
-];
-
-export const problems = [
-  {
-    icon: "monitor-x",
-    title: "Outdated website",
-    body: "Slow, dated pages send visitors back to search.",
-  },
-  {
-    icon: "search-x",
-    title: "Weak local visibility",
-    body: "Incomplete listings hide you from nearby customers.",
-  },
-  {
-    icon: "phone-missed",
-    title: "Missed calls",
-    body: "You are on site. The caller dials the next number.",
-  },
-  {
-    icon: "clock",
-    title: "Slow follow-up",
-    body: "A lead that waits a day is already gone.",
-  },
-  {
-    icon: "star",
-    title: "No review requests",
-    body: "Happy customers are never asked to say so.",
-  },
-  {
-    icon: "layers",
-    title: "Leads everywhere",
-    body: "Texts, forms and voicemails in five places.",
-  },
 ];
 
 export const steps = [

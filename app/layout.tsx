@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
-import { BookingProvider } from "@/components/booking/Booking";
+import { CalEmbed } from "@/components/booking/CalEmbed";
 import { StickyCta } from "@/components/StickyCta";
 import { site } from "@/lib/content";
 
@@ -89,12 +89,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <BookingProvider>
-          <SiteNav />
-          <main id="main">{children}</main>
-          <SiteFooter />
-          <StickyCta />
-        </BookingProvider>
+        <CalEmbed />
+        <SiteNav />
+        <main id="main">{children}</main>
+        <SiteFooter />
+        <StickyCta />
       </body>
     </html>
   );

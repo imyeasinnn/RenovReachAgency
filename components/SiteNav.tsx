@@ -57,10 +57,8 @@ export function SiteNav() {
 
       <header
         className={clsx(
-          "border-b transition-colors duration-300",
-          scrolled
-            ? "border-line/80 bg-[#080d0b]/85 backdrop-blur-xl"
-            : "border-transparent bg-transparent"
+          "border-b border-line/80 bg-[#080d0b]/95 backdrop-blur-xl transition-colors duration-300",
+          scrolled && "bg-[#080d0b]"
         )}
       >
         <nav className="wrap flex h-[4.4rem] items-center justify-between gap-4" aria-label="Main">
@@ -145,9 +143,7 @@ export function SiteNav() {
           </div>
 
           <div className="flex items-center gap-2.5">
-            <div className="hidden sm:block">
-              <BookButton size="sm" arrow={false} />
-            </div>
+            <BookButton size="sm" arrow={false} />
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}

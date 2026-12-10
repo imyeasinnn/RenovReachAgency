@@ -21,8 +21,9 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
   -webkit-text-size-adjust: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
@@ -33,7 +34,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 ::selection {
@@ -76,7 +77,7 @@ body {
   }
 
   .btn {
-    @apply inline-flex min-h-[3rem] items-center justify-center gap-2 rounded-full px-6 text-[0.95rem] font-semibold transition-all duration-300;
+    @apply inline-flex min-h-[3rem] items-center justify-center gap-2 rounded-full px-6 text-[0.95rem] font-semibold transition-[transform,background-color,border-color,box-shadow] duration-300;
   }
 
   .btn-primary {
@@ -96,7 +97,7 @@ body {
   }
 
   .card-hover {
-    @apply transition-all duration-300 hover:-translate-y-1 hover:border-sage/35 hover:bg-[#1a2c22];
+    @apply transition-[transform,background-color,border-color] duration-300 hover:-translate-y-1 hover:border-sage/35 hover:bg-[#1a2c22];
   }
 
   .chip {
@@ -157,19 +158,12 @@ body {
       radial-gradient(100% 100% at 100% 0%, rgba(181, 232, 203, 0.07), transparent 60%);
   }
 
-  .pulse-soft {
-    animation: pulseSoft 2.8s ease-in-out infinite;
-  }
 }
 
-@keyframes pulseSoft {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgba(24, 166, 106, 0);
-  }
-  50% {
-    box-shadow: 0 0 0 6px rgba(24, 166, 106, 0.16);
-  }
+/* Elements that animate get their own layer, so scroll stays on the compositor. */
+.reveal-layer {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -10,19 +10,22 @@ import {
   MaintenanceDemo,
   QuoteDemo,
   SeoDemo,
-  WebsiteDemo,
 } from "@/components/demos/SiteDemos";
+
+import { WebsiteLeadDemo } from "@/components/demos/WebsiteLeadDemo";
+import { InboxDemo } from "@/components/demos/InboxDemo";
 import { CrmDemo, MissedCallDemo, ReviewDemo } from "@/components/demos/MessageDemos";
 import type { Service } from "@/lib/content";
 import clsx from "clsx";
 
 const demoMap: Record<string, () => JSX.Element> = {
-  website: WebsiteDemo,
+  website: WebsiteLeadDemo,
   seo: SeoDemo,
   blog: BlogDemo,
   "missed-call": MissedCallDemo,
   reviews: ReviewDemo,
   quote: QuoteDemo,
+  inbox: InboxDemo,
   crm: CrmDemo,
   maintenance: MaintenanceDemo,
 };
@@ -52,6 +55,10 @@ const demoMeta: Record<string, { title: string; note: string }> = {
     title: "Quote request form",
     note: "Simulated form submission with fictional sample lead data.",
   },
+  inbox: {
+    title: "Unified inbox",
+    note: "Illustrative inbox with fictional sample customers. No live messages or customer data.",
+  },
   crm: {
     title: "Lead dashboard",
     note: "Interface simulation with fictional sample records, not live customer data.",
@@ -71,7 +78,7 @@ export function ServiceDemo({
   index: number;
   showFeatures?: boolean;
 }) {
-  const Demo = demoMap[service.demo] ?? WebsiteDemo;
+  const Demo = demoMap[service.demo] ?? WebsiteLeadDemo;
   const meta = demoMeta[service.demo];
   const flip = index % 2 === 1;
 

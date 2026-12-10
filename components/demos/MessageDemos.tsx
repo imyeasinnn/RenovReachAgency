@@ -1,9 +1,10 @@
 "use client";
 
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import {
   ArrowRight,
   BadgeCheck,
+  CalendarCheck,
   Bell,
   Check,
   CheckCheck,
@@ -17,6 +18,7 @@ import {
 import clsx from "clsx";
 import { useCycle, useOnScreen } from "@/components/ui/Reveal";
 import { DemoStatus } from "@/components/ui/DemoFrame";
+import { DEMO_EASE, DemoFade, DemoHead, ResultLine, useStory } from "@/components/demos/demoKit";
 
 function PhoneShell({ children, label }: { children: React.ReactNode; label: string }) {
   return (
@@ -386,130 +388,142 @@ export function ReviewDemo() {
   );
 }
 
-const pipeline = [
+/* ------------------------------------------------------------------ */
+/* CRM pipeline                                                        */
+/* ------------------------------------------------------------------ */
+
+const CRM_STEPS = [
+  1000, // 0 empty pipeline
+  1100, // 1 website lead
+  1100, // 2 call lead
+  1100, // 3 review lead
+  1200, // 4 first lead contacted
+  1200, // 5 first lead booked
+  1000, // 6 second lead contacted
+  2200, // 7 result
+] as const;
+
+const P = { web: 1, call: 2, review: 3, contacted: 4, booked: 5, contacted2: 6, result: 7 };
+
+const LEADS = [
+  { id: "web", job: "Kitchen remodel", source: "Website", arrive: P.web },
+  { id: "call", job: "Leak repair", source: "Missed call", arrive: P.call },
+  { id: "review", job: "AC tune-up", source: "Review", arrive: P.review },
+] as const;
+
+const COLUMNS = [
   { key: "new", label: "New" },
   { key: "contacted", label: "Contacted" },
   { key: "booked", label: "Booked" },
-];
-
-const crmLeads = [
-  { name: "Sample — plumbing", job: "Leak repair", value: "$420" },
-  { name: "Sample — roofing", job: "Storm inspection", value: "$1,150" },
-  { name: "Sample — HVAC", job: "AC tune-up", value: "$260" },
-];
+] as const;
 
 export function CrmDemo() {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const step = useCycle(4, 2500, inView);
+  const { beat, cycle } = useStory(CRM_STEPS, inView);
 
-  const stats = [
-    { label: "New leads", value: 3, icon: Inbox },
-    { label: "Contacted", value: 5, icon: MessageSquare },
-    { label: "Follow-up", value: 2, icon: Bell },
-    { label: "Booked", value: 4, icon: BadgeCheck },
-  ];
+  const stageOf = (id: string) => {
+    if (id === "web") return beat >= P.booked ? "booked" : beat >= P.contacted ? "contacted" : "new";
+    if (id === "call") return beat >= P.contacted2 ? "contacted" : "new";
+    return "new";
+  };
+
+  const activeLabel = beat >= P.booked ? 2 : beat >= P.contacted ? 1 : 0;
 
   return (
-    <div ref={ref} className="space-y-3">
-      <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        {stats.map((s) => (
-          <div key={s.label} className="rounded-xl border border-line bg-[#0d1712] p-2.5">
-            <s.icon size={13} className="text-sage" />
-            <p className="mt-1.5 font-display text-[1.1rem] font-bold leading-none text-ink">
-              {s.value}
-            </p>
-            <p className="mt-1 text-[0.55rem] uppercase tracking-[0.08em] text-muted">
-              {s.label}
-            </p>
-          </div>
-        ))}
-      </div>
+    <div ref={ref}>
+      <DemoFade cycle={cycle}>
+        <DemoHead
+          title="Every lead tracked. Nothing lost."
+          labels={["Leads arrive from every channel", "You work each lead", "Jobs get booked"]}
+          activeLabel={activeLabel}
+        />
 
-      <div className="grid grid-cols-3 gap-2">
-        {pipeline.map((col, i) => {
-          const lead = crmLeads[i];
-          const isCurrent = step === i;
-          const reached = step >= i;
-          return (
-            <div
-              key={col.key}
-              className="min-h-[7.5rem] rounded-xl border border-line bg-white/[0.02] p-2"
-            >
-              <div className="flex items-center justify-between px-0.5">
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-1.5 rounded-xl border border-line bg-white/[0.02] px-2.5 py-1.5">
+            <span className="flex items-center gap-1.5 text-[0.55rem] uppercase tracking-[0.1em] text-sage">
+              <Inbox size={10} /> One pipeline
+            </span>
+            <span className="flex items-center gap-1.5">
+              {LEADS.map((lead) => (
                 <span
+                  key={lead.id}
                   className={clsx(
-                    "text-[0.55rem] font-semibold uppercase tracking-[0.1em]",
-                    reached ? "text-sage" : "text-muted/70"
+                    "rounded-full px-1.5 py-0.5 text-[0.48rem] font-semibold transition-colors duration-300",
+                    beat >= lead.arrive
+                      ? "bg-emerald/15 text-mint"
+                      : "bg-white/[0.04] text-muted/50"
                   )}
                 >
-                  {col.label}
+                  {lead.source}
                 </span>
-                <span className="text-[0.5rem] text-muted/60">{["3", "2", "1"][i]}</span>
-              </div>
-              <div className="mt-2">
-                <motion.div
-                  key={`lead-${col.key}`}
-                  animate={{
-                    borderColor: isCurrent ? "rgba(24,166,106,0.5)" : "rgba(38,56,45,1)",
-                    backgroundColor: isCurrent
-                      ? "rgba(24,166,106,0.10)"
-                      : "rgba(13,23,18,1)",
-                    y: isCurrent ? -2 : 0,
-                  }}
-                  transition={{ duration: 0.45, ease: [0.16, 0.8, 0.3, 1] }}
-                  className="rounded-lg border p-2"
-                >
-                  <p className="text-[0.56rem] font-semibold leading-tight text-ink">
-                    {lead.name}
-                  </p>
-                  <p className="mt-0.5 text-[0.5rem] text-muted">{lead.job}</p>
-                  <p className="mt-1 text-[0.52rem] font-semibold text-mint">{lead.value}</p>
-                  {isCurrent && (
-                    <motion.span
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      className="mt-1 inline-block rounded-full bg-emerald/20 px-1.5 py-0.5 text-[0.42rem] font-semibold uppercase tracking-[0.06em] text-mint"
-                    >
-                      Current stage
-                    </motion.span>
-                  )}
-                </motion.div>
-              </div>
-            </div>
-          );
-        })}
-      </div>
+              ))}
+            </span>
+          </div>
 
-      <div className="rounded-xl border border-line bg-[#0d1712] p-3">
-        <div className="flex items-center justify-between">
-          <p className="text-[0.55rem] uppercase tracking-[0.12em] text-sage">
-            Recent conversations
-          </p>
-          <span className="text-[0.5rem] text-muted">All channels</span>
+          <LayoutGroup>
+            <div className="grid grid-cols-3 gap-2">
+              {COLUMNS.map((col) => {
+                const cards = LEADS.filter(
+                  (lead) => beat >= lead.arrive && stageOf(lead.id) === col.key
+                );
+                return (
+                  <div
+                    key={col.key}
+                    className="min-h-[9rem] rounded-xl border border-line bg-white/[0.02] p-1.5"
+                  >
+                    <div className="flex items-center justify-between px-0.5">
+                      <span className="text-[0.52rem] font-semibold uppercase tracking-[0.1em] text-sage">
+                        {col.label}
+                      </span>
+                      <span className="text-[0.5rem] text-muted/60">{cards.length}</span>
+                    </div>
+                    <div className="mt-1.5 space-y-1.5">
+                      {cards.map((lead) => (
+                        <motion.div
+                          key={lead.id}
+                          layoutId={`lead-${lead.id}`}
+                          transition={{ duration: 0.55, ease: DEMO_EASE }}
+                          className={clsx(
+                            "rounded-lg border p-1.5",
+                            col.key === "booked"
+                              ? "border-emerald/50 bg-emerald/[0.09]"
+                              : col.key === "contacted"
+                                ? "border-emerald/25 bg-emerald/[0.04]"
+                                : "border-line bg-[#0d1712]"
+                          )}
+                        >
+                          <p className="text-[0.55rem] font-semibold leading-tight text-ink">
+                            {lead.job}
+                          </p>
+                          <p className="mt-0.5 text-[0.48rem] leading-tight text-muted">
+                            {lead.source}
+                          </p>
+                          {col.key === "booked" ? (
+                            <p className="mt-1 flex items-center gap-0.5 text-[0.45rem] font-semibold text-mint">
+                              <CalendarCheck size={8} /> Today
+                            </p>
+                          ) : null}
+                        </motion.div>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </LayoutGroup>
+
+          <div className="flex items-center justify-between gap-2 rounded-xl border border-line bg-[#0d1712] px-2.5 py-1.5">
+            <span className="text-[0.55rem] uppercase tracking-[0.1em] text-sage">
+              Booked this week
+            </span>
+            <span className="text-[0.85rem] font-bold text-ink">{beat >= P.booked ? 1 : 0}</span>
+          </div>
+
+          <ResultLine show={beat >= P.result}>
+            <BadgeCheck size={12} /> Three leads in. None lost.
+          </ResultLine>
         </div>
-        <div className="mt-2 space-y-1.5">
-          {[
-            { channel: "SMS", text: "Can you come out Thursday morning?", tag: "Follow-up" },
-            { channel: "Website", text: "Quote request · bathroom remodel", tag: "New" },
-            { channel: "Call", text: "Voicemail · 0:24 · sample caller", tag: "Logged" },
-          ].map((row, i) => (
-            <motion.div
-              key={row.text}
-              initial={{ opacity: 0, x: -6 }}
-              animate={{ opacity: step >= 1 + (i % 2) ? 1 : 0.35, x: 0 }}
-              className="flex items-center gap-2 rounded-lg border border-line/70 bg-white/[0.02] px-2 py-1.5"
-            >
-              <span className="rounded bg-white/[0.06] px-1.5 py-0.5 text-[0.48rem] font-semibold uppercase text-sage">
-                {row.channel}
-              </span>
-              <p className="flex-1 truncate text-[0.56rem] text-muted">{row.text}</p>
-              <span className="rounded-full bg-emerald/12 px-1.5 py-0.5 text-[0.46rem] font-semibold text-mint">
-                {row.tag}
-              </span>
-            </motion.div>
-          ))}
-        </div>
-      </div>
+      </DemoFade>
     </div>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
@@ -11,7 +12,6 @@ import {
   Globe,
   Image as ImageIcon,
   MapPin,
-  MousePointer2,
   Search,
   Sparkles,
   Star,
@@ -22,213 +22,51 @@ import {
 import clsx from "clsx";
 import { useCycle, useOnScreen } from "@/components/ui/Reveal";
 import { DemoStatus } from "@/components/ui/DemoFrame";
-
-export function WebsiteDemo() {
-  const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const step = useCycle(4, 2200, inView);
-
-  return (
-    <div ref={ref} className="relative">
-      <div className="overflow-hidden rounded-2xl border border-line bg-[#0d1712]">
-        <div className="flex items-center gap-2 border-b border-line/80 bg-[#0a120e] px-3 py-2">
-          <span className="flex gap-1">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#33513f]" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[#33513f]" />
-            <span className="h-1.5 w-1.5 rounded-full bg-[#33513f]" />
-          </span>
-          <div className="mx-auto flex w-full max-w-[16rem] items-center gap-1.5 rounded-md border border-line/80 bg-white/[0.03] px-2 py-1">
-            <Globe size={9} className="text-sage" />
-            <span className="text-[0.55rem] text-muted">yourbusiness.com</span>
-          </div>
-        </div>
-
-        <div className="relative overflow-hidden">
-          <div className="space-y-2.5 p-3.5 sm:p-4">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-1.5">
-                <span className="h-4 w-4 rounded bg-emerald/80" />
-                <span className="h-1.5 w-10 rounded bg-white/20" />
-              </div>
-              <div className="hidden gap-2 sm:flex">
-                {[0, 1, 2].map((i) => (
-                  <span key={i} className="h-1.5 w-6 rounded bg-white/10" />
-                ))}
-              </div>
-              <motion.span
-                animate={{ scale: step === 2 ? [1, 1.06, 1] : 1 }}
-                className="rounded-full bg-emerald px-2 py-1 text-[0.5rem] font-bold text-[#04170e]"
-              >
-                Get a quote
-              </motion.span>
-            </div>
-
-            <div className="grid gap-3 sm:grid-cols-[1.15fr_0.85fr]">
-              <div className="space-y-2 pt-1">
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: step >= 0 ? 1 : 0, y: 0 }}
-                  transition={{ duration: 0.5 }}
-                >
-                  <span className="inline-block rounded-full border border-line px-1.5 py-0.5 text-[0.42rem] uppercase tracking-[0.1em] text-sage">
-                    Local service experts
-                  </span>
-                  <p className="mt-1.5 font-display text-[0.92rem] font-extrabold leading-tight text-ink sm:text-[1.1rem]">
-                    Reliable work, done right the first time.
-                  </p>
-                  <p className="mt-1 text-[0.5rem] leading-snug text-muted">
-                    Serving local homeowners with clear pricing, tidy job sites and a team that
-                    answers when you need them.
-                  </p>
-                </motion.div>
-                <div className="flex gap-1.5 pt-0.5">
-                  <span className="rounded-full bg-emerald px-2 py-1 text-[0.46rem] font-bold text-[#04170e]">
-                    Request a quote
-                  </span>
-                  <span className="rounded-full border border-line px-2 py-1 text-[0.46rem] font-medium text-ink">
-                    Call now
-                  </span>
-                </div>
-                <div className="grid grid-cols-3 gap-1.5 pt-1">
-                  {["Upfront pricing", "Licensed team", "Local reviews"].map((t, i) => (
-                    <motion.div
-                      key={t}
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: step >= 1 ? 1 : 0.25 }}
-                      transition={{ delay: i * 0.1 }}
-                      className="rounded-md border border-line/70 bg-white/[0.02] p-1.5"
-                    >
-                      <Check size={9} className="text-emerald" />
-                      <p className="mt-1 text-[0.42rem] leading-tight text-muted">{t}</p>
-                    </motion.div>
-                  ))}
-                </div>
-              </div>
-
-              <motion.div
-                initial={{ opacity: 0, scale: 0.96 }}
-                animate={{ opacity: step >= 0 ? 1 : 0, scale: 1 }}
-                transition={{ duration: 0.6, delay: 0.1 }}
-                className="relative min-h-[6.5rem] overflow-hidden rounded-lg border border-line bg-[linear-gradient(150deg,#1c3b2b,#0d1712)]"
-              >
-                <div className="absolute inset-0 panel-grid opacity-30" />
-                <div className="absolute bottom-2 left-2 right-2 rounded-md border border-line bg-[#0a120e]/85 p-2 backdrop-blur">
-                  <div className="flex items-center gap-1.5">
-                    <BadgeCheck size={10} className="text-emerald" />
-                    <span className="text-[0.45rem] font-semibold text-ink">
-                      Serving your area
-                    </span>
-                  </div>
-                  <div className="mt-1 h-1 w-3/4 rounded bg-white/10" />
-                </div>
-              </motion.div>
-            </div>
-
-            <div className="grid grid-cols-3 gap-1.5 border-t border-line/70 pt-2.5">
-              {["Repairs", "Installations", "Maintenance"].map((s, i) => (
-                <motion.div
-                  key={s}
-                  initial={{ opacity: 0, y: 6 }}
-                  animate={{ opacity: step >= 1 ? 1 : 0.3, y: 0 }}
-                  transition={{ delay: i * 0.12 }}
-                  className="rounded-md border border-line/60 bg-white/[0.02] p-1.5"
-                >
-                  <Wrench size={9} className="text-sage" />
-                  <p className="mt-1 text-[0.44rem] font-semibold text-ink">{s}</p>
-                  <div className="mt-1 h-0.5 w-full rounded bg-white/10" />
-                </motion.div>
-              ))}
-            </div>
-          </div>
-
-          <AnimatePresence>
-            {step >= 3 && (
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: 12 }}
-                transition={{ duration: 0.4 }}
-                className="absolute inset-x-3 bottom-3 rounded-xl border border-emerald/35 bg-[#0b1510]/95 p-3 shadow-panel backdrop-blur sm:inset-x-auto sm:right-3 sm:w-[62%]"
-              >
-                <p className="flex items-center gap-1.5 text-[0.55rem] font-semibold uppercase tracking-[0.1em] text-mint">
-                  <FileText size={10} /> Quote request
-                </p>
-                <div className="mt-2 space-y-1.5">
-                  <div className="rounded border border-line bg-white/[0.03] px-2 py-1 text-[0.5rem] text-muted">
-                    Name · Sample customer
-                  </div>
-                  <div className="rounded border border-line bg-white/[0.03] px-2 py-1 text-[0.5rem] text-muted">
-                    Service · Water heater replacement
-                  </div>
-                  <div className="flex items-center justify-between rounded bg-emerald px-2 py-1 text-[0.5rem] font-bold text-[#04170e]">
-                    Send request <ArrowRight size={9} />
-                  </div>
-                </div>
-                <p className="mt-1.5 text-[0.42rem] text-muted/70">
-                  Mobile-first, click-to-call, no app required
-                </p>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </div>
-
-      <motion.div
-        initial={{ opacity: 0, y: 18 }}
-        animate={{ opacity: step >= 2 ? 1 : 0, y: step >= 2 ? 0 : 18 }}
-        transition={{ duration: 0.5 }}
-        className="absolute -bottom-6 right-1 hidden w-[7.5rem] rounded-[1.1rem] border border-line bg-[#0a120e] p-1.5 shadow-panel sm:block"
-      >
-        <div className="rounded-[0.75rem] border border-line/70 bg-[#0d1712] p-2">
-          <div className="mx-auto mb-1.5 h-0.5 w-6 rounded bg-white/15" />
-          <div className="h-3 w-3 rounded bg-emerald/80" />
-          <div className="mt-1.5 space-y-1">
-            <div className="h-1 w-full rounded bg-white/20" />
-            <div className="h-1 w-3/4 rounded bg-white/10" />
-          </div>
-          <div className="mt-2 rounded bg-emerald py-0.5 text-center text-[0.36rem] font-bold text-[#04170e]">
-            Get a quote
-          </div>
-          <div className="mt-1.5 grid grid-cols-2 gap-1">
-            <div className="h-4 rounded bg-white/5" />
-            <div className="h-4 rounded bg-white/5" />
-          </div>
-        </div>
-      </motion.div>
-
-      <motion.div
-        animate={{
-          x: step === 2 ? 120 : step >= 3 ? 150 : 20,
-          y: step === 2 ? 78 : step >= 3 ? 92 : 30,
-          opacity: step >= 1 && step <= 3 ? 1 : 0,
-        }}
-        transition={{ duration: 0.9, ease: [0.16, 0.8, 0.3, 1] }}
-        className="pointer-events-none absolute left-0 top-0 hidden text-mint sm:block"
-      >
-        <MousePointer2 size={15} fill="currentColor" />
-      </motion.div>
-    </div>
-  );
-}
+import { useStory } from "@/components/demos/demoKit";
 
 export function SeoDemo() {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const step = useCycle(4, 2400, inView);
+  const { beat: step, cycle } = useStory([2600, 1000, 2600, 2600], inView);
   const query = "emergency plumber near me";
+  const [typed, setTyped] = useState(0);
+
+  // One reset per loop, then one character at a time. No overlapping timers.
+  useEffect(() => {
+    setTyped(0);
+  }, [cycle]);
+
+  useEffect(() => {
+    if (!inView) {
+      setTyped(0);
+      return;
+    }
+    if (step > 1) {
+      setTyped(query.length);
+      return;
+    }
+    if (typed >= query.length) return;
+    const prev = query[typed - 1] ?? "";
+    const delay = 45 + (prev === " " ? 30 : 0) + Math.random() * 20;
+    const id = window.setTimeout(() => setTyped((v) => v + 1), delay);
+    return () => window.clearTimeout(id);
+  }, [inView, step, typed]);
+
+  const done = typed >= query.length;
 
   return (
     <div ref={ref} className="space-y-3">
       <div className="flex items-center gap-2 rounded-full border border-line bg-white/[0.04] px-3 py-2">
         <Search size={13} className="shrink-0 text-sage" />
         <span className="text-[0.72rem] text-ink">
-          {query.slice(0, Math.min(query.length, step === 0 ? 8 : query.length))}
-          {step === 0 && <span className="ml-0.5 inline-block h-3 w-px bg-mint" />}
+          {query.slice(0, typed)}
+          {!done && <span className="ml-0.5 inline-block h-3 w-px animate-pulse bg-mint" />}
         </span>
         <span className="ml-auto hidden rounded border border-line px-1 py-0.5 text-[0.45rem] text-muted sm:block">
           Enter
         </span>
       </div>
 
-      {step < 1 ? (
+      {step < 1 || !done ? (
         <div className="space-y-2 py-4">
           {[0, 1, 2].map((i) => (
             <div key={i} className="space-y-1.5 rounded-lg border border-line/50 p-2.5">
