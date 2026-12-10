@@ -31,7 +31,7 @@ export function Reveal({
       className={className}
       initial={reduce ? false : { opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-60px" }}
+      viewport={{ once: true, amount: "some" }}
       transition={{ duration: DURATION, delay: Math.min(delay, 0.4), ease: EASE }}
     >
       {children}
@@ -50,39 +50,52 @@ export const staggerChild: Variants = {
 };
 
 /**
- * Plays a step sequence once when the element scrolls into view, then rests on
- * the last step. No infinite decorative loops.
+ * Plays a step sequence while the element is on screen, then loops.
+ * The timer stops when the element leaves the viewport, so nothing runs
+ * off screen and the sequence starts again from step 1 on the next visit.
  */
 export function useCycle(count: number, ms = 2400, active = true) {
   const reduce = useReducedMotion();
   const [step, setStep] = useState(0);
 
   useEffect(() => {
-    if (!active || reduce || step >= count - 1) return;
-    const id = window.setTimeout(() => setStep((s) => Math.min(s + 1, count - 1)), ms);
-    return () => window.clearTimeout(id);
-  }, [active, count, ms, reduce, step]);
-
-  return step;
-}
-
-/** The one calm loop on the site: the hero visual. */
-export function useLoop(count: number, ms = 3000) {
-  const reduce = useReducedMotion();
-  const [step, setStep] = useState(0);
-
-  useEffect(() => {
-    if (reduce) return;
+    if (reduce) {
+      setStep(count - 1);
+      return;
+    }
+    if (!active) {
+      setStep(0);
+      return;
+    }
     const id = window.setInterval(() => setStep((s) => (s + 1) % count), ms);
     return () => window.clearInterval(id);
-  }, [count, ms, reduce]);
+  }, [active, count, ms, reduce]);
 
   return reduce ? count - 1 : step;
 }
 
-export function useOnScreen<T extends HTMLElement>(margin = "-60px") {
+/** The one calm loop on the site: the hero visual. Runs only while visible. */
+export function useLoop(count: number, ms = 3000, active = true) {
+  const reduce = useReducedMotion();
+  const [step, setStep] = useState(0);
+
+  useEffect(() => {
+    if (reduce || !active) return;
+    const id = window.setInterval(() => setStep((s) => (s + 1) % count), ms);
+    return () => window.clearInterval(id);
+  }, [count, ms, reduce, active]);
+
+  return reduce ? count - 1 : step;
+}
+
+/**
+ * True as soon as any part of the element is on screen.
+ * A fraction threshold never fires for a block taller than a short viewport,
+ * which left the demos frozen at step 1 on small screens.
+ */
+export function useOnScreen<T extends HTMLElement>(amount: number | "some" | "all" = "some") {
   const ref = useRef<T | null>(null);
-  const inView = useInView(ref, { margin: margin as never, amount: 0.25 });
+  const inView = useInView(ref, { amount });
   return { ref, inView };
 }
 

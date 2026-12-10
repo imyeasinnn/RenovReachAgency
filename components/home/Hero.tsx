@@ -4,13 +4,14 @@ import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDown, CalendarCheck, Check, MessageSquare, PhoneMissed } from "lucide-react";
 import clsx from "clsx";
 import { BookButton } from "@/components/booking/Booking";
-import { useLoop } from "@/components/ui/Reveal";
+import { useLoop, useOnScreen } from "@/components/ui/Reveal";
 
 const labels = ["Phone rings", "Auto-text replies", "Job booked"];
 
 export function Hero() {
   const reduce = useReducedMotion();
-  const step = useLoop(3, 3000);
+  const { ref: visualRef, inView } = useOnScreen<HTMLDivElement>();
+  const step = useLoop(3, 3000, inView);
 
   return (
     <section className="relative overflow-hidden pb-12 pt-8 sm:pb-20 sm:pt-12">
@@ -80,6 +81,7 @@ export function Hero() {
 
         {/* The offer, at a glance: rings, replies, booked. */}
         <motion.div
+          ref={visualRef}
           initial={reduce ? false : { opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
@@ -116,20 +118,21 @@ export function Hero() {
                 const done = step > i;
                 return (
                   <li key={item.title} className="relative">
-                    <div
-                      className={clsx(
-                        "flex items-start gap-3 rounded-2xl border p-3 transition-colors duration-500",
-                        active
-                          ? "border-emerald/45 bg-emerald/[0.09]"
-                          : "border-line bg-white/[0.02]"
-                      )}
-                    >
+                    <div className="relative flex items-start gap-3 overflow-hidden rounded-2xl border border-line bg-white/[0.02] p-3">
+                      {/* Highlight is an opacity fade on a fixed layer: no layout, no repaint of text. */}
+                      <span
+                        aria-hidden
+                        className={clsx(
+                          "pointer-events-none absolute inset-0 rounded-2xl border border-emerald/45 bg-emerald/[0.09] transition-opacity duration-500 ease-out",
+                          active ? "opacity-100" : "opacity-0"
+                        )}
+                      />
                       <span
                         className={clsx(
-                          "mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl border transition-colors duration-500",
+                          "relative mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl border transition-transform duration-500 ease-out",
                           active || done
-                            ? "border-emerald/40 bg-emerald/15 text-mint"
-                            : "border-line bg-white/[0.03] text-sage"
+                            ? "scale-105 border-emerald/40 bg-emerald/15 text-mint"
+                            : "scale-100 border-line bg-white/[0.03] text-sage"
                         )}
                       >
                         {done ? <Check size={16} strokeWidth={3} /> : <item.icon size={16} />}

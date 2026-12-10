@@ -2,8 +2,6 @@ import { Hero } from "@/components/home/Hero";
 import {
   FinalCta,
   HowItWorks,
-  Problems,
-  ServicesOverview,
   StatsStrip,
   ValueProp,
 } from "@/components/home/Sections";
@@ -19,8 +17,6 @@ export default function HomePage() {
       <Hero />
       <StatsStrip />
       <ValueProp />
-      <Problems />
-      <ServicesOverview />
 
       <div className="border-t border-line/60 bg-base2/30">
         <div className="wrap pt-14 text-center sm:pt-16">

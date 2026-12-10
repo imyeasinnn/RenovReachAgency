@@ -3,7 +3,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { Reveal, SectionHeading } from "@/components/ui/Reveal";
 import { Icon } from "@/components/ui/Icon";
 import { BookButton } from "@/components/booking/Booking";
-import { problems, services, steps } from "@/lib/content";
+import { steps } from "@/lib/content";
 import clsx from "clsx";
 
 export function ValueProp() {
@@ -60,84 +60,6 @@ export function ValueProp() {
               </Reveal>
             ))}
           </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export function Problems() {
-  return (
-    <section className="section border-y border-line/60 bg-base2/60">
-      <div className="wrap">
-        <SectionHeading
-          align="center"
-          eyebrow="Where leads leak"
-          title="Six quiet ways to lose jobs."
-          className="max-w-3xl"
-        />
-
-        <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {problems.map((p, i) => (
-            <Reveal key={p.title} delay={(i % 3) * 0.08}>
-              <div className="group h-full rounded-2xl border border-line bg-card/60 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-sage/35 hover:bg-[#1a2c22]">
-                <div className="flex items-start justify-between">
-                  <span className="grid h-9 w-9 place-items-center rounded-lg border border-line bg-white/[0.03] text-sage transition-colors group-hover:text-emerald">
-                    <Icon name={p.icon} size={16} />
-                  </span>
-                  <span className="text-[0.66rem] font-semibold tracking-[0.14em] text-line">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                </div>
-                <h3 className="mt-4 text-[1rem] font-semibold text-ink">{p.title}</h3>
-                <p className="mt-1 text-[0.92rem] leading-[1.6] text-muted">{p.body}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-export function ServicesOverview() {
-  return (
-    <section id="services" className="section scroll-mt-24">
-      <div className="wrap">
-        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-          <SectionHeading
-            eyebrow="What we do"
-            title="Eight services. One plan."
-            className="max-w-xl"
-          />
-          <Reveal delay={0.1}>
-            <BookButton variant="ghost" size="sm" />
-          </Reveal>
-        </div>
-
-        <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {services.map((s, i) => (
-            <Reveal key={s.slug} delay={(i % 4) * 0.08}>
-              <Link
-                href={`/services#${s.slug}`}
-                className="group flex h-full flex-col rounded-2xl border border-line bg-card/70 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-sage/35 hover:bg-[#1a2c22]"
-              >
-                <span className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-emerald/10 text-emerald">
-                  <Icon name={s.icon} size={17} />
-                </span>
-                <h3 className="mt-4 text-[1rem] font-semibold leading-snug text-ink">
-                  {s.navTitle}
-                </h3>
-                <p className="mt-1.5 flex-1 text-[0.92rem] leading-[1.6] text-muted">
-                  {s.short}
-                </p>
-                <ArrowRight
-                  size={14}
-                  className="mt-4 text-sage transition-transform duration-300 group-hover:translate-x-1"
-                />
-              </Link>
-            </Reveal>
-          ))}
         </div>
       </div>
     </section>
