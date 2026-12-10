@@ -34,7 +34,18 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: clip;
+}
+
+/*
+ * Cal.com popup host. Cal appends it to the end of the body, where it sits at
+ * the bottom of the document. Pinning it to the viewport keeps the fixed popup
+ * on screen on mobile, whatever the page scroll or the browser bars do.
+ */
+cal-modal-box {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  z-index: 2147483647;
 }
 
 ::selection {

@@ -24,7 +24,7 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <h3 className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-sage">
+          <h3 className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-muted">
             Services
           </h3>
           <ul className="mt-4 space-y-2.5">
@@ -43,7 +43,7 @@ export function SiteFooter() {
 
         <div className="grid grid-cols-2 gap-8">
           <div>
-            <h3 className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-sage">
+            <h3 className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-muted">
               Company
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -67,7 +67,7 @@ export function SiteFooter() {
             </ul>
           </div>
           <div>
-            <h3 className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-sage">
+            <h3 className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-muted">
               Legal
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -101,7 +101,7 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-line/70">
-        <div className="wrap pb-24 pt-6 text-[0.78rem] text-muted/80 lg:pb-6">
+        <div className="wrap pb-6 pt-6 text-[0.78rem] text-muted/80">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>

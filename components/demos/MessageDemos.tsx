@@ -79,9 +79,9 @@ function Bubble({
   );
 }
 
-export function MissedCallDemo() {
+export function MissedCallDemo({ paused = false, speed = 1 }: { paused?: boolean; speed?: number }) {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const step = useCycle(5, 2600, inView);
+  const step = useCycle(5, 2600, inView, paused, speed);
 
   return (
     <div ref={ref} className="grid items-start gap-4 sm:grid-cols-[1.05fr_0.95fr]">
@@ -248,9 +248,9 @@ export function MissedCallDemo() {
   );
 }
 
-export function ReviewDemo() {
+export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; speed?: number }) {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const step = useCycle(4, 2300, inView);
+  const step = useCycle(4, 2300, inView, paused, speed);
   const stages = ["Job completed", "Request sent", "Link opened", "Feedback left"];
 
   return (
@@ -417,9 +417,9 @@ const COLUMNS = [
   { key: "booked", label: "Booked" },
 ] as const;
 
-export function CrmDemo() {
+export function CrmDemo({ paused = false, speed = 1 }: { paused?: boolean; speed?: number }) {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const { beat, cycle } = useStory(CRM_STEPS, inView);
+  const { beat, cycle } = useStory(CRM_STEPS, inView, paused, speed);
 
   const stageOf = (id: string) => {
     if (id === "web") return beat >= P.booked ? "booked" : beat >= P.contacted ? "contacted" : "new";

@@ -18,7 +18,7 @@ import { CrmDemo, MissedCallDemo, ReviewDemo } from "@/components/demos/MessageD
 import type { Service } from "@/lib/content";
 import clsx from "clsx";
 
-const demoMap: Record<string, () => JSX.Element> = {
+const demoMap: Record<string, (props: { paused?: boolean; speed?: number }) => JSX.Element> = {
   website: WebsiteLeadDemo,
   seo: SeoDemo,
   blog: BlogDemo,

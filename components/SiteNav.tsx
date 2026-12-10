@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import { Logo } from "@/components/ui/Icon";
@@ -24,6 +24,8 @@ export function SiteNav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [menuTop, setMenuTop] = useState(0);
+  const headerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -37,16 +39,71 @@ export function SiteNav() {
     setServicesOpen(false);
   }, [pathname]);
 
+  // Lock the page on the root element: the body lock broke the sticky header
+  // and moved the scroll position. This keeps both, so the menu opens in view.
   useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
+    if (!open) return;
+    const root = document.documentElement;
+    const previous = root.style.overflow;
+    root.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "";
+      root.style.overflow = previous;
     };
   }, [open]);
 
+  // The panel is fixed to the viewport, directly under the sticky header.
+  useEffect(() => {
+    if (!open) return;
+    const measure = () => {
+      const el = headerRef.current;
+      if (el) setMenuTop(Math.round(el.getBoundingClientRect().bottom));
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, [open]);
+
+  // A closed menu never keeps its Services list open.
+  useEffect(() => {
+    if (!open) setServicesOpen(false);
+  }, [open]);
+
+  // The booking popup must never open on top of a locked page.
+  useEffect(() => {
+    const onBook = () => {
+      setOpen(false);
+      setServicesOpen(false);
+    };
+    window.addEventListener("renov:book", onBook);
+    return () => window.removeEventListener("renov:book", onBook);
+  }, []);
+
+  // Escape closes the menu.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const closeMenu = () => {
+    setOpen(false);
+    setServicesOpen(false);
+  };
+
   return (
     <div className="sticky top-0 z-50">
-      <div className="border-b border-line/60 bg-[#060b09]">
+      {open ? (
+        <div
+          aria-hidden
+          onClick={closeMenu}
+          className="fixed inset-0 z-0 bg-black/50 lg:hidden"
+        />
+      ) : null}
+
+      <div className="relative z-10 border-b border-line/60 bg-[#060b09]">
         <div className="wrap flex items-center justify-center gap-2 py-2 text-center">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald" />
           <p className="text-[0.74rem] font-medium tracking-[0.02em] text-muted">
@@ -56,8 +113,9 @@ export function SiteNav() {
       </div>
 
       <header
+        ref={headerRef}
         className={clsx(
-          "border-b border-line/80 bg-[#080d0b]/95 backdrop-blur-xl transition-colors duration-300",
+          "relative z-10 border-b border-line/80 bg-[#080d0b]/95 backdrop-blur-xl transition-colors duration-300",
           scrolled && "bg-[#080d0b]"
         )}
       >
@@ -150,58 +208,108 @@ export function SiteNav() {
               className="grid h-10 w-10 place-items-center rounded-xl border border-line bg-white/[0.03] text-ink lg:hidden"
               aria-label={open ? "Close menu" : "Open menu"}
               aria-expanded={open}
+              aria-controls="mobile-menu"
             >
               {open ? <X size={18} /> : <Menu size={18} />}
             </button>
           </div>
         </nav>
-
-        <AnimatePresence>
-          {open && (
-            <motion.div
-              initial={{ height: 0, opacity: 0 }}
-              animate={{ height: "auto", opacity: 1 }}
-              exit={{ height: 0, opacity: 0 }}
-              transition={{ duration: 0.25 }}
-              className="overflow-hidden border-t border-line bg-[#080d0b] lg:hidden"
-            >
-              <div className="wrap flex max-h-[calc(100dvh-7rem)] flex-col gap-1 overflow-y-auto py-5">
-                {links.map((l) => (
-                  <Link
-                    key={l.href}
-                    href={l.href}
-                    className={clsx(
-                      "rounded-xl px-3 py-3 text-[0.95rem] font-medium",
-                      pathname === l.href
-                        ? "bg-emerald/10 text-mint"
-                        : "text-ink/85 hover:bg-white/[0.04]"
-                    )}
-                  >
-                    {l.label}
-                  </Link>
-                ))}
-                <div className="mt-2 rounded-2xl border border-line bg-base2 p-3">
-                  <p className="px-1 pb-2 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-sage">
-                    Services
-                  </p>
-                  {services.map((s) => (
-                    <Link
-                      key={s.slug}
-                      href={`/services#${s.slug}`}
-                      className="block rounded-lg px-1 py-2 text-[0.85rem] text-muted hover:text-ink"
-                    >
-                      {s.navTitle}
-                    </Link>
-                  ))}
-                </div>
-                <div className="mt-3">
-                  <BookButton full />
-                </div>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
       </header>
+
+      {/* Fixed to the viewport, outside the blurred header, so it always opens in view. */}
+      <AnimatePresence>
+        {open && (
+          <motion.div
+            id="mobile-menu"
+            style={{ top: menuTop }}
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            className="fixed inset-x-0 z-20 border-t border-line bg-[#080d0b] lg:hidden"
+          >
+            <div
+              style={{ maxHeight: `calc(100dvh - ${menuTop}px)` }}
+              className="wrap flex flex-col gap-0.5 overflow-y-auto overscroll-contain py-4"
+            >
+                {links.map((l) =>
+                  l.hasMenu ? (
+                    <div key={l.href}>
+                      <div className="flex items-center gap-1">
+                        <Link
+                          href={l.href}
+                          onClick={closeMenu}
+                          className={clsx(
+                            "flex min-h-[2.75rem] flex-1 items-center rounded-xl px-3 text-[0.95rem] font-medium",
+                            pathname.startsWith("/services")
+                              ? "bg-emerald/10 text-mint"
+                              : "text-ink/85 hover:bg-white/[0.04]"
+                          )}
+                        >
+                          {l.label}
+                        </Link>
+                        <button
+                          type="button"
+                          onClick={() => setServicesOpen((v) => !v)}
+                          aria-expanded={servicesOpen}
+                          aria-controls="mobile-menu-services"
+                          aria-label={servicesOpen ? "Hide services" : "Show services"}
+                          className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-ink/70 transition-colors hover:bg-white/[0.04] hover:text-ink"
+                        >
+                          <ChevronDown
+                            size={16}
+                            className={clsx(
+                              "transition-transform duration-200",
+                              servicesOpen && "rotate-180"
+                            )}
+                          />
+                        </button>
+                      </div>
+
+                      <AnimatePresence initial={false}>
+                        {servicesOpen && (
+                          <motion.div
+                            id="mobile-menu-services"
+                            initial={{ opacity: 0, y: -4 }}
+                            animate={{ opacity: 1, y: 0 }}
+                            exit={{ opacity: 0, y: -4 }}
+                            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                            className="mb-1 ml-3 mt-1 border-l border-line/70 pl-2"
+                          >
+                            {services.map((s) => (
+                              <Link
+                                key={s.slug}
+                                href={`/services#${s.slug}`}
+                                onClick={closeMenu}
+                                className="flex min-h-[2.75rem] items-center rounded-lg px-3 text-[0.88rem] text-muted transition-colors hover:bg-white/[0.04] hover:text-ink"
+                              >
+                                {s.navTitle}
+                              </Link>
+                            ))}
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+                  ) : (
+                    <Link
+                      key={l.href}
+                      href={l.href}
+                      onClick={closeMenu}
+                      className={clsx(
+                        "flex min-h-[2.75rem] items-center rounded-xl px-3 text-[0.95rem] font-medium",
+                        pathname === l.href
+                          ? "bg-emerald/10 text-mint"
+                          : "text-ink/85 hover:bg-white/[0.04]"
+                      )}
+                    >
+                      {l.label}
+                    </Link>
+                  )
+                )}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

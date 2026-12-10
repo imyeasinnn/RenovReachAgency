@@ -24,9 +24,9 @@ import { useCycle, useOnScreen } from "@/components/ui/Reveal";
 import { DemoStatus } from "@/components/ui/DemoFrame";
 import { useStory } from "@/components/demos/demoKit";
 
-export function SeoDemo() {
+export function SeoDemo({ paused = false, speed = 1 }: { paused?: boolean; speed?: number }) {
   const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const { beat: step, cycle } = useStory([2600, 1000, 2600, 2600], inView);
+  const { beat: step, cycle } = useStory([2600, 1000, 2600, 2600], inView, paused, speed);
   const query = "emergency plumber near me";
   const [typed, setTyped] = useState(0);
 
@@ -40,6 +40,7 @@ export function SeoDemo() {
       setTyped(0);
       return;
     }
+    if (paused) return;
     if (step > 1) {
       setTyped(query.length);
       return;
@@ -49,7 +50,7 @@ export function SeoDemo() {
     const delay = 45 + (prev === " " ? 30 : 0) + Math.random() * 20;
     const id = window.setTimeout(() => setTyped((v) => v + 1), delay);
     return () => window.clearTimeout(id);
-  }, [inView, step, typed]);
+  }, [inView, paused, step, typed]);
 
   const done = typed >= query.length;
 

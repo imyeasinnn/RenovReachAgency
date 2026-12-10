@@ -3,7 +3,6 @@ import "./globals.css";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CalEmbed } from "@/components/booking/CalEmbed";
-import { StickyCta } from "@/components/StickyCta";
 import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
@@ -93,7 +92,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteNav />
         <main id="main">{children}</main>
         <SiteFooter />
-        <StickyCta />
       </body>
     </html>
   );
