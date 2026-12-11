@@ -23,7 +23,7 @@ type DemoProps = { paused?: boolean; speed?: number; scale?: number };
 type Scene = {
   slug: string;
   headline: string;
-  Demo: (props: DemoProps) => JSX.Element;
+  Demo: (props: DemoProps) => React.JSX.Element;
   speed: number;
   demoMs: number;
   /** Shrinks the tallest demos so the panel keeps one height. */
@@ -163,7 +163,7 @@ export function HeroShowcase() {
           <p className="text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-sage">
             See it working
           </p>
-          <p className="text-[0.62rem] tabular-nums text-muted/80">
+          <p className="text-[0.62rem] tabular-nums text-muted">
             {index + 1} / {SCENES.length}
           </p>
         </div>

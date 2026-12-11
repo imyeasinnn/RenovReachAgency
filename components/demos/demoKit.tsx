@@ -140,7 +140,7 @@ export function DemoHead({
                 ? "border-emerald/50 bg-emerald/12 text-mint"
                 : i < activeLabel
                   ? "border-line bg-white/[0.03] text-sage"
-                  : "border-line/60 text-muted/50"
+                  : "border-line/60 text-muted"
             )}
           >
             <span
@@ -189,7 +189,7 @@ export function PhoneShell({
         className
       )}
     >
-      <div className="flex items-center justify-between px-2.5 py-1 text-[0.55rem] font-medium text-muted/80">
+      <div className="flex items-center justify-between px-2.5 py-1 text-[0.55rem] font-medium text-muted">
         <span>9:41</span>
         <span className="flex items-center gap-1">
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald" />
@@ -225,7 +225,7 @@ export function Bubble({
           "max-w-[88%] rounded-2xl px-2.5 py-1.5 text-[0.68rem] leading-snug",
           from === "out"
             ? "rounded-br-md bg-emerald/90 text-[#04170e]"
-            : "rounded-bl-md border border-line bg-white/[0.06] text-ink/90"
+            : "rounded-bl-md border border-line bg-white/[0.06] text-ink"
         )}
       >
         {children}
@@ -233,7 +233,7 @@ export function Bubble({
           <span
             className={clsx(
               "mt-0.5 block text-[0.5rem]",
-              from === "out" ? "text-[#04170e]/60" : "text-muted/60"
+              from === "out" ? "text-[#04170e]" : "text-muted"
             )}
           >
             {time}

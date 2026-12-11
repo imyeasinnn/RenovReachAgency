@@ -10,10 +10,10 @@ const config: Config = {
         forest: "#14221A",
         card: "#17261E",
         emerald: "#18A66A",
-        sage: "#8DBFA3",
+        sage: "#B7D2C3",
         mint: "#B5E8CB",
-        ink: "#F3F7F4",
-        muted: "#A5B2AA",
+        ink: "#F5FAF7",
+        muted: "#D5E5DC",
         line: "#26382D",
       },
       fontFamily: {

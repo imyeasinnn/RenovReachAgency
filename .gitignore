@@ -30,3 +30,6 @@ yarn-error.log*
 
 # local contact form submissions
 data/
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/

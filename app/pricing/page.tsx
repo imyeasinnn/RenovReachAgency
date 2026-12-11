@@ -43,7 +43,7 @@ export default function PricingPage() {
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald/15 text-emerald">
                     <Check size={11} strokeWidth={3} />
                   </span>
-                  <p className="text-[0.95rem] leading-snug text-ink/90">{item}</p>
+                  <p className="text-[0.95rem] leading-snug text-ink">{item}</p>
                 </div>
               </Reveal>
             ))}

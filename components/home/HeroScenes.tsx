@@ -85,7 +85,7 @@ export function BlogScene({ paused = false, speed = 1 }: SceneProps) {
                           ? "bg-emerald/20 text-mint"
                           : beat >= 2
                             ? "bg-white/[0.06] text-sage"
-                            : "bg-white/[0.04] text-muted/60"
+                            : "bg-white/[0.04] text-muted"
                       )}
                     >
                       {published ? "Published" : beat >= 2 ? "Drafting" : "Queued"}
@@ -213,11 +213,11 @@ export function MaintenanceScene({ paused = false, speed = 1 }: SceneProps) {
                   >
                     {done ? <Check size={10} strokeWidth={3} /> : <c.Icon size={10} />}
                   </span>
-                  <p className="flex-1 text-[0.64rem] text-ink/90">{c.label}</p>
+                  <p className="flex-1 text-[0.64rem] text-ink">{c.label}</p>
                   <span
                     className={clsx(
                       "text-[0.48rem] font-semibold uppercase tracking-[0.06em] transition-opacity duration-500",
-                      done ? "text-mint opacity-100" : "text-muted/60 opacity-70"
+                      done ? "text-mint opacity-100" : "text-muted opacity-70"
                     )}
                   >
                     {done ? "Done" : "Queued"}

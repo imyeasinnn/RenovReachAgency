@@ -92,7 +92,7 @@ export default function AboutPage() {
             {principles.map((p, i) => (
               <Reveal key={p.title} delay={(i % 2) * 0.08}>
                 <div className="h-full rounded-2xl border border-line bg-card/60 p-5">
-                  <span className="text-[0.66rem] font-semibold tracking-[0.16em] text-line">
+                  <span className="text-[0.66rem] font-semibold tracking-[0.16em] text-sage">
                     0{i + 1}
                   </span>
                   <h3 className="mt-2 text-[1.02rem] font-semibold text-ink">{p.title}</h3>
@@ -139,7 +139,7 @@ export default function AboutPage() {
                     "Anyone wanting guaranteed rankings",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-2 text-[0.92rem] text-muted">
-                      <Minus size={13} className="mt-1 shrink-0 text-sage/70" />
+                      <Minus size={13} className="mt-1 shrink-0 text-sage" />
                       {item}
                     </li>
                   ))}
@@ -157,7 +157,7 @@ export default function AboutPage() {
                     href={`/services#${s.slug}`}
                     className="flex items-center gap-3 px-4 py-3 transition-colors hover:bg-white/[0.03]"
                   >
-                    <span className="text-[0.66rem] font-semibold text-line">0{i + 1}</span>
+                    <span className="text-[0.66rem] font-semibold text-sage">0{i + 1}</span>
                     <span className="flex-1 text-[0.95rem] font-medium text-ink">{s.navTitle}</span>
                     <ArrowRight size={13} className="text-sage" />
                   </Link>

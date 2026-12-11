@@ -34,7 +34,7 @@ export function DemoFrame({
               <span className="h-2 w-2 rounded-full bg-[#33513f]" />
               <span className="h-2 w-2 rounded-full bg-[#33513f]" />
             </span>
-            <span className="text-[0.74rem] font-semibold tracking-[0.02em] text-ink/80">
+            <span className="text-[0.74rem] font-semibold tracking-[0.02em] text-ink">
               {title}
             </span>
           </div>
@@ -74,7 +74,7 @@ export function DemoStatus({
 
 export function DemoNote({ children }: { children: ReactNode }) {
   return (
-    <p className="mt-3 flex items-start gap-1.5 text-[0.64rem] leading-relaxed text-muted/70">
+    <p className="mt-3 flex items-start gap-1.5 text-[0.64rem] leading-relaxed text-muted">
       <span aria-hidden className="mt-[3px] block h-1 w-1 shrink-0 rounded-full bg-sage/70" />
       {children}
     </p>

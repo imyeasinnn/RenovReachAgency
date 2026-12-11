@@ -53,7 +53,7 @@ export function ValueProp() {
                     <h3 className="text-[1.02rem] font-semibold text-ink">{p.title}</h3>
                     <p className="mt-1 text-[0.95rem] leading-[1.6] text-muted">{p.body}</p>
                   </div>
-                  <span className="ml-auto hidden text-[0.72rem] font-semibold text-line sm:block">
+                  <span className="ml-auto hidden text-[0.72rem] font-semibold text-sage sm:block">
                     0{i + 1}
                   </span>
                 </div>
@@ -131,7 +131,7 @@ export function FinalCta() {
           </div>
         </Reveal>
         <Reveal delay={0.24}>
-          <p className="mt-4 text-[0.8rem] text-muted/80">
+          <p className="mt-4 text-[0.8rem] text-muted">
             Or email{" "}
             <a href="mailto:contact@renovreach.com" className="text-sage hover:text-mint">
               contact@renovreach.com

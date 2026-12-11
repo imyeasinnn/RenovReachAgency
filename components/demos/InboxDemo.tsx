@@ -176,7 +176,7 @@ function Row({
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline justify-between gap-1">
           <p className="truncate text-[0.6rem] font-semibold text-ink">{item.name}</p>
-          <span className="shrink-0 text-[0.48rem] text-muted/70">{item.time}</span>
+          <span className="shrink-0 text-[0.48rem] text-muted">{item.time}</span>
         </div>
         <p className="truncate text-[0.56rem] text-muted">{item.text}</p>
       </div>
@@ -362,7 +362,7 @@ export function InboxDemo() {
         {/* Message list */}
         <div className="relative mx-3 h-[11.5rem] overflow-hidden rounded-xl border border-line/60 bg-[#0a120e]">
           {shownRows.length === 0 && (
-            <p className="absolute inset-0 grid place-items-center text-[0.6rem] text-muted/60">
+            <p className="absolute inset-0 grid place-items-center text-[0.6rem] text-muted">
               Waiting for messages…
             </p>
           )}
@@ -404,7 +404,7 @@ export function InboxDemo() {
           {shownReply ? (
             <div className="max-w-[92%] rounded-lg rounded-bl-sm bg-emerald px-2 py-1.5 text-[0.6rem] leading-snug text-[#04170e]">
               {shownReply}
-              <span className="ml-1 inline-flex align-middle text-[#04170e]/60">
+              <span className="ml-1 inline-flex align-middle text-[#04170e]">
                 <CheckCheck size={9} />
               </span>
             </div>
@@ -420,10 +420,10 @@ export function InboxDemo() {
         <div
           className={clsx(
             "mx-3 my-2 flex items-center gap-1.5 rounded-lg border px-2 py-1.5 text-[0.55rem] transition-[background-color,border-color] duration-500",
-            shownSaved ? "border-emerald/35 bg-emerald/[0.08] text-mint" : "border-line/60 text-muted/60"
+            shownSaved ? "border-emerald/35 bg-emerald/[0.08] text-mint" : "border-line/60 text-muted"
           )}
         >
-          <CheckCheck size={10} className={shownSaved ? "text-emerald" : "text-line"} />
+          <CheckCheck size={10} className={shownSaved ? "text-emerald" : "text-sage"} />
           <span className="truncate">
             {shownSaved
               ? shownSaved === "all four"

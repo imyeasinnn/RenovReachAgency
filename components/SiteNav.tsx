@@ -8,6 +8,7 @@ import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
 import { Logo } from "@/components/ui/Icon";
 import { BookButton } from "@/components/booking/Booking";
 import { services } from "@/lib/content";
+import { scrollToTop } from "@/lib/scroll";
 import clsx from "clsx";
 
 const links = [
@@ -93,6 +94,20 @@ export function SiteNav() {
     setServicesOpen(false);
   };
 
+  /**
+   * A link to the page you are already on does not navigate, so make it go to
+   * the top instead. Other links navigate, and ScrollManager puts the new page
+   * at the top.
+   */
+  const onNavClick = (href: string, event: React.MouseEvent<HTMLAnchorElement>) => {
+    const menuWasOpen = open;
+    closeMenu();
+    if (pathname !== href) return;
+    event.preventDefault();
+    // The mobile menu locks the page, so jump instantly instead of animating.
+    scrollToTop(!menuWasOpen);
+  };
+
   return (
     <div className="sticky top-0 z-50">
       {open ? (
@@ -120,7 +135,12 @@ export function SiteNav() {
         )}
       >
         <nav className="wrap flex h-[4.4rem] items-center justify-between gap-4" aria-label="Main">
-          <Link href="/" className="shrink-0" aria-label="Renov Reach home">
+          <Link
+            href="/"
+            className="shrink-0"
+            aria-label="Renov Reach home"
+            onClick={(event) => onNavClick("/", event)}
+          >
             <Logo />
           </Link>
 
@@ -135,11 +155,12 @@ export function SiteNav() {
                 >
                   <Link
                     href={link.href}
+                    onClick={(event) => onNavClick(link.href, event)}
                     className={clsx(
                       "flex items-center gap-1 rounded-full px-3.5 py-2 text-[0.86rem] font-medium transition-colors",
                       pathname.startsWith("/services")
                         ? "text-mint"
-                        : "text-ink/80 hover:text-ink"
+                        : "text-ink hover:text-ink"
                     )}
                     aria-expanded={servicesOpen}
                   >
@@ -189,9 +210,10 @@ export function SiteNav() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  onClick={(event) => onNavClick(link.href, event)}
                   className={clsx(
                     "rounded-full px-3.5 py-2 text-[0.86rem] font-medium transition-colors",
-                    pathname === link.href ? "text-mint" : "text-ink/80 hover:text-ink"
+                    pathname === link.href ? "text-mint" : "text-ink hover:text-ink"
                   )}
                 >
                   {link.label}
@@ -238,12 +260,12 @@ export function SiteNav() {
                       <div className="flex items-center gap-1">
                         <Link
                           href={l.href}
-                          onClick={closeMenu}
+                          onClick={(event) => onNavClick(l.href, event)}
                           className={clsx(
                             "flex min-h-[2.75rem] flex-1 items-center rounded-xl px-3 text-[0.95rem] font-medium",
                             pathname.startsWith("/services")
                               ? "bg-emerald/10 text-mint"
-                              : "text-ink/85 hover:bg-white/[0.04]"
+                              : "text-ink hover:bg-white/[0.04]"
                           )}
                         >
                           {l.label}
@@ -254,7 +276,7 @@ export function SiteNav() {
                           aria-expanded={servicesOpen}
                           aria-controls="mobile-menu-services"
                           aria-label={servicesOpen ? "Hide services" : "Show services"}
-                          className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-ink/70 transition-colors hover:bg-white/[0.04] hover:text-ink"
+                          className="grid h-11 w-11 shrink-0 place-items-center rounded-xl text-ink transition-colors hover:bg-white/[0.04] hover:text-ink"
                         >
                           <ChevronDown
                             size={16}
@@ -294,12 +316,12 @@ export function SiteNav() {
                     <Link
                       key={l.href}
                       href={l.href}
-                      onClick={closeMenu}
+                      onClick={(event) => onNavClick(l.href, event)}
                       className={clsx(
                         "flex min-h-[2.75rem] items-center rounded-xl px-3 text-[0.95rem] font-medium",
                         pathname === l.href
                           ? "bg-emerald/10 text-mint"
-                          : "text-ink/85 hover:bg-white/[0.04]"
+                          : "text-ink hover:bg-white/[0.04]"
                       )}
                     >
                       {l.label}

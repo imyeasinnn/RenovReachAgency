@@ -8,10 +8,10 @@
   --forest: #14221a;
   --card: #17261e;
   --emerald: #18a66a;
-  --sage: #8dbfa3;
+  --sage: #b7d2c3;
   --mint: #b5e8cb;
-  --ink: #f3f7f4;
-  --muted: #a5b2aa;
+  --ink: #f5faf7;
+  --muted: #d5e5dc;
   --line: #26382d;
 }
 
@@ -20,7 +20,13 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  /*
+   * No global smooth scrolling. With it, the browser animated every scroll,
+   * including the router's reset on a new page, so a new page opened halfway
+   * down and then glided to the top. Smooth scrolling is applied only by the
+   * helpers in lib/scroll.ts, where it helps.
+   */
+  scroll-behavior: auto;
   scroll-padding-top: 7rem;
   -webkit-text-size-adjust: 100%;
   overflow-x: clip;
@@ -50,7 +56,7 @@ cal-modal-box {
 
 ::selection {
   background: rgba(24, 166, 106, 0.32);
-  color: #f3f7f4;
+  color: #f5faf7;
 }
 
 :focus-visible {
@@ -120,7 +126,7 @@ cal-modal-box {
   }
 
   .field {
-    @apply w-full rounded-xl border border-line bg-base2 px-4 py-3 text-[1rem] text-ink placeholder:text-muted/60 transition-colors focus:border-emerald/60 focus:outline-none;
+    @apply w-full rounded-xl border border-line bg-base2 px-4 py-3 text-[1rem] text-ink placeholder:text-muted transition-colors focus:border-emerald/60 focus:outline-none;
   }
 
   .label {

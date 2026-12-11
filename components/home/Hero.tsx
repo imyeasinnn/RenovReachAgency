@@ -9,13 +9,13 @@ export function Hero() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="relative overflow-hidden pb-12 pt-4 sm:pb-20 sm:pt-6">
+    <section className="relative overflow-hidden pb-12 pt-3.5 sm:pb-20 sm:pt-5 lg:pt-6">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -top-32 left-1/2 h-[26rem] w-[40rem] -translate-x-1/2 rounded-full bg-emerald/10 blur-[110px]" />
         <div className="absolute inset-x-0 top-0 h-[30rem] opacity-[0.14] panel-grid fade-bottom" />
       </div>
 
-      <div className="wrap relative grid items-center gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:gap-12">
+      <div className="relative mx-auto grid w-full max-w-[1180px] items-start gap-8 px-3 sm:gap-10 sm:px-8 lg:grid-cols-[1.02fr_0.98fr] lg:gap-12">
         <motion.div
           initial={reduce ? false : "hidden"}
           animate="show"
@@ -37,7 +37,7 @@ export function Hero() {
               hidden: { opacity: 0, y: 20 },
               show: { opacity: 1, y: 0, transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] } },
             }}
-            className="display mt-4 text-balance text-[clamp(1.15rem,5.9vw,1.4rem)] sm:mt-5 sm:text-[clamp(1.9rem,5vw,2.6rem)] lg:text-[clamp(2rem,2.5vw,2.4rem)]"
+            className="display mt-4 text-[clamp(1.05rem,6.5vw,1.5rem)] tracking-[-0.055em] min-[375px]:text-[clamp(1.6rem,6.9vw,1.75rem)] sm:mt-5 sm:text-[clamp(2rem,5.6vw,3rem)] sm:tracking-[-0.04em] lg:text-[clamp(2rem,3.3vw,2.5rem)]"
           >
             <span className="block whitespace-nowrap">Stop Losing Jobs.</span>
             <span className="block whitespace-nowrap">Start Growing Your Business.</span>
@@ -48,7 +48,7 @@ export function Hero() {
               hidden: { opacity: 0, y: 20 },
               show: { opacity: 1, y: 0, transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] } },
             }}
-            className="lead mt-4 max-w-md text-pretty"
+            className="lead mt-4 max-w-md text-pretty sm:mt-5"
           >
             Seven powerful tools and a professional website, all for $347/month — everything you
             need to attract, manage, and convert more customers.

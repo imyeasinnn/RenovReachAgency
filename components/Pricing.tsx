@@ -32,7 +32,7 @@ export function PriceCard({ compact = false }: { compact?: boolean }) {
 
         <ul className="grid gap-2.5 sm:grid-cols-2">
           {planIncludes.map((item) => (
-            <li key={item} className="flex items-start gap-2 text-[0.92rem] leading-snug text-ink/90">
+            <li key={item} className="flex items-start gap-2 text-[0.92rem] leading-snug text-ink">
               <span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full bg-emerald/20 text-mint">
                 <Check size={10} strokeWidth={3} />
               </span>

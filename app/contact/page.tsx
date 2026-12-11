@@ -55,7 +55,7 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            <p className="flex items-start gap-2 rounded-2xl border border-dashed border-line p-4 text-[0.8rem] leading-[1.6] text-muted/80">
+            <p className="flex items-start gap-2 rounded-2xl border border-dashed border-line p-4 text-[0.8rem] leading-[1.6] text-muted">
               <ShieldCheck size={14} className="mt-0.5 shrink-0 text-sage" />
               Your details are used only to arrange this call.
             </p>

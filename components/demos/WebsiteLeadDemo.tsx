@@ -96,7 +96,7 @@ function Field({
   label: string;
   value: string;
   focused: boolean;
-  boxRef: React.RefObject<HTMLDivElement>;
+  boxRef: React.RefObject<HTMLDivElement | null>;
 }) {
   return (
     <div>
@@ -149,7 +149,7 @@ export function WebsiteLeadDemo({
     const wrap = wrapRef.current;
     if (!wrap) return;
     const base = wrap.getBoundingClientRect();
-    const refs: Record<TargetKey, React.RefObject<HTMLDivElement>> = {
+    const refs: Record<TargetKey, React.RefObject<HTMLDivElement | null>> = {
       btn: btnRef,
       name: nameRef,
       phone: phoneRef,
@@ -409,8 +409,8 @@ export function WebsiteLeadDemo({
                     phoneOn ? "pointer-events-none opacity-0" : "opacity-100"
                   )}
                 >
-                  <MessageSquare size={12} className="text-line" />
-                  <p className="mt-1 text-[0.55rem] text-muted/70">No new messages</p>
+                  <MessageSquare size={12} className="text-sage" />
+                  <p className="mt-1 text-[0.55rem] text-muted">No new messages</p>
                 </div>
                 <div
                   className={clsx(
@@ -455,7 +455,7 @@ export function WebsiteLeadDemo({
                     crmOn ? "pointer-events-none opacity-0" : "opacity-100"
                   )}
                 >
-                  <p className="text-[0.55rem] text-muted/70">No new leads yet</p>
+                  <p className="text-[0.55rem] text-muted">No new leads yet</p>
                 </div>
                 <div
                   className={clsx(

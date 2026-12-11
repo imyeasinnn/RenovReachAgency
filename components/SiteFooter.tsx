@@ -101,7 +101,7 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-line/70">
-        <div className="wrap pb-6 pt-6 text-[0.78rem] text-muted/80">
+        <div className="wrap pb-6 pt-6 text-[0.78rem] text-muted">
           <p>
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>

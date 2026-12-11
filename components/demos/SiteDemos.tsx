@@ -152,7 +152,7 @@ export function SeoDemo({ paused = false, speed = 1 }: { paused?: boolean; speed
           ))}
         </div>
       )}
-      <p className="text-[0.6rem] leading-relaxed text-muted/70">
+      <p className="text-[0.6rem] leading-relaxed text-muted">
         Illustrative search example only — not actual Google results. No ranking position is
         promised or implied.
       </p>
@@ -182,7 +182,7 @@ export function BlogDemo() {
                 "flex items-center gap-1 rounded-lg border px-2 py-1 text-[0.56rem] font-medium transition-all duration-500",
                 step >= i
                   ? "border-emerald/40 bg-emerald/10 text-mint"
-                  : "border-line bg-white/[0.02] text-muted/60"
+                  : "border-line bg-white/[0.02] text-muted"
               )}
             >
               <s.icon size={9} />
@@ -191,7 +191,7 @@ export function BlogDemo() {
             {i < blogStages.length - 1 && (
               <ArrowRight
                 size={9}
-                className={step > i ? "text-emerald" : "text-line"}
+                className={step > i ? "text-emerald" : "text-sage"}
               />
             )}
           </div>
@@ -287,7 +287,7 @@ export function QuoteDemo() {
                   Sample Customer
                 </motion.span>
               ) : (
-                <span className="text-muted/50">Enter your name</span>
+                <span className="text-muted">Enter your name</span>
               )}
             </div>
           </div>
@@ -295,13 +295,13 @@ export function QuoteDemo() {
             <div>
               <p className="mb-1 text-[0.45rem] uppercase tracking-[0.1em] text-sage">Phone</p>
               <div className="flex h-7 items-center rounded border border-line bg-white/[0.03] px-2 text-[0.55rem] text-ink">
-                {step >= 2 ? "+1 (555) 010-2020" : <span className="text-muted/50">—</span>}
+                {step >= 2 ? "+1 (555) 010-2020" : <span className="text-muted">—</span>}
               </div>
             </div>
             <div>
               <p className="mb-1 text-[0.45rem] uppercase tracking-[0.1em] text-sage">Service</p>
               <div className="flex h-7 items-center justify-between rounded border border-line bg-white/[0.03] px-2 text-[0.55rem] text-ink">
-                {step >= 2 ? "Bathroom remodel" : <span className="text-muted/50">Select</span>}
+                {step >= 2 ? "Bathroom remodel" : <span className="text-muted">Select</span>}
               </div>
             </div>
           </div>

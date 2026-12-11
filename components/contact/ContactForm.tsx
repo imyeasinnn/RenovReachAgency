@@ -8,6 +8,7 @@ import { BookButton } from "@/components/booking/Booking";
 
 type Values = {
   name: string;
+  email: string;
   phone: string;
   business: string;
   message: string;
@@ -16,7 +17,11 @@ type Values = {
 
 type Errors = Partial<Record<keyof Values, string>>;
 
-const EMPTY: Values = { name: "", phone: "", business: "", message: "", website: "" };
+const EMPTY: Values = { name: "", email: "", phone: "", business: "", message: "", website: "" };
+
+const SUCCESS_MESSAGE = "Thanks, we'll get back to you soon.";
+const FAILURE_MESSAGE =
+  "Something went wrong. Please try again or email contact@renovreach.com";
 
 function formatUsPhone(value: string) {
   const digits = value.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "").slice(0, 10);
@@ -24,6 +29,10 @@ function formatUsPhone(value: string) {
   if (digits.length < 4) return `(${digits}`;
   if (digits.length < 7) return `(${digits.slice(0, 3)}) ${digits.slice(3)}`;
   return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
+}
+
+function isEmail(value: string) {
+  return /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(value.trim());
 }
 
 export function ContactForm() {
@@ -47,6 +56,7 @@ export function ContactForm() {
   function validate(v: Values): Errors {
     const e: Errors = {};
     if (v.name.trim().length < 2) e.name = "Enter your name.";
+    if (!isEmail(v.email)) e.email = "Enter a valid email address.";
     if (v.phone.replace(/\D/g, "").length !== 10) e.phone = "Enter a 10-digit phone number.";
     if (v.business.trim().length < 2) e.business = "Enter your business name.";
     if (v.message.trim().length < 2) e.message = "Tell us what you would like to ask about.";
@@ -55,6 +65,8 @@ export function ContactForm() {
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (status === "loading") return;
+
     const found = validate(values);
     setErrors(found);
     if (Object.keys(found).length > 0) {
@@ -70,13 +82,19 @@ export function ContactForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           name: values.name.trim(),
+          email: values.email.trim(),
           phone: values.phone,
           business: values.business.trim(),
           message: values.message.trim(),
           website: values.website,
+          page: typeof window === "undefined" ? "" : window.location.href,
         }),
       });
-      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; message?: string };
+      const data = (await res.json().catch(() => ({}))) as {
+        ok?: boolean;
+        message?: string;
+        fields?: Errors;
+      };
       if (res.ok && data.ok) {
         setStatus("sent");
         setValues(EMPTY);
@@ -84,10 +102,11 @@ export function ContactForm() {
         return;
       }
       setStatus("error");
-      setErrorMessage(data.message || "Something went wrong. Please try again.");
+      setErrors(data.fields ?? {});
+      setErrorMessage(res.status === 422 ? data.message || FAILURE_MESSAGE : FAILURE_MESSAGE);
     } catch {
       setStatus("error");
-      setErrorMessage("Your message did not send. Check your connection and try again.");
+      setErrorMessage(FAILURE_MESSAGE);
     }
   }
 
@@ -101,9 +120,7 @@ export function ContactForm() {
       {status === "sent" ? (
         <div className="mt-5 flex items-start gap-2 rounded-xl border border-emerald/40 bg-emerald/10 p-3.5">
           <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-mint" />
-          <p className="text-[0.9rem] font-medium leading-snug text-mint">
-            Thanks, we&apos;ll get back to you soon.
-          </p>
+          <p className="text-[0.9rem] font-medium leading-snug text-mint">{SUCCESS_MESSAGE}</p>
         </div>
       ) : null}
 
@@ -114,67 +131,86 @@ export function ContactForm() {
         </div>
       ) : null}
 
-      <form onSubmit={onSubmit} noValidate className="mt-5 space-y-4">
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Field label="Name" htmlFor="contact-name" error={errors.name}>
-            <input
-              id="contact-name"
-              name="name"
-              className="field"
-              value={values.name}
-              onChange={(e) => update("name", e.target.value)}
-              autoComplete="name"
-              aria-invalid={!!errors.name}
-              required
-            />
-          </Field>
+      <form onSubmit={onSubmit} noValidate className="mt-5 grid gap-4 sm:grid-cols-2">
+        <Field label="Name" htmlFor="contact-name" error={errors.name}>
+          <input
+            id="contact-name"
+            name="name"
+            className={clsx("field", errors.name && "border-[#7a3a2c]")}
+            value={values.name}
+            onChange={(e) => update("name", e.target.value)}
+            autoComplete="name"
+            aria-invalid={!!errors.name}
+            maxLength={100}
+            required
+          />
+        </Field>
 
-          <Field label="Phone number" htmlFor="contact-phone" error={errors.phone}>
-            <input
-              id="contact-phone"
-              name="phone"
-              className="field"
-              type="tel"
-              inputMode="tel"
-              value={values.phone}
-              onChange={(e) => update("phone", e.target.value)}
-              placeholder="(555) 010-0000"
-              autoComplete="tel-national"
-              aria-invalid={!!errors.phone}
-              required
-            />
-          </Field>
-        </div>
+        <Field label="Email" htmlFor="contact-email" error={errors.email}>
+          <input
+            id="contact-email"
+            name="email"
+            className={clsx("field", errors.email && "border-[#7a3a2c]")}
+            type="email"
+            inputMode="email"
+            value={values.email}
+            onChange={(e) => update("email", e.target.value)}
+            autoComplete="email"
+            aria-invalid={!!errors.email}
+            maxLength={200}
+            required
+          />
+        </Field>
+
+        <Field label="Phone number" htmlFor="contact-phone" error={errors.phone}>
+          <input
+            id="contact-phone"
+            name="phone"
+            className={clsx("field", errors.phone && "border-[#7a3a2c]")}
+            type="tel"
+            inputMode="tel"
+            value={values.phone}
+            onChange={(e) => update("phone", e.target.value)}
+            placeholder="(555) 010-0000"
+            autoComplete="tel-national"
+            aria-invalid={!!errors.phone}
+            required
+          />
+        </Field>
 
         <Field label="Business name" htmlFor="contact-business" error={errors.business}>
           <input
             id="contact-business"
             name="business"
-            className="field"
+            className={clsx("field", errors.business && "border-[#7a3a2c]")}
             value={values.business}
             onChange={(e) => update("business", e.target.value)}
             autoComplete="organization"
             aria-invalid={!!errors.business}
+            maxLength={150}
             required
           />
         </Field>
 
-        <Field
-          label="What would you like to contact us about?"
-          htmlFor="contact-message"
-          error={errors.message}
-        >
-          <textarea
-            id="contact-message"
-            name="message"
-            rows={4}
-            className={clsx("field min-h-[7rem] resize-y", errors.message && "border-[#7a3a2c]")}
-            value={values.message}
-            onChange={(e) => update("message", e.target.value)}
-            aria-invalid={!!errors.message}
-            required
-          />
-        </Field>
+        <div className="sm:col-span-2">
+          <Field
+            label="What would you like to contact us about?"
+            htmlFor="contact-message"
+            error={errors.message}
+          >
+            <textarea
+              id="contact-message"
+              name="message"
+              rows={4}
+              className={clsx("field min-h-[7rem] resize-y", errors.message && "border-[#7a3a2c]")}
+              value={values.message}
+              onChange={(e) => update("message", e.target.value)}
+              aria-invalid={!!errors.message}
+              maxLength={4000}
+              required
+            />
+          </Field>
+        </div>
 
         {/* Honeypot: hidden from people, filled by bots. */}
         <div className="hidden" aria-hidden>
@@ -189,29 +225,40 @@ export function ContactForm() {
           />
         </div>
 
-        <button
-          type="submit"
-          disabled={status === "loading"}
-          className="btn btn-primary w-full disabled:cursor-not-allowed disabled:opacity-70"
-        >
-          {status === "loading" ? (
-            <>
-              <Loader2 size={16} className="animate-spin" /> Sending…
-            </>
-          ) : (
-            <>
-              Send message <Send size={15} />
-            </>
-          )}
-        </button>
+        <div className="sm:col-span-2">
+          <button
+            type="submit"
+            disabled={status === "loading"}
+            aria-busy={status === "loading"}
+            className="btn btn-primary w-full disabled:cursor-not-allowed disabled:opacity-70"
+          >
+            {status === "loading" ? (
+              <>
+                <Loader2 size={16} className="animate-spin" /> Sending…
+              </>
+            ) : (
+              <>
+                Send message <Send size={15} />
+              </>
+            )}
+          </button>
+        </div>
       </form>
+
+      <p className="mt-4 text-[0.8rem] leading-relaxed text-muted">
+        Your details are used only to get back to you. See our{" "}
+        <Link href="/privacy-policy" className="underline hover:text-mint">
+          Privacy Policy
+        </Link>
+        .
+      </p>
 
       <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-2 text-[0.88rem] text-muted">
         Prefer to talk?
         <BookButton size="sm" variant="ghost" arrow={false} />
       </p>
 
-      <p className="mt-3 text-[0.8rem] leading-relaxed text-muted/80">
+      <p className="mt-3 text-[0.8rem] leading-relaxed text-muted">
         Read our{" "}
         <Link href="/privacy-policy" className="underline hover:text-mint">
           Privacy Policy

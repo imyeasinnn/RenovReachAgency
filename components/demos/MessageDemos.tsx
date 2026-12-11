@@ -23,7 +23,7 @@ import { DEMO_EASE, DemoFade, DemoHead, ResultLine, useStory } from "@/component
 function PhoneShell({ children, label }: { children: React.ReactNode; label: string }) {
   return (
     <div className="mx-auto w-full max-w-[17rem] rounded-[2rem] border border-line bg-[#0a120e] p-2 shadow-[0_30px_60px_-30px_rgba(0,0,0,0.9)]">
-      <div className="flex items-center justify-between px-3 py-1.5 text-[0.55rem] font-medium text-muted/80">
+      <div className="flex items-center justify-between px-3 py-1.5 text-[0.55rem] font-medium text-muted">
         <span>9:41</span>
         <span className="flex items-center gap-1">
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-emerald" />
@@ -61,14 +61,14 @@ function Bubble({
           "max-w-[85%] rounded-2xl px-3 py-2 text-[0.68rem] leading-snug",
           from === "out"
             ? "rounded-br-md bg-emerald/90 text-[#04170e]"
-            : "rounded-bl-md border border-line bg-white/[0.06] text-ink/90"
+            : "rounded-bl-md border border-line bg-white/[0.06] text-ink"
         )}
       >
         {children}
         <span
           className={clsx(
             "mt-1 flex items-center justify-end gap-1 text-[0.5rem]",
-            from === "out" ? "text-[#04170e]/60" : "text-muted/60"
+            from === "out" ? "text-[#04170e]" : "text-muted"
           )}
         >
           {time}
@@ -167,7 +167,7 @@ export function MissedCallDemo({ paused = false, speed = 1 }: { paused?: boolean
               )}
             </AnimatePresence>
           </div>
-          <div className="border-t border-line/70 px-3 py-2 text-[0.55rem] text-muted/70">
+          <div className="border-t border-line/70 px-3 py-2 text-[0.55rem] text-muted">
             Automated message · demo data
           </div>
         </PhoneShell>
@@ -263,7 +263,7 @@ export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; sp
                 "flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[0.6rem] font-medium transition-colors duration-500",
                 step >= i
                   ? "border-emerald/40 bg-emerald/10 text-mint"
-                  : "border-line bg-white/[0.02] text-muted/70"
+                  : "border-line bg-white/[0.02] text-muted"
               )}
             >
               <span
@@ -279,7 +279,7 @@ export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; sp
             {i < stages.length - 1 && (
               <ChevronRight
                 size={11}
-                className={step > i ? "text-emerald" : "text-line"}
+                className={step > i ? "text-emerald" : "text-sage"}
               />
             )}
           </div>
@@ -305,7 +305,7 @@ export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; sp
             <div
               className={clsx(
                 "flex items-center gap-1.5 text-[0.64rem] transition-colors",
-                step >= 1 ? "text-muted" : "text-muted/40"
+                step >= 1 ? "text-muted" : "text-muted"
               )}
             >
               <MessageSquare size={12} className="text-emerald" /> Review request queued
@@ -313,7 +313,7 @@ export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; sp
             <div
               className={clsx(
                 "flex items-center gap-1.5 text-[0.64rem] transition-colors",
-                step >= 2 ? "text-muted" : "text-muted/40"
+                step >= 2 ? "text-muted" : "text-muted"
               )}
             >
               <ArrowRight size={12} className="text-emerald" /> Google review link opened
@@ -336,7 +336,7 @@ export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; sp
                 <div className="mt-2.5 max-w-[95%] rounded-2xl rounded-br-md bg-emerald/90 px-3 py-2 text-[0.68rem] leading-snug text-[#04170e]">
                   Thanks for choosing us today! If you have a moment, would you share your
                   experience on Google? It really helps a small local business.
-                  <span className="mt-1 block text-[0.5rem] text-[#04170e]/60">renovreach.link/r</span>
+                  <span className="mt-1 block text-[0.5rem] text-[#04170e]">renovreach.link/r</span>
                 </div>
                 {step === 1 && (
                   <p className="mt-2 flex items-center gap-1 text-[0.55rem] text-muted">
@@ -381,7 +381,7 @@ export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; sp
           </AnimatePresence>
         </div>
       </div>
-      <p className="text-[0.62rem] text-muted/70">
+      <p className="text-[0.62rem] text-muted">
         Illustrative workflow. Reviews are written by real customers and cannot be guaranteed.
       </p>
     </div>
@@ -451,7 +451,7 @@ export function CrmDemo({ paused = false, speed = 1 }: { paused?: boolean; speed
                     "rounded-full px-1.5 py-0.5 text-[0.48rem] font-semibold transition-colors duration-300",
                     beat >= lead.arrive
                       ? "bg-emerald/15 text-mint"
-                      : "bg-white/[0.04] text-muted/50"
+                      : "bg-white/[0.04] text-muted"
                   )}
                 >
                   {lead.source}
@@ -475,7 +475,7 @@ export function CrmDemo({ paused = false, speed = 1 }: { paused?: boolean; speed
                       <span className="text-[0.52rem] font-semibold uppercase tracking-[0.1em] text-sage">
                         {col.label}
                       </span>
-                      <span className="text-[0.5rem] text-muted/60">{cards.length}</span>
+                      <span className="text-[0.5rem] text-muted">{cards.length}</span>
                     </div>
                     <div className="mt-1.5 space-y-1.5">
                       {cards.map((lead) => (

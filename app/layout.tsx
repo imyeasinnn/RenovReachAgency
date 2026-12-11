@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { ScrollManager } from "@/components/ScrollManager";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CalEmbed } from "@/components/booking/CalEmbed";
@@ -89,6 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <CalEmbed />
+        <ScrollManager />
         <SiteNav />
         <main id="main">{children}</main>
         <SiteFooter />
