@@ -19,6 +19,13 @@ type Errors = Partial<Record<keyof Values, string>>;
 
 const EMPTY: Values = { name: "", email: "", phone: "", business: "", message: "", website: "" };
 
+// The one place the form endpoint lives. It is a Google Apps Script web app
+// that emails the entry from your own Gmail account. Apps Script blocks the
+// CORS preflight, so the form sends a plain form body and cannot read the
+// answer.
+const CONTACT_FORM_URL =
+  "https://script.google.com/macros/s/AKfycbyOIbkR0OvfMgL6o420HBWvnEAIY42-_vRvZtGshueFdyrL3PKCH1qcLJUaVOX-aNjF/exec";
+
 const SUCCESS_MESSAGE = "Thanks, we'll get back to you soon.";
 const FAILURE_MESSAGE =
   "Something went wrong. Please try again or email contact@renovreach.com";
@@ -76,34 +83,29 @@ export function ContactForm() {
 
     setStatus("loading");
     setErrorMessage("");
+
+    // Honeypot: hidden from people, filled by bots. Accept quietly, send nothing.
+    if (values.website.trim().length > 0) {
+      setStatus("sent");
+      setValues(EMPTY);
+      setErrors({});
+      return;
+    }
+
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: values.name.trim(),
-          email: values.email.trim(),
-          phone: values.phone,
-          business: values.business.trim(),
-          message: values.message.trim(),
-          website: values.website,
-          page: typeof window === "undefined" ? "" : window.location.href,
-        }),
-      });
-      const data = (await res.json().catch(() => ({}))) as {
-        ok?: boolean;
-        message?: string;
-        fields?: Errors;
-      };
-      if (res.ok && data.ok) {
-        setStatus("sent");
-        setValues(EMPTY);
-        setErrors({});
-        return;
-      }
-      setStatus("error");
-      setErrors(data.fields ?? {});
-      setErrorMessage(res.status === 422 ? data.message || FAILURE_MESSAGE : FAILURE_MESSAGE);
+      const body = new FormData();
+      body.append("name", values.name.trim());
+      body.append("email", values.email.trim());
+      body.append("phone", values.phone);
+      body.append("business", values.business.trim());
+      body.append("message", values.message.trim());
+
+      // The answer is opaque, so a completed request is the only sign of success.
+      await fetch(CONTACT_FORM_URL, { method: "POST", mode: "no-cors", body });
+
+      setStatus("sent");
+      setValues(EMPTY);
+      setErrors({});
     } catch {
       setStatus("error");
       setErrorMessage(FAILURE_MESSAGE);

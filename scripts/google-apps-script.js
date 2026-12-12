@@ -16,10 +16,11 @@
  *      Execute as: Me
  *      Who has access: Anyone
  *    Click Deploy and allow the permissions it asks for.
- * 5. Copy the "Web app" URL (it ends with /exec).
- * 6. In Vercel: Project -> Settings -> Environment Variables, add
- *      CONTACT_BACKUP_WEBHOOK_URL = <that URL>
- *    Then redeploy. No RESEND_API_KEY is needed.
+ * 5. Copy the "Web app" URL (it ends with /exec). The website posts to it
+ *    straight from the browser, so no Vercel variable is needed.
+ * 6. Make sure "Who has access" is "Anyone", not "Anyone with a Google
+ *    account". A restricted web app answers 403 Access denied and the form
+ *    then shows success while no email is sent.
  *
  * Every message is also added to a Google Sheet the first time it runs.
  *
@@ -34,9 +35,23 @@ function inbox() {
 
 var SHEET_NAME = "RenovReach inquiries";
 
+/**
+ * The website sends a form body (multipart/form-data). It also accepts a JSON
+ * body, so the form can be tested with curl.
+ */
+function readFields(e) {
+  var p = (e && e.parameter) || {};
+  if (p.name || p.email || p.message) return p;
+  try {
+    return JSON.parse((e && e.postData && e.postData.contents) || "{}");
+  } catch (err) {
+    return {};
+  }
+}
+
 function doPost(e) {
   try {
-    var data = JSON.parse((e && e.postData && e.postData.contents) || "{}");
+    var data = readFields(e);
 
     var name = text(data.name);
     var email = text(data.email);
