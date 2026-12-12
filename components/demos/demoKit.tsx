@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useContext, useEffect, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import clsx from "clsx";
 import { CheckCheck } from "lucide-react";
+import { HoldLastBeat } from "@/components/ui/playback";
 
 /**
  * Shared parts for the service demos.
@@ -18,6 +19,7 @@ export const DEMO_EASE = [0.22, 1, 0.36, 1] as const;
  * - rewinds when the demo leaves the screen
  * - jumps to the last beat for reduced motion
  * - `cycle` goes up at each restart, so demos can fade in cleanly
+ * - inside the hero showcase it stops on the last beat instead of looping
  */
 export function useStory(
   steps: readonly number[],
@@ -26,6 +28,7 @@ export function useStory(
   speed = 1
 ) {
   const reduce = useReducedMotion();
+  const holdLast = useContext(HoldLastBeat);
   const last = steps.length - 1;
   const sig = steps.join(",");
   const [state, setState] = useState({ beat: 0, cycle: 0 });
@@ -41,6 +44,9 @@ export function useStory(
     }
     // Paused holds the current beat: it does not rewind.
     if (paused) return;
+    // In the hero the story ends here: no restart timer, so the finished
+    // scene can never replay while the showcase is still showing it.
+    if (holdLast && state.beat >= last) return;
     const id = window.setTimeout(() => {
       setState((s) =>
         s.beat >= last ? { beat: 0, cycle: s.cycle + 1 } : { beat: s.beat + 1, cycle: s.cycle }
@@ -49,7 +55,7 @@ export function useStory(
     return () => window.clearTimeout(id);
     // `sig` stands in for the steps array, which demos create on each render.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [active, paused, speed, state.beat, state.cycle, last, reduce, sig]);
+  }, [active, paused, speed, state.beat, state.cycle, last, reduce, sig, holdLast]);
 
   return { beat: reduce ? last : state.beat, cycle: state.cycle };
 }

@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useInView, useReducedMotion, type Variants } from "framer-motion";
 import clsx from "clsx";
+import { HoldLastBeat } from "@/components/ui/playback";
 
 /** One motion standard for the whole site. */
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -53,6 +54,7 @@ export const staggerChild: Variants = {
  * Plays a step sequence while the element is on screen, then loops.
  * The timer stops when the element leaves the viewport, so nothing runs
  * off screen and the sequence starts again from step 1 on the next visit.
+ * Inside the hero showcase it stops on the last step instead of looping.
  */
 export function useCycle(
   count: number,
@@ -62,6 +64,7 @@ export function useCycle(
   speed = 1
 ) {
   const reduce = useReducedMotion();
+  const holdLast = useContext(HoldLastBeat);
   const [step, setStep] = useState(0);
 
   useEffect(() => {
@@ -75,9 +78,11 @@ export function useCycle(
     }
     // Paused holds the current step: it does not rewind.
     if (paused) return;
-    const id = window.setInterval(() => setStep((s) => (s + 1) % count), ms / speed);
-    return () => window.clearInterval(id);
-  }, [active, count, ms, reduce, paused, speed]);
+    // Held by the hero showcase: the last step stays until the scene ends.
+    if (holdLast && step >= count - 1) return;
+    const id = window.setTimeout(() => setStep((s) => (s + 1) % count), ms / speed);
+    return () => window.clearTimeout(id);
+  }, [active, count, ms, reduce, paused, speed, step, holdLast]);
 
   return reduce ? count - 1 : step;
 }

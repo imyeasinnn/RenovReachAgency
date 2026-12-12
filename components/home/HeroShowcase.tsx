@@ -1,9 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import clsx from "clsx";
 import { useOnScreen } from "@/components/ui/Reveal";
+import { HoldLastBeat } from "@/components/ui/playback";
 import { DEMO_EASE } from "@/components/demos/demoKit";
 import { WebsiteLeadDemo } from "@/components/demos/WebsiteLeadDemo";
 import { SeoDemo } from "@/components/demos/SiteDemos";
@@ -16,6 +17,9 @@ import { services } from "@/lib/content";
  * Part A types the service headline, part B plays that service's demo.
  * The scene advances on a timer, pauses on hover or touch, and only runs
  * while the hero is on screen. Reduced motion shows the final frame.
+ *
+ * One timer owns the scene: the demo inside plays its beats once and holds
+ * the last one, so a finished scene can never start over before it leaves.
  */
 
 type DemoProps = { paused?: boolean; speed?: number; scale?: number };
@@ -100,7 +104,10 @@ const SCENES: Scene[] = [
 ];
 
 const TYPE_MS = 55;
+/** How long the finished demo frame stays up before the scene fades out. */
 const TAIL_MS = 400;
+/** The value is fixed, so the provider never remounts the demo. */
+const HOLD = true;
 
 export function HeroShowcase() {
   const reduce = useReducedMotion();
@@ -109,6 +116,9 @@ export function HeroShowcase() {
   const [typed, setTyped] = useState(0);
   const [phase, setPhase] = useState<"typing" | "playing">("typing");
   const [held, setHeld] = useState(false);
+  /** Time left in the current scene, so a pause resumes instead of restarting. */
+  const playLeft = useRef(0);
+  const timedScene = useRef("");
 
   const scene = SCENES[index];
   const paused = held || !inView;
@@ -138,14 +148,25 @@ export function HeroShowcase() {
   }, [typed, phase, paused, reduce, scene.headline]);
 
   // Part B: let the demo play, then move to the next service.
+  // Hover and scroll pauses take time out of the countdown instead of
+  // starting it again, so a resume never replays the scene from its start.
   useEffect(() => {
-    if (reduce || paused || phase !== "playing") return;
-    const id = window.setTimeout(
-      () => go(index + 1),
-      scene.demoMs / scene.speed + TAIL_MS
-    );
-    return () => window.clearTimeout(id);
-  }, [phase, paused, reduce, index, go, scene.demoMs, scene.speed]);
+    if (reduce || phase !== "playing") return;
+    if (timedScene.current !== scene.slug) {
+      timedScene.current = scene.slug;
+      playLeft.current = scene.demoMs / scene.speed + TAIL_MS;
+    }
+    if (paused) return;
+    const startedAt = performance.now();
+    const id = window.setTimeout(() => {
+      playLeft.current = 0;
+      go(index + 1);
+    }, playLeft.current);
+    return () => {
+      window.clearTimeout(id);
+      playLeft.current = Math.max(0, playLeft.current - (performance.now() - startedAt));
+    };
+  }, [phase, paused, reduce, index, go, scene.slug, scene.demoMs, scene.speed]);
 
   return (
     <div
@@ -199,7 +220,9 @@ export function HeroShowcase() {
                     transformOrigin: "top center",
                   }}
                 >
-                  <scene.Demo paused={paused} speed={scene.speed} scale={scene.scale} />
+                  <HoldLastBeat.Provider value={HOLD}>
+                    <scene.Demo paused={paused} speed={scene.speed} scale={scene.scale} />
+                  </HoldLastBeat.Provider>
                 </div>
               </motion.div>
             ) : null}
