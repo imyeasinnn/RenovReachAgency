@@ -19,7 +19,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="Eight services. One growth system."
-        body="All eight are in the $347 plan, built to work together."
+        body="All eight are in the $297 plan, built to work together."
       />
 
       <section className="border-b border-line/60 bg-base2/40">
@@ -49,7 +49,7 @@ export default function ServicesPage() {
         <div className="wrap">
           <div className="grid gap-6 rounded-3xl border border-line bg-card/60 p-7 sm:p-10 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
             <div>
-              <h2 className="h2 max-w-xl text-balance">All eight. $347 a month.</h2>
+              <h2 className="h2 max-w-xl text-balance">All eight. $297 a month.</h2>
               <p className="lead mt-3 max-w-lg">
                 No setup fee. No per-service upsells. SMS usage is included. No contract, cancel any time.
               </p>

@@ -122,7 +122,7 @@ export function SiteNav() {
         <div className="wrap flex items-center justify-center gap-2 py-2 text-center">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald" />
           <p className="text-[0.74rem] font-medium tracking-[0.02em] text-muted">
-            $347/m | No contract | Cancel any time
+            $297/m | No contract | Cancel any time
           </p>
         </div>
       </div>

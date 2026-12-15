@@ -6,7 +6,7 @@ import { site } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "The terms that govern use of the RenovReach website and the month-to-month $347 plan: what is included, what is not promised, and how cancellation works.",
+    "The terms that govern use of the RenovReach website and the month-to-month $297 plan: what is included, what is not promised, and how cancellation works.",
   alternates: { canonical: "/terms-of-service" },
 };
 
@@ -61,7 +61,7 @@ const sections: Section[] = [
     id: "fees",
     h: "5. Fees and payment",
     list: [
-      "The plan is $347 per month with a $0 setup fee, unless we agree a different price in writing.",
+      "The plan is $297 per month with a $0 setup fee, unless we agree a different price in writing.",
       "The monthly fee includes SMS and calling usage for normal business use.",
       "The plan renews automatically each month on the date you started, until you cancel.",
       "Invoices are due on the date shown on the invoice. Payment is taken by card or another method we agree.",

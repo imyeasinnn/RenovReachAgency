@@ -50,7 +50,7 @@ export function Hero() {
             }}
             className="lead mt-4 max-w-md text-pretty sm:mt-5"
           >
-            Seven powerful tools and a professional website, all for $347/month — everything you
+            Seven powerful tools and a professional website, all for $297/month — everything you
             need to attract, manage, and convert more customers.
           </motion.p>
 

@@ -10,7 +10,7 @@ import { faqs, planIncludes } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Pricing",
   description:
-    "One plan: $347 per month with a $0 setup fee. Website, hosting, local SEO, weekly content, missed-call text-back, review requests, quote forms, CRM and support.",
+    "One plan: $297 per month with a $0 setup fee. Website, hosting, local SEO, weekly content, missed-call text-back, review requests, quote forms, CRM and support.",
   alternates: { canonical: "/pricing" },
 };
 
@@ -26,7 +26,7 @@ export default function PricingPage() {
     <>
       <PageHero
         eyebrow="Pricing"
-        title="$347 a month. $0 setup."
+        title="$297 a month. $0 setup."
         body="Website, hosting, SEO, content, automation, forms and CRM in one invoice."
       />
 
@@ -55,7 +55,7 @@ export default function PricingPage() {
                 <Info size={16} className="text-sage" /> SMS and calling
               </h3>
               <p className="mt-2 text-[0.95rem] leading-[1.6] text-muted">
-                Included in the $347 plan. No contract. Cancel any time, month to month.
+                Included in the $297 plan. No contract. Cancel any time, month to month.
               </p>
             </div>
 

@@ -6,7 +6,7 @@ export const site = {
   tagline: "Your website, local SEO and follow-up in one plan.",
   description:
     "Renov Reach gives contractors and local service businesses one monthly plan: a professional website, local SEO, missed-call text-back, review requests, quote forms and a lead CRM.",
-  price: 347,
+  price: 297,
   setupFee: 0,
 };
 
@@ -212,7 +212,7 @@ export const faqs: Faq[] = [
   {
     group: "Hosting",
     q: "Is hosting included?",
-    a: "Yes. Hosting, SSL, monitoring and routine maintenance are in the $347 monthly plan.",
+    a: "Yes. Hosting, SSL, monitoring and routine maintenance are in the $297 monthly plan.",
   },
   {
     group: "SEO",
@@ -247,12 +247,12 @@ export const faqs: Faq[] = [
   {
     group: "Pricing",
     q: "Is there a setup fee?",
-    a: "No. The plan is $347 per month with a $0 setup fee, and it includes all eight services.",
+    a: "No. The plan is $297 per month with a $0 setup fee, and it includes all eight services.",
   },
   {
     group: "Pricing",
     q: "Are SMS charges included?",
-    a: "Yes. SMS and calling usage is included in the $347 monthly plan. No contract, and you can cancel any time.",
+    a: "Yes. SMS and calling usage is included in the $297 monthly plan. No contract, and you can cancel any time.",
   },
   {
     group: "Cancellation",

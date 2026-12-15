@@ -148,7 +148,7 @@ export function StatsStrip() {
     <div className="border-y border-line/70 bg-base2/60">
       <div className="wrap grid gap-5 py-6 sm:grid-cols-3">
         {[
-          { k: "$347", u: "/mo", d: "Website, SEO, and follow-up. Edits and support included." },
+          { k: "$297", u: "/mo", d: "Website, SEO, and follow-up. Edits and support included." },
           { k: "7", u: "tools", d: "SEO, weekly blogs, text back, reviews, quotes, one inbox, and CRM." },
           { k: "$0", u: "setup", d: "Month-to-month. Cancel anytime." },
         ].map((item, i) => (
