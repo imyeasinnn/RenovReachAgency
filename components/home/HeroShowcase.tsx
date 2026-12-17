@@ -8,7 +8,8 @@ import { HoldLastBeat } from "@/components/ui/playback";
 import { DEMO_EASE } from "@/components/demos/demoKit";
 import { WebsiteLeadDemo } from "@/components/demos/WebsiteLeadDemo";
 import { SeoDemo } from "@/components/demos/SiteDemos";
-import { CrmDemo, MissedCallDemo, ReviewDemo } from "@/components/demos/MessageDemos";
+import { CrmDemo, MissedCallDemo } from "@/components/demos/MessageDemos";
+import ReviewAutomationWidget from "@/components/ReviewAutomationWidget";
 import { BlogScene, InboxScene, MaintenanceScene } from "@/components/home/HeroScenes";
 import { services } from "@/lib/content";
 
@@ -36,7 +37,26 @@ type Scene = {
 
 const headlineOf = (slug: string) => services.find((s) => s.slug === slug)?.headline ?? "";
 
+/** The review widget runs its own loop; in the showcase it plays one pass and holds the last frame. */
+const ReviewScene = ({ paused }: DemoProps) => (
+  <ReviewAutomationWidget
+    businessName="Your Company"
+    customer="Dana"
+    job="Kitchen remodel"
+    paused={paused}
+    loop={false}
+  />
+);
+
 const SCENES: Scene[] = [
+  {
+    slug: "google-review-automation",
+    headline: headlineOf("google-review-automation"),
+    Demo: ReviewScene,
+    speed: 1,
+    demoMs: 14000,
+    scale: 1,
+  },
   {
     slug: "website-design",
     headline: headlineOf("website-design"),
@@ -68,14 +88,6 @@ const SCENES: Scene[] = [
     speed: 1.4,
     demoMs: 13000,
     scale: 0.92,
-  },
-  {
-    slug: "google-review-automation",
-    headline: headlineOf("google-review-automation"),
-    Demo: ReviewDemo,
-    speed: 1,
-    demoMs: 9200,
-    scale: 1,
   },
   {
     slug: "all-in-one-inbox",

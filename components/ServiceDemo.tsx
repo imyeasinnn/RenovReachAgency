@@ -14,7 +14,8 @@ import {
 
 import { WebsiteLeadDemo } from "@/components/demos/WebsiteLeadDemo";
 import { InboxDemo } from "@/components/demos/InboxDemo";
-import { CrmDemo, MissedCallDemo, ReviewDemo } from "@/components/demos/MessageDemos";
+import { CrmDemo, MissedCallDemo } from "@/components/demos/MessageDemos";
+import ReviewAutomationWidget from "@/components/ReviewAutomationWidget";
 import type { Service } from "@/lib/content";
 import clsx from "clsx";
 
@@ -23,7 +24,6 @@ const demoMap: Record<string, (props: { paused?: boolean; speed?: number }) => R
   seo: SeoDemo,
   blog: BlogDemo,
   "missed-call": MissedCallDemo,
-  reviews: ReviewDemo,
   quote: QuoteDemo,
   inbox: InboxDemo,
   crm: CrmDemo,
@@ -46,10 +46,6 @@ const demoMeta: Record<string, { title: string; note: string }> = {
   "missed-call": {
     title: "Missed-call text-back",
     note: "Simulated SMS conversation using a fictional number and customer.",
-  },
-  reviews: {
-    title: "Review request flow",
-    note: "Illustrative request workflow. Feedback is written by the customer, not generated.",
   },
   quote: {
     title: "Quote request form",
@@ -80,7 +76,8 @@ export function ServiceDemo({
 }) {
   const Demo = demoMap[service.demo] ?? WebsiteLeadDemo;
   const meta = demoMeta[service.demo];
-  const flip = index % 2 === 1;
+  const isReview = service.demo === "reviews";
+  const flip = index % 2 === 1 && !isReview;
 
   return (
     <section id={service.slug} className="section scroll-mt-28">
@@ -103,7 +100,7 @@ export function ServiceDemo({
             <p className="lead mt-4 max-w-lg text-pretty">{service.description}</p>
           </Reveal>
 
-          {showFeatures && (
+          {showFeatures && service.features.length > 0 && (
             <Reveal delay={0.15}>
               <ul className="mt-6 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
                 {service.features.slice(0, 6).map((f) => (
@@ -126,13 +123,24 @@ export function ServiceDemo({
         </div>
 
         <Reveal delay={0.1} y={26} className={clsx(flip && "lg:order-1")}>
-          <div className="relative">
-            <div className="pointer-events-none absolute -inset-6 -z-10 rounded-full glow-emerald opacity-60 blur-2xl" />
-            <DemoFrame title={meta.title}>
-              <Demo />
-            </DemoFrame>
-            <DemoNote>{meta.note}</DemoNote>
-          </div>
+          {isReview ? (
+            <div className="relative mx-auto w-full max-w-[280px]">
+              <div className="pointer-events-none absolute -inset-6 -z-10 rounded-full glow-emerald opacity-60 blur-2xl" />
+              <ReviewAutomationWidget
+                businessName="Your Company"
+                customer="Dana"
+                job="Kitchen remodel"
+              />
+            </div>
+          ) : (
+            <div className="relative">
+              <div className="pointer-events-none absolute -inset-6 -z-10 rounded-full glow-emerald opacity-60 blur-2xl" />
+              <DemoFrame title={meta.title}>
+                <Demo />
+              </DemoFrame>
+              <DemoNote>{meta.note}</DemoNote>
+            </div>
+          )}
         </Reveal>
       </div>
     </section>

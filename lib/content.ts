@@ -94,15 +94,11 @@ export const services: Service[] = [
     navTitle: "Review Requests",
     icon: "star",
     short: "Ask every happy customer for a Google review.",
-    headline: "Reviews on autopilot.",
-    description: "A simple request flow that points happy customers to your Google page.",
+    headline: "Get more Google reviews. Rank higher on Google.",
+    description:
+      "We set up automatic texts that ask customers to leave a Google review after the job.",
     benefit: "More review requests sent",
-    features: [
-      "Automatic requests",
-      "Google review link",
-      "Timing rules",
-      "Opt-out handling",
-    ],
+    features: ["Job done", "Text", "Tap", "Google review"],
     demo: "reviews",
   },
   {

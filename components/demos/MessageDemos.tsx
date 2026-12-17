@@ -2,17 +2,14 @@
 
 import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import {
-  ArrowRight,
   BadgeCheck,
   CalendarCheck,
   Bell,
   Check,
   CheckCheck,
-  ChevronRight,
   Inbox,
   MessageSquare,
   PhoneMissed,
-  Star,
   UserRound,
 } from "lucide-react";
 import clsx from "clsx";
@@ -244,146 +241,6 @@ export function MissedCallDemo({ paused = false, speed = 1 }: { paused?: boolean
           </ul>
         </div>
       </div>
-    </div>
-  );
-}
-
-export function ReviewDemo({ paused = false, speed = 1 }: { paused?: boolean; speed?: number }) {
-  const { ref, inView } = useOnScreen<HTMLDivElement>();
-  const step = useCycle(4, 2300, inView, paused, speed);
-  const stages = ["Job completed", "Request sent", "Link opened", "Feedback left"];
-
-  return (
-    <div ref={ref} className="space-y-4">
-      <div className="flex flex-wrap items-center gap-1.5">
-        {stages.map((s, i) => (
-          <div key={s} className="flex items-center gap-1.5">
-            <span
-              className={clsx(
-                "flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[0.6rem] font-medium transition-colors duration-500",
-                step >= i
-                  ? "border-emerald/40 bg-emerald/10 text-mint"
-                  : "border-line bg-white/[0.02] text-muted"
-              )}
-            >
-              <span
-                className={clsx(
-                  "grid h-3.5 w-3.5 place-items-center rounded-full text-[0.45rem]",
-                  step >= i ? "bg-emerald text-[#04170e]" : "border border-line"
-                )}
-              >
-                {step >= i ? <Check size={8} strokeWidth={3} /> : i + 1}
-              </span>
-              {s}
-            </span>
-            {i < stages.length - 1 && (
-              <ChevronRight
-                size={11}
-                className={step > i ? "text-emerald" : "text-sage"}
-              />
-            )}
-          </div>
-        ))}
-      </div>
-
-      <div className="grid gap-3 sm:grid-cols-2">
-        <div className="rounded-2xl border border-line bg-[#0d1712] p-3.5">
-          <div className="flex items-center justify-between">
-            <span className="text-[0.6rem] uppercase tracking-[0.12em] text-sage">
-              Job record
-            </span>
-            <span className="rounded-full bg-emerald/12 px-2 py-0.5 text-[0.55rem] font-semibold text-mint">
-              {step >= 1 ? "Request sent" : "Completed"}
-            </span>
-          </div>
-          <p className="mt-2 text-[0.82rem] font-semibold text-ink">Water heater install</p>
-          <p className="text-[0.64rem] text-muted">Sample customer · today, 11:20 AM</p>
-          <div className="mt-3 space-y-1.5">
-            <div className="flex items-center gap-1.5 text-[0.64rem] text-muted">
-              <BadgeCheck size={12} className="text-emerald" /> Work marked complete
-            </div>
-            <div
-              className={clsx(
-                "flex items-center gap-1.5 text-[0.64rem] transition-colors",
-                step >= 1 ? "text-muted" : "text-muted"
-              )}
-            >
-              <MessageSquare size={12} className="text-emerald" /> Review request queued
-            </div>
-            <div
-              className={clsx(
-                "flex items-center gap-1.5 text-[0.64rem] transition-colors",
-                step >= 2 ? "text-muted" : "text-muted"
-              )}
-            >
-              <ArrowRight size={12} className="text-emerald" /> Google review link opened
-            </div>
-          </div>
-        </div>
-
-        <div className="relative min-h-[9.5rem] rounded-2xl border border-line bg-[#0d1712] p-3.5">
-          <AnimatePresence mode="wait">
-            {step < 2 ? (
-              <motion.div
-                key="sms"
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-              >
-                <p className="text-[0.6rem] uppercase tracking-[0.12em] text-sage">
-                  Automated SMS
-                </p>
-                <div className="mt-2.5 max-w-[95%] rounded-2xl rounded-br-md bg-emerald/90 px-3 py-2 text-[0.68rem] leading-snug text-[#04170e]">
-                  Thanks for choosing us today! If you have a moment, would you share your
-                  experience on Google? It really helps a small local business.
-                  <span className="mt-1 block text-[0.5rem] text-[#04170e]">renovreach.link/r</span>
-                </div>
-                {step === 1 && (
-                  <p className="mt-2 flex items-center gap-1 text-[0.55rem] text-muted">
-                    <CheckCheck size={10} className="text-emerald" /> Delivered · sample number
-                  </p>
-                )}
-              </motion.div>
-            ) : (
-              <motion.div
-                key="review"
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-              >
-                <p className="text-[0.6rem] uppercase tracking-[0.12em] text-sage">
-                  Google review page
-                </p>
-                <p className="mt-1.5 text-[0.8rem] font-semibold text-ink">Your Business</p>
-                <div className="mt-1 flex gap-1 text-emerald">
-                  {[0, 1, 2, 3, 4].map((i) => (
-                    <motion.span
-                      key={i}
-                      initial={{ opacity: 0, scale: 0.6 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ delay: i * 0.09 }}
-                    >
-                      <Star size={14} fill="currentColor" strokeWidth={0} />
-                    </motion.span>
-                  ))}
-                </div>
-                <p className="mt-2 text-[0.64rem] leading-snug text-muted">
-                  &ldquo;The feedback a customer leaves is entirely up to them. We only make
-                  the invitation consistent.&rdquo;
-                </p>
-                {step >= 3 && (
-                  <p className="mt-2 inline-flex items-center gap-1 rounded-full bg-emerald/15 px-2 py-0.5 text-[0.55rem] font-semibold text-mint">
-                    <Check size={9} /> Request workflow complete
-                  </p>
-                )}
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </div>
-      <p className="text-[0.62rem] text-muted">
-        Illustrative workflow. Reviews are written by real customers and cannot be guaranteed.
-      </p>
     </div>
   );
 }
