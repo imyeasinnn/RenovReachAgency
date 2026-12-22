@@ -9,7 +9,7 @@ import { services } from "@/lib/content";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Renov Reach is a digital growth partner for contractors and local service businesses. One team for website, visibility, follow-up and reviews.",
+    "Renov Reach is a remote team that builds websites, local SEO and lead follow-up for US contractors and home-service businesses. $297 a month, no contract.",
   alternates: { canonical: "/about" },
 };
 
@@ -161,6 +161,85 @@ export default function AboutPage() {
                     <span className="flex-1 text-[0.95rem] font-medium text-ink">{s.navTitle}</span>
                     <ArrowRight size={13} className="text-sage" />
                   </Link>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section border-t border-line/60 bg-base2/40">
+        <div className="wrap grid gap-10 lg:grid-cols-2 lg:gap-14">
+          <div>
+            <SectionHeading
+              eyebrow="How the service works"
+              title="One team, from first call to monthly report."
+              body="No handoffs between a web designer, an SEO agency and a software vendor."
+            />
+            <Reveal delay={0.12}>
+              <ol className="mt-6 space-y-4">
+                {[
+                  {
+                    t: "Week 1: the call and your details",
+                    d: "A 15-minute call covers your services, your service area and the leads you want. Then you send photos, hours and license details.",
+                  },
+                  {
+                    t: "Weeks 2 to 3: build and review",
+                    d: "We build the site, write the first service pages, set up your Google Business Profile and connect your business number.",
+                  },
+                  {
+                    t: "Launch: calls, forms and texts go live",
+                    d: "Quote forms, click-to-call, text-back and the CRM are connected and tested. You see the inbox before customers do.",
+                  },
+                  {
+                    t: "Every month after: content and upkeep",
+                    d: "Weekly articles, profile work, edits, review requests and a short report of what changed.",
+                  },
+                ].map((step, i) => (
+                  <li key={step.t} className="flex items-start gap-3">
+                    <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full border border-emerald/40 bg-emerald/10 text-[0.7rem] font-semibold text-mint">
+                      {i + 1}
+                    </span>
+                    <div>
+                      <p className="text-[0.95rem] font-semibold text-ink">{step.t}</p>
+                      <p className="mt-0.5 text-[0.9rem] leading-[1.6] text-muted">{step.d}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </Reveal>
+          </div>
+
+          <div>
+            <SectionHeading
+              eyebrow="Why one plan"
+              title="Simple by design."
+              body="One invoice. One place to look. No upsell at every step."
+            />
+            <div className="mt-6 space-y-3">
+              {[
+                {
+                  t: "The parts only work together",
+                  d: "A website without local SEO is invisible. A phone number without text-back loses half its calls. We own the whole chain, so nobody points at another vendor.",
+                },
+                {
+                  t: "No setup fee, no contract",
+                  d: "You pay $297 a month and you can cancel before your next billing date. We do not need a year of your money to build a small contractor site.",
+                },
+                {
+                  t: "What you can expect",
+                  d: "A reply within one business day, edits without a change order, a working site, and a plain account of what we did each month. No promised rankings.",
+                },
+                {
+                  t: "What we do not have",
+                  d: "We are a small remote team. We do not publish customer names or reviews until a client agrees in writing, so this page shows no logos or testimonials that we cannot prove.",
+                },
+              ].map((item, i) => (
+                <Reveal key={item.t} delay={i * 0.06}>
+                  <div className="rounded-2xl border border-line bg-card/60 p-5">
+                    <h3 className="text-[0.98rem] font-semibold text-ink">{item.t}</h3>
+                    <p className="mt-1 text-[0.9rem] leading-[1.6] text-muted">{item.d}</p>
+                  </div>
                 </Reveal>
               ))}
             </div>

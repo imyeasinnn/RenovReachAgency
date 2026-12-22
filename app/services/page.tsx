@@ -47,6 +47,36 @@ export default function ServicesPage() {
 
       <section className="section border-t border-line/60">
         <div className="wrap">
+          <h2 className="h3">Service pages by trade</h2>
+          <p className="mt-2 max-w-xl text-[0.95rem] leading-[1.6] text-muted">
+            Each page covers the searches, pages and content for one trade.
+          </p>
+          <ul className="mt-6 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { href: "/contractor-seo", label: "Contractor SEO" },
+              { href: "/website-design-for-contractors", label: "Contractor websites" },
+              { href: "/plumber-marketing", label: "Plumber marketing" },
+              { href: "/hvac-marketing", label: "HVAC marketing" },
+              { href: "/electrician-marketing", label: "Electrician marketing" },
+              { href: "/roofing-company-marketing", label: "Roofing marketing" },
+              { href: "/local-seo-services", label: "Local SEO" },
+              { href: "/home-service-business-marketing", label: "Home service marketing" },
+            ].map((l) => (
+              <li key={l.href}>
+                <a
+                  href={l.href}
+                  className="flex h-full items-center rounded-xl border border-line bg-card/60 px-4 py-3 text-[0.9rem] font-medium text-ink transition-colors hover:border-sage/40 hover:bg-[#1a2c22]"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section border-t border-line/60">
+        <div className="wrap">
           <div className="grid gap-6 rounded-3xl border border-line bg-card/60 p-7 sm:p-10 lg:grid-cols-[1.3fr_0.7fr] lg:items-center">
             <div>
               <h2 className="h2 max-w-xl text-balance">All eight. $297 a month.</h2>

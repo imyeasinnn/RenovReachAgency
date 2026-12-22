@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { ScrollManager } from "@/components/ScrollManager";
 import { SiteNav } from "@/components/SiteNav";
@@ -6,10 +7,29 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { CalEmbed } from "@/components/booking/CalEmbed";
 import { site } from "@/lib/content";
 
+/**
+ * Fonts are downloaded at build time and served from this site.
+ * No request goes to fonts.googleapis.com, so nothing blocks the first paint.
+ * next/font also adds a matched fallback to stop the layout shift.
+ */
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  display: "swap",
+  variable: "--font-inter",
+});
+
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-jakarta",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Renov Reach | Digital Growth for Contractors & Local Service Businesses",
+    default: "Renov Reach | Websites, Local SEO and Lead Follow-Up for Contractors",
     template: "%s | Renov Reach",
   },
   description: site.description,
@@ -22,12 +42,12 @@ export const metadata: Metadata = {
     "CRM for contractors",
     "lead generation for service businesses",
   ],
-  alternates: { canonical: "/" },
+
   openGraph: {
     type: "website",
     url: site.url,
     siteName: site.name,
-    title: "Renov Reach | Your All-in-One Growth System for More Local Customers",
+    title: "Renov Reach | Websites, Local SEO and Lead Follow-Up for Contractors",
     description: site.description,
     locale: "en_US",
   },
@@ -37,6 +57,15 @@ export const metadata: Metadata = {
     description: site.description,
   },
   robots: { index: true, follow: true },
+};
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: site.name,
+  url: site.url,
+  inLanguage: "en-US",
+  publisher: { "@type": "Organization", name: site.name, url: site.url },
 };
 
 const orgJsonLd = {
@@ -68,17 +97,15 @@ const orgJsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${jakarta.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
         <meta name="theme-color" content="#080D0B" />
       </head>

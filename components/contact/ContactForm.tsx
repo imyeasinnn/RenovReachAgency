@@ -11,13 +11,33 @@ type Values = {
   email: string;
   phone: string;
   business: string;
+  businessType: string;
   message: string;
   website: string;
 };
 
 type Errors = Partial<Record<keyof Values, string>>;
 
-const EMPTY: Values = { name: "", email: "", phone: "", business: "", message: "", website: "" };
+const EMPTY: Values = {
+  name: "",
+  email: "",
+  phone: "",
+  business: "",
+  businessType: "",
+  message: "",
+  website: "",
+};
+
+const BUSINESS_TYPES = [
+  "Plumbing",
+  "Electrical",
+  "HVAC",
+  "Roofing",
+  "Remodeling",
+  "Landscaping",
+  "Cleaning or pest control",
+  "Other home service",
+];
 
 // The one place the form endpoint lives. It is a Google Apps Script web app
 // that emails the entry from your own Gmail account. Apps Script blocks the
@@ -66,6 +86,7 @@ export function ContactForm() {
     if (!isEmail(v.email)) e.email = "Enter a valid email address.";
     if (v.phone.replace(/\D/g, "").length !== 10) e.phone = "Enter a 10-digit phone number.";
     if (v.business.trim().length < 2) e.business = "Enter your business name.";
+    if (!v.businessType) e.businessType = "Choose your business type.";
     if (v.message.trim().length < 2) e.message = "Tell us what you would like to ask about.";
     return e;
   }
@@ -98,6 +119,7 @@ export function ContactForm() {
       body.append("email", values.email.trim());
       body.append("phone", values.phone);
       body.append("business", values.business.trim());
+      body.append("businessType", values.businessType);
       body.append("message", values.message.trim());
 
       // The answer is opaque, so a completed request is the only sign of success.
@@ -193,6 +215,27 @@ export function ContactForm() {
             required
           />
         </Field>
+
+        <div className="sm:col-span-2">
+          <Field label="Business type" htmlFor="contact-type" error={errors.businessType}>
+            <select
+              id="contact-type"
+              name="businessType"
+              className={clsx("field", errors.businessType && "border-[#7a3a2c]")}
+              value={values.businessType}
+              onChange={(e) => update("businessType", e.target.value)}
+              aria-invalid={!!errors.businessType}
+              required
+            >
+              <option value="">Choose your trade</option>
+              {BUSINESS_TYPES.map((type) => (
+                <option key={type} value={type}>
+                  {type}
+                </option>
+              ))}
+            </select>
+          </Field>
+        </div>
 
         <div className="sm:col-span-2">
           <Field

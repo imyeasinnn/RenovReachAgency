@@ -17,10 +17,10 @@ const config: Config = {
         line: "#26382D",
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
+        sans: ["var(--font-inter)", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
         display: [
-          '"Plus Jakarta Sans"',
-          "Inter",
+          "var(--font-jakarta)",
+          "var(--font-inter)",
           "system-ui",
           "-apple-system",
           "Segoe UI",

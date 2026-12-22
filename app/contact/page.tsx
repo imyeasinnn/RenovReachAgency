@@ -17,7 +17,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Book a free 15-minute call."
-        body="Three details, then pick a time that suits you."
+        body="Tell us about your business, or pick a time that suits you."
       />
 
       <section id="message" className="section">

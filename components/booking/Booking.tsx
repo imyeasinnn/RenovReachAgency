@@ -25,12 +25,14 @@ export function BookButton({
   full = false,
   className,
   arrow = true,
+  label,
 }: {
   variant?: "primary" | "ghost";
   size?: "md" | "sm";
   full?: boolean;
   className?: string;
   arrow?: boolean;
+  label?: string;
 }) {
   return (
     <button
@@ -52,8 +54,14 @@ export function BookButton({
         className
       )}
     >
-      <span className="sm:hidden">Book a Call</span>
-      <span className="hidden sm:inline">Book a Free Call</span>
+      {label ? (
+        <span>{label}</span>
+      ) : (
+        <>
+          <span className="sm:hidden">Book a Call</span>
+          <span className="hidden sm:inline">Book a Free Call</span>
+        </>
+      )}
       {arrow && <ArrowRight size={16} />}
     </button>
   );
