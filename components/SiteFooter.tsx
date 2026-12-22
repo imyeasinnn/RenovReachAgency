@@ -71,6 +71,7 @@ export function SiteFooter() {
                 { label: "Services", href: "/services" },
                 { label: "Pricing", href: "/pricing" },
                 { label: "About", href: "/about" },
+                { label: "Articles", href: "/blog" },
                 { label: "FAQ", href: "/faq" },
                 { label: "Contact", href: "/contact" },
               ].map((l) => (

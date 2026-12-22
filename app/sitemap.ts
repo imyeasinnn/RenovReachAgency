@@ -3,6 +3,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import type { MetadataRoute } from "next";
 import { landingPages } from "@/lib/landing-pages";
+import { publishedArticles } from "@/lib/articles";
 import { site } from "@/lib/content";
 
 /**
@@ -104,6 +105,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ...(landingLastModified ? { lastModified: landingLastModified } : {}),
       changeFrequency: "monthly",
       priority: page.kind === "service" ? 0.8 : 0.7,
+    });
+  }
+
+  // Articles are served by app/blog/[slug]. Only published articles are listed,
+  // so a draft exists nowhere until it is marked published.
+  for (const article of publishedArticles) {
+    entries.push({
+      url: `${site.url}/blog/${article.slug}`,
+      lastModified: new Date(`${article.dateModified}T12:00:00Z`).toISOString(),
+      changeFrequency: "monthly",
+      priority: 0.6,
     });
   }
 
