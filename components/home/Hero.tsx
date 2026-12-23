@@ -38,8 +38,8 @@ export function Hero() {
             variants={fadeUp}
             className="display mt-5 text-[clamp(2.15rem,7.4vw,3rem)] sm:text-[clamp(2.6rem,4.6vw,3.5rem)] lg:text-[clamp(2.7rem,3.6vw,3.4rem)]"
           >
-            <span className="block">More Leads.</span>
-            <span className="block">Better Websites.</span>
+            <span className="block">More Jobs.</span>
+            <span className="block">Better Systems.</span>
             <span className="block text-mint">Less Work.</span>
           </motion.h1>
 
