@@ -2071,6 +2071,613 @@ export const articles: Article[] = [
     ],
     related: ["enid-roofing-hail-wind-and-registration", "enid-hvac-heat-freeze-and-permits"],
   },
+  {
+    slug: "contractor-service-page-seo-checklist",
+    published: true,
+    market: "All markets",
+    marketHref: "/contractor-seo",
+    trade: "SEO",
+    tradeHref: "/contractor-seo",
+    title: "Contractor SEO Checklist for a Service Page",
+    description:
+      "The contractor SEO checklist: one job per page, the words customers type, real proof, a working form and crawlable links. Fix these before you buy ads.",
+    h1: "The contractor SEO checklist: what one service page needs",
+    dek: "Most contractor pages fail on the same five points. None of them needs a bigger budget to fix.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "Give each service its own page. A page called Services cannot match the phrase a homeowner typed at 9pm.",
+      "Google's own guidance is to use the words people search with, in the page title and the main heading.",
+      "Proof beats adjectives: real photos, the licence, the insurance and a plain explanation of what the visit includes.",
+      "Keep the phone number and the form on screen, and make every internal link crawlable.",
+    ],
+    sections: [
+      {
+        id: "one-job",
+        h2: "One page, one job, one city",
+        paras: [
+          "A homeowner does not search for a company. They search for a problem: a furnace that blows cold air, a roof that leaked in the night, a water heater that will not light. A page titled \"Services\" answers none of those, because it is about you, not about the problem.",
+          "Give each service its own page, and give the page the words the customer uses. \"Furnace repair\" is a page. \"Heating\" is a heading inside it. If you work in more than one city, the city belongs in the heading too, but the page still has to be about the work.",
+          "This is the first item on the checklist because it is the one most contractor sites get wrong, and the one that takes the longest to fix later.",
+        ],
+      },
+      {
+        id: "words",
+        h2: "Use the words people search with",
+        paras: [
+          "Google's [Search Essentials](https://developers.google.com/search/docs/essentials) put this in one line: use words that people would use to look for your content, and place them in prominent places such as the page title and the main heading, and in descriptive places such as alt text and link text.",
+          "That is permission to write plainly. Say \"water heater repair\" if that is what customers type, not \"thermal storage solutions\". Say the city name once in the heading and once in the first paragraph, not in every sentence.",
+          "Then stop. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) list keyword stuffing as a tactic that can lower a page, and give the example of blocks of text that list cities and regions a page is trying to rank for. A paragraph of town names is not local SEO. It is the thing the policy names.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Proof on the page, not in a claim",
+        paras: [
+          "A service page needs four pieces of proof: photos of real work, the licence number, the insurance cover and a clear description of what happens on the visit. Each one answers a question the caller already has.",
+          "If you have a shop or a yard that customers visit, publish the address and mark it up with [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business). Google lists the address and the business name as the required properties. If you work from a truck and have no public location, do not invent one. A wrong address on the page and in the markup is worse than no address at all.",
+          "Reviews belong here too, but only the real ones. Show the review text and the first name the reviewer used, and link to the profile so a caller can check. Never write a review yourself, and never buy one.",
+        ],
+      },
+      {
+        id: "action",
+        h2: "Make the call and the form easy",
+        paras: [
+          "Most contractor visits happen on a phone, often outdoors. Put a tap-to-call button in the first screen and keep it there as the visitor scrolls. Then put a form that asks for a name, a number and the problem, and nothing else.",
+          "Test the form yourself once a week. A form that sends mail to an inbox nobody reads is the most common quiet failure on a contractor site, and it costs jobs without leaving a trace.",
+          "Add the hours you actually answer, and say what happens after hours. If you use a text-back service, say so. A caller who knows a text is coming will wait.",
+        ],
+      },
+      {
+        id: "links",
+        h2: "Link the pages together",
+        paras: [
+          "Each service page should link to two or three related pages: the city page, a repair page and the pricing or contact page. Use a sentence with a real reason to click, not \"click here\".",
+          "Google's guidance is to make links crawlable so that Search can find other pages on your site through the links on the page. A button built from a script that only works on a click can hide the link. A plain link works every time.",
+          "The same links help the reader. Someone reading about a burst pipe wants the frozen pipe page, the shutoff location and the phone number, in that order. Give them all three.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix these five things first",
+        paras: [
+          "If you only have a week, do this: one page per service, the customer's words in the title and H1, real photos and the licence, a phone button and a form that you have tested, and links between the pages. That is the checklist.",
+          "Then measure before you add anything. Search Console shows which pages get impressions and which queries bring them. Two or three pages usually carry most of the traffic, and those pages deserve the next round of work.",
+          "The [contractor SEO](/contractor-seo) page covers the full programme, and the [website design](/website-design-for-contractors) page covers the build. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many service pages does a contractor need?",
+        a: "Start with one page for each service you sell often, plus a contact page. Four to six is a good start for most trades. Add pages when you have real work and real questions to answer, not to reach a number.",
+      },
+      {
+        q: "Should the city name be in every heading?",
+        a: "No. Put it in the page title, the main heading and the first paragraph, where it reads naturally. Repeating it everywhere is keyword stuffing, which Google's spam policies name as a tactic that can lower a page.",
+      },
+      {
+        q: "Do I need structured data on a contractor site?",
+        a: "It helps when the details are true. Google's LocalBusiness markup asks for the business name and address. If you have no public location, do not publish a false address just to fill the field.",
+      },
+      {
+        q: "Does Renov Reach work in my state?",
+        a: "Yes. Renov Reach works remotely with contractors across the United States. We do not claim a local office in your market.",
+      },
+    ],
+    sources: [
+      {
+        label: "Google Search Essentials: the technical requirements, spam policies and key best practices, including using the words people search with in titles and headings",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Spam policies: keyword stuffing, doorway abuse and scaled content abuse, with examples",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials/spam-policies",
+      },
+      {
+        label: "LocalBusiness structured data: required name and address properties, and the recommended fields",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      },
+    ],
+    relatedPages: [
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["contractor-service-area-pages-without-doorway-pages", "google-business-profile-for-contractors"],
+  },
+  {
+    slug: "google-business-profile-for-contractors",
+    published: true,
+    market: "All markets",
+    marketHref: "/local-seo-services",
+    trade: "Local SEO",
+    tradeHref: "/local-seo-services",
+    title: "Google Business Profile for Contractors: The Basics",
+    description:
+      "Verify the profile, complete the hours and services, answer reviews and expect edits to take up to 30 days. A plain guide for contractors and their teams.",
+    h1: "Google Business Profile for contractors: the parts that move the needle",
+    dek: "The profile is often the fastest thing a contractor can fix, and it is also the thing most often left half finished.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "Google states that businesses with complete and accurate information are more likely to show up in local results.",
+      "Verification tells Google that you are authorised to represent the business, and it is needed before you can reply to reviews.",
+      "Edits are usually reviewed in about 10 minutes, but Google says it can take up to 30 days.",
+      "Reply to reviews from the profile. Replying needs a verified business.",
+    ],
+    sections: [
+      {
+        id: "verify",
+        h2: "Start with verification and a complete profile",
+        paras: [
+          "Google's [tips to improve local ranking](https://support.google.com/business/answer/7091) put verification first: it tells Google that you are authorised to represent the business, so it is more likely to appear in search results. The same page says that businesses with complete and accurate information are more likely to show up in local search results, and that a profile with inaccurate info might not show up for relevant searches.",
+          "That is the whole argument for spending an hour on the profile. It is not a trick and it does not need a tool. It needs the address or service area, the hours, the categories and the services to be right.",
+          "If a manager handles the profile, write down who owns it. A profile tied to a former employee's email is a common and painful problem for a contractor.",
+          "Add the owner or manager as a second user on the profile, and keep the recovery phone number current. When a phone is lost or a manager leaves, recovery is the difference between an afternoon and a month without a profile.",
+        ],
+      },
+      {
+        id: "details",
+        h2: "Hours, services and the phone number",
+        paras: [
+          "The [edit guide](https://support.google.com/business/answer/3039617) covers the fields you can change: address, hours, contact info and photos. For a contractor the two that matter most are the hours, including holiday hours, and the phone number.",
+          "Put the number that a human answers, not the number of a call centre. Then keep it the same on the website, the truck and the invoice. When those disagree, a caller hesitates.",
+          "List the services in plain words, using the same terms as your site. If you install water heaters, say so. The categories and the service list are how the profile knows what to show for a query.",
+        ],
+      },
+      {
+        id: "edits",
+        h2: "Expect a wait on edits",
+        paras: [
+          "Google's [page on profile edits](https://support.google.com/business/answer/3038311) states that edits are reviewed and usually take up to 10 minutes, but can sometimes take up to 30 days. It also explains that Google may update your info if it receives reports that it is not accurate, and that you get a notification when that happens.",
+          "Plan around that. Do not change the hours the day before a holiday and assume they are live. Check the profile yourself, signed out, the way a customer sees it.",
+          "If an edit is rejected, the same page links to the appeal process. Fix the cause: use the exact business name that is on the licence and the sign, and do not add a keyword to the name.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Read the reviews and reply",
+        paras: [
+          "The [review guide](https://support.google.com/business/answer/3474050) explains how to read and reply to reviews, and states that your business must be verified before you can reply. It also points to the content policies and the way to flag a review that breaks them.",
+          "Reply to every review, good or bad, in two or three sentences. Thank the customer, name the job, and say what you did or will do. Do not argue, and do not offer money in public to change a rating.",
+          "Then ask for reviews the honest way: a text after the job, with a direct link, and nothing offered in exchange. A steady trickle of real reviews beats a burst that looks bought.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos that show the work",
+        paras: [
+          "Upload photos of finished jobs, the crew, the van and the yard if you have one. Take them in daylight, keep them sharp, and add a short caption with the town and the job.",
+          "Do not use stock photos of a model in a hard hat. Customers in a small market recognise the houses, and a real photo of a real roof is the strongest local signal you can put on the profile.",
+          "Replace the set a few times a year so the profile does not look abandoned, and add photos of seasonal work when the season turns.",
+        ],
+      },
+      {
+        id: "measure",
+        h2: "Measure the profile like a channel",
+        paras: [
+          "Track three things each month: the calls from the profile, the direction requests, and the searches that showed the profile. Then compare them with the calls your team logs.",
+          "A missed call is a lost job. Missed-call text-back covers the gap and puts the lead in the same inbox as the form, so you can see which channel paid.",
+          "The [local SEO services](/local-seo-services) page covers the profile work in the plan. To go through your own profile and site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does a Google Business Profile edit take?",
+        a: "Google states that edits are usually reviewed in about 10 minutes, but can sometimes take up to 30 days. Check the profile signed out before you rely on a change.",
+      },
+      {
+        q: "Do I need to verify the profile to reply to reviews?",
+        a: "Yes. Google's review guide states that your business must be verified before you can reply to reviews on your profile.",
+      },
+      {
+        q: "Can Renov Reach manage my Google Business Profile?",
+        a: "Yes. The monthly plan includes profile work: categories, services, hours, photos and review requests. You keep ownership of the profile and the account.",
+      },
+      {
+        q: "Do you guarantee a place in the map pack?",
+        a: "No. Google controls its results and does not sell placement. We improve the profile and the pages, and we report what changed.",
+      },
+    ],
+    sources: [
+      {
+        label: "Tips to improve local ranking: verification, complete and accurate business information, and why inaccurate info can keep a profile out of results",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/7091",
+      },
+      {
+        label: "Edit your Business Profile: the fields you can change, including address, hours, contact info and photos",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3039617",
+      },
+      {
+        label: "What happens to profile edits: review time of about 10 minutes and up to 30 days, plus Google-initiated updates",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038311",
+      },
+      {
+        label: "Manage customer reviews: verification before replying, how to reply, and how to flag a review that breaks the content policies",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3474050",
+      },
+    ],
+    relatedPages: [
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "Review request automation", href: "/services#google-review-automation" },
+    ],
+    related: ["contractor-review-requests-without-fake-reviews", "contractor-service-page-seo-checklist"],
+  },
+  {
+    slug: "contractor-review-requests-without-fake-reviews",
+    published: true,
+    market: "All markets",
+    marketHref: "/local-seo-services",
+    trade: "Reviews",
+    tradeHref: "/services#google-review-automation",
+    title: "Contractor Review Requests Without Fake Reviews",
+    description:
+      "The FTC rule bans buying or selling fake reviews. Here is how contractors ask for real reviews by text, reply to them and show them without breaking the rules.",
+    h1: "Review requests for contractors: ask honestly, show the proof",
+    dek: "Reviews are the cheapest trust signal a contractor has, and the easiest way to get into trouble with a regulator.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "The FTC's Consumer Reviews and Testimonials Rule took effect on October 21, 2024, and it bans selling or buying fake reviews and buying positive or negative reviews.",
+      "Ask after the job, by text, with a direct link to your profile, and offer nothing in exchange.",
+      "Reply to every review. Google requires a verified business before you can reply.",
+      "Do not mark up your own reviews with rating data. Google recommends review and rating markup for sites that publish reviews about other businesses.",
+    ],
+    sections: [
+      {
+        id: "rule",
+        h2: "Know the rule before you ask",
+        paras: [
+          "The Federal Trade Commission's [Consumer Reviews and Testimonials Rule](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) took effect on October 21, 2024. The [Federal Register notice](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials) states that it prohibits selling or purchasing fake consumer reviews or testimonials, buying positive or negative reviews, certain insider reviews without disclosure, company-controlled review sites that pretend to be independent, certain review suppression practices, and selling fake social media influence.",
+          "Translated for a contractor: do not buy reviews, do not write them for a customer, do not have your cousin post five of them, and do not bury the bad ones by swapping the product or the page.",
+          "The rule does not stop you from asking. Asking a real customer for an honest review is normal, expected work. The line is payment, pressure and invention.",
+        ],
+      },
+      {
+        id: "ask",
+        h2: "Ask at the right moment",
+        paras: [
+          "The right moment is while the job is still fresh and the customer is pleased: the same day for a repair, the day after for an install. A text with one link is the least intrusive way to ask.",
+          "Write two lines. Say thank you, and ask for a short review about the work. If the customer is standing in front of you, say the same thing out loud and let them decide. Never take a phone and type the review yourself.",
+          "Do not screen customers for their mood and only ask the happy ones. If you ask, ask everyone, and answer what comes back.",
+          "Say what the review is for, and keep the ask short: \"If you have a minute, a short review about the repair helps other people in town find us.\" That is the whole message. A long message with three links gets ignored, and a message that promises a gift gets a review that is not worth having.",
+        ],
+      },
+      {
+        id: "reply",
+        h2: "Reply to everything",
+        paras: [
+          "Google's [review guide](https://support.google.com/business/answer/3474050) explains how to read and reply to reviews and states that your business must be verified before you can reply. A reply is a public answer to the next customer, not just to the reviewer.",
+          "For a five-star review, name the job and thank them. For a one-star review, say what you understand happened, what you will do, and how to reach you. Keep it short and keep it civil.",
+          "If a review clearly breaks Google's content policies, use the flag process the same page links to. Do not report a review only because it is negative.",
+        ],
+      },
+      {
+        id: "show",
+        h2: "Show reviews on the site, the simple way",
+        paras: [
+          "On your own pages, quote the review text, the first name and the job, and link to the profile so a reader can check it. That is honest and it needs no plugin.",
+          "Be careful with rating markup. Google's [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) describes the review and aggregate rating properties as recommended for sites that capture reviews about other local businesses. Marking up your own reviews to win a star rating in search is not the use Google describes.",
+          "A simple rule: quote and link. Do not decorate.",
+        ],
+      },
+      {
+        id: "bad",
+        h2: "Handle a bad review without drama",
+        paras: [
+          "Answer once, in public, in plain words. Say what you did, what you will do, and how to reach you. Then take the conversation to the phone.",
+          "Do not offer a refund in exchange for deleting a review. That is the kind of suppression practice the rule addresses, and it reads badly to every future customer who sees it.",
+          "Then fix the cause. If two reviews mention the same late arrival, the schedule is the problem, not the reviews. A contractor who says so in the reply earns more trust than one who argues.",
+        ],
+      },
+      {
+        id: "system",
+        h2: "Put the ask in the workflow",
+        paras: [
+          "A review request that depends on memory does not happen. Put it where the job closes: the invoice, the payment link or the job sheet. One text, one link, one reminder after three days, then stop.",
+          "Track how many requests go out and how many reviews arrive, and read them each week. The words customers use in reviews are also good page copy for the next service page.",
+          "The [local SEO services](/local-seo-services) page covers review requests in the plan. To set this up on your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I offer a discount for a review?",
+        a: "Do not. The FTC rule bans buying reviews, and an offer in exchange for a review is exactly the practice it targets. Ask for an honest review and offer nothing.",
+      },
+      {
+        q: "Can I write a review for a customer who is not online?",
+        a: "No. A review must come from the customer. Writing one yourself, or having an employee or relative write it, is the kind of fake review the FTC rule prohibits.",
+      },
+      {
+        q: "How many reviews should a contractor have?",
+        a: "There is no target number. A steady flow of recent, real reviews from the work you actually did is worth more than a large number that arrived in one week.",
+      },
+      {
+        q: "Does Renov Reach write reviews for clients?",
+        a: "No. We set up the request by text and the link, and we never write, buy or trade a review. The customer writes what they think.",
+      },
+    ],
+    sources: [
+      {
+        label: "The Consumer Reviews and Testimonials Rule: questions and answers on fake reviews, insider reviews and review suppression",
+        publisher: "Federal Trade Commission",
+        url: "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+      },
+      {
+        label: "Trade Regulation Rule on the Use of Consumer Reviews and Testimonials: what the rule prohibits, effective October 21, 2024",
+        publisher: "Federal Register",
+        url: "https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials",
+      },
+      {
+        label: "Manage customer reviews: verification before replying, how to reply, and the process to flag a review",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3474050",
+      },
+      {
+        label: "LocalBusiness structured data: review and aggregate rating properties, recommended for sites that publish reviews about other businesses",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      },
+    ],
+    relatedPages: [
+      { label: "Review request automation", href: "/services#google-review-automation" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Google Business Profile guide", href: "/blog/google-business-profile-for-contractors" },
+    ],
+    related: ["google-business-profile-for-contractors", "contractor-service-page-seo-checklist"],
+  },
+  {
+    slug: "contractor-website-speed-core-web-vitals",
+    published: true,
+    market: "All markets",
+    marketHref: "/website-design-for-contractors",
+    trade: "Website",
+    tradeHref: "/website-design-for-contractors",
+    title: "Contractor Website Speed and Core Web Vitals",
+    description:
+      "LCP under 2.5 seconds, INP under 200 milliseconds, CLS under 0.1. What the numbers mean for a contractor site, and what usually makes it slow.",
+    h1: "Website speed for contractors: the three numbers that matter",
+    dek: "A booking widget, a map, three fonts and a chat bubble can turn a fast page into a slow one. Fix the order, not the budget.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "Google's guidance is a largest contentful paint of 2.5 seconds or less, an interaction to next paint of 200 milliseconds or less, and a layout shift of 0.1 or less.",
+      "The targets apply at the 75th percentile of page loads, split between mobile and desktop.",
+      "Third-party embeds are the usual cause of slow contractor pages, not the text or the photos.",
+      "Measure in the field with PageSpeed Insights and Search Console before you rebuild anything.",
+    ],
+    sections: [
+      {
+        id: "numbers",
+        h2: "Three numbers, in plain words",
+        paras: [
+          "Google's [Core Web Vitals guide](https://web.dev/articles/vitals) sets three thresholds. Largest contentful paint, which is when the main part of the page appears, should happen within 2.5 seconds of the page starting to load. Interaction to next paint, which is how fast the page responds to a tap, should be 200 milliseconds or less. Cumulative layout shift, which is how much the page jumps while it loads, should be 0.1 or less.",
+          "The same guide says to judge at the 75th percentile of page loads, split between mobile and desktop. That means the slowest quarter of your visitors matter. A page that loads in a second on a laptop in an office can still fail for a customer on a phone in a basement.",
+          "You do not need to explain this to a customer. You need it to be true, because a slow page loses the tap before the visitor sees the phone number.",
+        ],
+      },
+      {
+        id: "embeds",
+        h2: "The usual cause is an embed",
+        paras: [
+          "A contractor site usually loads a booking calendar, a map, a chat widget, a review widget and two web fonts before the main heading appears. Each one is a separate request, and some of them load a whole application.",
+          "The fix is order, not deletion. Show the headline, the phone number and the form first, then load the calendar when the visitor reaches it or taps the booking button. That is exactly the change we made on this site for the booking calendar, and it keeps the feature without paying for it on the first screen.",
+          "Check what each script does before you remove it. A chat widget that nobody answers is worth deleting. A calendar that closes jobs is worth keeping, loaded later.",
+        ],
+      },
+      {
+        id: "images",
+        h2: "Photos are proof, so make them small",
+        paras: [
+          "Job photos are the best content on a contractor site and the easiest way to slow it down. A phone photo is often four to eight megabytes. Twenty of them on one page is a slow page on any connection.",
+          "Resize the image to the size it is shown at, save it as WebP or JPEG, and set the width and height in the markup so the page does not jump while it loads. Name the file for the job and the town, and write real alt text, because Google's guidance names alt text as a place to use the words people search with.",
+          "Then keep the file. The original is your record for the next estimate, and it does not belong on the page.",
+        ],
+      },
+      {
+        id: "fonts",
+        h2: "Fonts, scripts and the rest",
+        paras: [
+          "Each font file is a download before text can paint. Two families with a few weights are enough for a contractor site. Load them from your own domain rather than a third party, and let the system font show first.",
+          "Audit the scripts once a year. Tracking tags pile up as agencies change, and each one costs time. Keep the two you actually read and remove the rest.",
+          "If your site runs on a page builder with forty plugins, the speed problem is structural. A static build with a fast host is usually cheaper to run over three years than a slow site that loses calls.",
+        ],
+      },
+      {
+        id: "measure",
+        h2: "Measure in the field, not in the office",
+        paras: [
+          "Start with [PageSpeed Insights](https://pagespeed.web.dev/), which reports both lab and field data for a URL. Then open the Core Web Vitals report in Search Console, which groups your real URLs by status. Google documents that report, and it is the one that reflects your visitors.",
+          "Fix the pages that get traffic first. A slow contact page on the path to every lead is worth more than a slow blog archive. Recheck after each change, and write down the before and after numbers.",
+          "Do not chase a perfect score. A 100 in a lab tool on a developer machine says little about a customer on a phone. The field data and the call log are the truth.",
+        ],
+      },
+      {
+        id: "tradeoff",
+        h2: "Never trade the phone for a score",
+        paras: [
+          "Speed is a means, not the goal. A page that loads in one second but hides the phone number has failed. A page that loads in three seconds with a tap-to-call button above it still gets the job.",
+          "Keep the phone number visible, keep the form short, and keep the booking tool. Then make it fast. In that order.",
+          "The [website design](/website-design-for-contractors) page covers the build and hosting that come with the plan. To look at your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What are good Core Web Vitals scores?",
+        a: "Google's guidance is a largest contentful paint of 2.5 seconds or less, an interaction to next paint of 200 milliseconds or less, and a cumulative layout shift of 0.1 or less, measured at the 75th percentile of page loads.",
+      },
+      {
+        q: "Will a faster site rank higher?",
+        a: "Nobody can promise a position, and speed is one signal among many. A faster site does keep more of the visitors you already get, which is a result you can see in the call log.",
+      },
+      {
+        q: "How do I check my own site?",
+        a: "Run the URL through PageSpeed Insights, then open the Core Web Vitals report in Search Console. The second one uses your real visitors' data, so it is the one to track.",
+      },
+      {
+        q: "Do you rebuild the site or fix the current one?",
+        a: "We look first. If the current site is fast and has clear service pages, we keep it and fix the pages. If it is slow at the foundation, we rebuild it inside the same monthly price.",
+      },
+    ],
+    sources: [
+      {
+        label: "Core Web Vitals: the LCP 2.5 second, INP 200 millisecond and CLS 0.1 thresholds, and the 75th percentile rule",
+        publisher: "web.dev, Chrome team",
+        url: "https://web.dev/articles/vitals",
+      },
+      {
+        label: "PageSpeed Insights: lab and field performance data for a single URL",
+        publisher: "Google",
+        url: "https://pagespeed.web.dev/",
+      },
+      {
+        label: "Google Search Essentials: using the words people search with in alt text and link text",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["contractor-service-page-seo-checklist", "contractor-service-area-pages-without-doorway-pages"],
+  },
+  {
+    slug: "contractor-service-area-pages-without-doorway-pages",
+    published: true,
+    market: "All markets",
+    marketHref: "/local-seo-services",
+    trade: "Local SEO",
+    tradeHref: "/local-seo-services",
+    title: "Service Area Pages That Are Not Doorway Pages",
+    description:
+      "Google's spam policies name pages made for city queries that funnel users to one page. Here is how to write service area pages that help the reader.",
+    h1: "Service area pages: how to cover towns without doorway pages",
+    dek: "A page for every town you drive to can bring calls or can be the exact thing Google calls doorway abuse. The difference is what is on the page.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "Google's spam policies define doorway abuse to include pages targeted at specific regions or cities that funnel users to one page.",
+      "Substantially similar pages that are closer to search results than a clear hierarchy are also listed as doorway abuse.",
+      "Keyword stuffing includes blocks of text that list cities and regions a page is trying to rank for.",
+      "Write a page only for a town you really serve, and put the work, the travel, the permits and the local conditions on it.",
+    ],
+    sections: [
+      {
+        id: "line",
+        h2: "Where the line is",
+        paras: [
+          "Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) define doorway abuse as pages created to rank for specific, similar search queries that lead users to intermediate pages that are not as useful as the final destination. The examples include multiple domain names or pages targeted at specific regions or cities that funnel users to one page, and substantially similar pages that are closer to search results than a clearly defined, browseable hierarchy.",
+          "Read that twice. The problem is not that a plumber has a page for a town. The problem is a page that exists only to catch a query and then pushes the reader to the real page, with nothing of its own to offer.",
+          "The same policy lists keyword stuffing, with the example of blocks of text that list cities and regions a page is trying to rank for. A footer with forty town names is that block. It does not help the reader and it is named in the policy.",
+        ],
+      },
+      {
+        id: "work",
+        h2: "Put the actual work on the page",
+        paras: [
+          "A good service area page answers four questions: what you do there, how far you drive and how fast you can arrive, what is different about the work in that place, and what proof you have.",
+          "The third question is the one that makes the page useful. In a coastal town the answer is salt air and wind ratings. In a farm county it is rural water lines, well systems and long driveways. In an old river town it is clay soil, mature trees and sewer lines from another era.",
+          "Use real facts with a source, the way we do on our city pages. A number from a city water report or a county climate summary is local knowledge. A sentence that swaps the town name into the same paragraph as the last town is not.",
+        ],
+      },
+      {
+        id: "offices",
+        h2: "Do not invent an office",
+        paras: [
+          "The fastest way to look local is to claim a local address. Do not do it. A virtual office, a mailbox or a friend's shop is a false claim if a customer would read the page and expect a yard full of vans.",
+          "The same rule applies to markup. Google's [LocalBusiness structured data](https://developers.google.com/search/docs/appearance/structured-data/local-business) asks for the business name and address. If you do not have a public location, leave the address out rather than fill it with a false one.",
+          "Say what is true: we serve these towns from this base, and here is how far we drive. Customers respect a clear service area. They do not forgive a fake storefront.",
+        ],
+      },
+      {
+        id: "how-many",
+        h2: "How many pages",
+        paras: [
+          "Count the towns you have actually worked in during the last year. Those get a page. The next ring of towns gets a mention on the service area page and nothing more, until you have a job, a photo and a story to tell.",
+          "Ten good pages beat sixty copies. If a page cannot name a job, a street, a permit office or a local condition, it is not ready, and publishing it adds risk rather than reach.",
+          "Write each page yourself or with someone who has been on the jobs. The details are the whole value, and they do not come from a template.",
+        ],
+      },
+      {
+        id: "links",
+        h2: "Link them so a reader can find them",
+        paras: [
+          "Link each service area page from the main service area page, from the footer, and from the matching service page. Google's guidance is to make links crawlable so Search can find the pages through the links on your site.",
+          "Use the town name as the link text. \"Plumbing in Perry\" tells the reader and the crawler what is on the other side. \"Learn more\" tells nobody anything.",
+          "Then check the chain from the home page to each town page in two clicks. If it takes four, the page is buried and the reader will not find it either.",
+        ],
+      },
+      {
+        id: "measure",
+        h2: "Measure and prune",
+        paras: [
+          "Watch each page in Search Console for three months. If a page gets no impressions for the service plus the town, it is either the wrong town or the wrong page. Fix it or merge it.",
+          "Pruning is normal. A site with twenty strong pages and a clear structure is easier to maintain than one with eighty thin pages, and the reader gets a better answer.",
+          "The [local SEO services](/local-seo-services) page covers the page structure in the plan, and the [contractor SEO](/contractor-seo) page covers the wider work. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a page for each city bad for SEO?",
+        a: "Not by itself. Google's spam policies target pages made only to catch a query and funnel readers to another page, and near-identical pages. A page with real local work and detail is a normal, useful page.",
+      },
+      {
+        q: "How many town names should go in the footer?",
+        a: "Only the towns with a real page, or none at all. Google's keyword stuffing example names blocks of text that list cities and regions a page is trying to rank for.",
+      },
+      {
+        q: "Can I use the same text and change the town name?",
+        a: "No. That is the pattern the policy describes as substantially similar pages. Write each page from the work you have done there.",
+      },
+      {
+        q: "Do you claim an office in each city?",
+        a: "No. Renov Reach works remotely and does not claim a local address, a local crew or local clients in any market.",
+      },
+    ],
+    sources: [
+      {
+        label: "Spam policies: doorway abuse examples, including pages targeted at regions or cities that funnel users to one page, and keyword stuffing with city lists",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials/spam-policies",
+      },
+      {
+        label: "Google Search Essentials: crawlable links, useful content and the key best practices",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "LocalBusiness structured data: required name and address properties",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      },
+    ],
+    relatedPages: [
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["contractor-service-page-seo-checklist", "google-business-profile-for-contractors"],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);

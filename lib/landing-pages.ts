@@ -810,7 +810,7 @@ export const cityPages: LandingPage[] = [
         h2: "Weather-driven demand, planned ahead",
         paras: [
           "Spring hail means roof inspections. Summer heat means cooling repair. Winter freezes mean burst pipes and heating calls. We publish pages and articles before each season so they are indexed when demand arrives.",
-          "Text-back covers the calls you miss while you are on a roof or under a house, and every lead lands in one inbox.",
+          "Text-back covers the calls you miss while you are on a roof or under a house, and every lead lands in one inbox. The local guides go into the detail: [hail, wind and roofing permits](/blog/enid-roofing-hail-wind-and-registration), [heat, freeze and HVAC permits](/blog/enid-hvac-heat-freeze-and-permits), and [well water, lead and frozen pipes](/blog/enid-plumbing-groundwater-lead-and-freezes).",
         ],
       },
       {
