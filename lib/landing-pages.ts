@@ -679,7 +679,7 @@ export const cityPages: LandingPage[] = [
         h2: "What the monthly plan covers in El Paso",
         paras: [
           "One invoice covers the website and hosting, local SEO, Google Business Profile work, weekly articles, missed-call text-back, review requests, quote forms and CRM. It is $297 a month with a $0 setup fee, and you can cancel any month.",
-          "Cooling and roofing carry most of the search demand in the desert, so those pages come first: [HVAC marketing](/hvac-marketing) and [roofing company marketing](/roofing-company-marketing). The rest are on the [services page](/services).",
+          "Cooling and roofing carry most of the search demand in the desert, so those pages come first: [HVAC marketing](/hvac-marketing) and [roofing company marketing](/roofing-company-marketing). The rest are on the [services page](/services). The guide to [AC and swamp cooler pages in El Paso](/blog/el-paso-ac-and-swamp-cooler-pages) shows the page structure we would build first.",
         ],
       },
     ],

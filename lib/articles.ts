@@ -57,6 +57,11 @@ const laredo = {
   marketHref: "/seo-for-contractors-laredo",
 };
 
+const elPaso = {
+  market: "El Paso, TX",
+  marketHref: "/seo-for-contractors-el-paso",
+};
+
 export const articles: Article[] = [
   {
     slug: "indianapolis-plumber-frozen-burst-pipes",
@@ -485,7 +490,7 @@ export const articles: Article[] = [
     tradeHref: "/local-seo-services",
     title: "Bilingual Google Business Profile in Laredo",
     description:
-      "86.8% of Laredo residents age 5 and over speak a language other than English at home. Here is how a contractor profile and site should carry English and Spanish.",
+      "86.8% of Laredo residents age 5 and over speak a language other than English at home. Here is how a profile and site should carry both languages.",
     h1: "Build a bilingual Google Business Profile for Laredo crews",
     dek: "Most households in Laredo speak Spanish at home. A profile and a website written in one language leave the other half of the street to your competitor.",
     datePublished: "2026-12-23",
@@ -881,6 +886,384 @@ export const articles: Article[] = [
       { label: "Laredo contractor SEO", href: "/seo-for-contractors-laredo" },
     ],
     related: ["laredo-bilingual-google-business-profile", "laredo-emergency-ac-repair-calls"],
+  },
+  {
+    slug: "el-paso-ac-and-swamp-cooler-pages",
+    published: true,
+    ...elPaso,
+    trade: "HVAC",
+    tradeHref: "/hvac-marketing",
+    title: "AC Repair Marketing in El Paso: Cooling Pages",
+    description:
+      "El Paso averages 26 days at 100°F or hotter. Here are the AC repair, replacement and evaporative cooler pages that turn desert cooling searches into calls.",
+    h1: "AC repair and swamp cooler marketing in El Paso",
+    dek: "El Paso gets about 26 triple-digit days in a normal year. Two kinds of cooling equipment do the work, and each one needs its own pages.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "El Paso averaged 26 days at 100°F or hotter per year from 1991 to 2020, per the National Weather Service.",
+      "Refrigerated AC and evaporative coolers need separate pages. A homeowner searching for swamp cooler service is not shopping for a new condenser.",
+      "Put the response time and the service area at the top of the page. Cooling searches in July are urgent.",
+      "Missed-call text-back keeps a hot-weather caller with you while your crew is on another roof.",
+    ],
+    sections: [
+      {
+        id: "the-number",
+        h2: "Start with the cooling load, not with a slogan",
+        paras: [
+          "The National Weather Service office in El Paso keeps the records for the city. From 1991 to 2020, El Paso averaged 26 days a year at 100°F or hotter. The city has reached 100°F or higher 2,193 times since 1887, and 2023 set the record with 70 such days, including a run of 44 in a row from June 16 to July 29.",
+          "The [NWS climate normals](https://www.weather.gov/epz/epz_area_climate) put the normal June high at 97.1°F and the normal July high at 95.8°F, with July and August carrying most of the year's rain. So the cooling season starts in May and does not stop until late September, and the load lands on equipment that runs near its limit for months.",
+          "That is what your customer is living through when they search. They do not want a brand story. They want cold air today.",
+        ],
+      },
+      {
+        id: "two-systems",
+        h2: "Two cooling systems, two page sets",
+        paras: [
+          "El Paso has both refrigerated air conditioning and evaporative coolers, and the two are sold, serviced and priced differently. One page for \"cooling\" serves neither.",
+          "The Department of Energy explains why coolers suit this climate: air passes over water-saturated pads and drops 15°F to 40°F before it enters the home, and the equipment costs about half as much to install as central air while using about a quarter of the energy. It also needs a water supply and more frequent maintenance than a condenser.",
+        ],
+        bullets: [
+          "AC repair: no cold air, frozen coil, short cycling, tripped breaker, refrigerant leak.",
+          "AC replacement: age of the unit, SEER2 comparison, line set and duct work, financing if you offer it.",
+          "AC maintenance: spring tune-up, filter size, coil cleaning, and what a tune-up includes.",
+          "Evaporative cooler repair: no water, pad scale, pump failure, belt, fan bearing, water smell.",
+          "Cooler maintenance and shutdown: pad replacement, pan cleaning, winter drain-down.",
+          "Cooler to refrigerated conversion: what changes, what it costs, and what the customer gains and loses.",
+        ],
+      },
+      {
+        id: "cooler-pages",
+        h2: "Write the swamp cooler pages like a local",
+        paras: [
+          "A homeowner in the Northeast does not know what a swamp cooler is. A homeowner in El Paso has one on the roof and calls it a cooler. Use the word they use, and use both names once so search engines and readers connect them.",
+          "The Department of Energy's [evaporative cooler guidance](https://www.energy.gov/energysaver/home-cooling-systems/evaporative-coolers) says pads should be checked monthly in hot climates where the unit runs often, and replaced at least twice in a cooling season. That fact alone makes a useful service page: most cooler problems in July are pad, water or belt problems, and the customer can be told what a service visit covers before they call.",
+          "Add the monsoon problem too. In humid weather a cooler cools poorly by design, and customers call it broken. A short section that explains this, and says when a technician should still come out, prevents angry service calls and earns trust.",
+        ],
+      },
+      {
+        id: "profile",
+        h2: "Set the profile for the season",
+        paras: [
+          "Your Google Business Profile is what shows up for \"ac repair near me\" on a phone. It needs the cooling work listed as services, real hours including weekend and after-hours if you answer then, and photos of actual installs rather than stock images.",
+          "Add the seasonal offer as a post in May, not in August. List the neighborhoods and towns you cover in the service area: the west side, the northeast, Horizon City, Socorro, San Elizario, Canutillo and Santa Teresa if those are real for you. Do not list an area you will not drive to.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "Publish before the heat, not during it",
+        paras: [
+          "Pages take weeks to settle in search results. A cooling page published in July misses the July calls. The work belongs in March and April: write and publish the repair, replacement and cooler pages, then let them index before the first 100°F day.",
+          "The same rule runs the other way in winter. El Paso's mean first freeze is November 13, so the heating and frozen pipe pages should be live by October. [HVAC marketing](/hvac-marketing) covers the full page set for both seasons.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer the phone when it is 104°F",
+        paras: [
+          "In cooling season the phone rings while your technician is on a roof with gloves on. A call that goes to voicemail is usually a call to the next company. Missed-call text-back sends a short message with your booking link within seconds, so the caller stays with you.",
+          "Then ask for the review after the job, by text, with a direct link. Reviews that name the work, such as a cooler pad replacement in the northeast, help the next person decide. Never offer anything in exchange for a review.",
+          "If you want this built for your company, [book a 15-minute call](/contact). The plan is $297 a month with a $0 setup fee, month to month. The city page has the wider picture: [SEO for contractors in El Paso](/seo-for-contractors-el-paso).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Should a swamp cooler company and an AC company use the same pages?",
+        a: "No. Evaporative cooler service and refrigerated AC repair are different searches, different equipment and different prices. Each needs its own page with its own answers. One company can rank for both with separate pages.",
+      },
+      {
+        q: "How hot does El Paso get in a normal year?",
+        a: "From 1991 to 2020, El Paso averaged 26 days a year at 100°F or hotter, according to the National Weather Service office in El Paso. The record is 70 days, set in 2023.",
+      },
+      {
+        q: "Do you have an El Paso office?",
+        a: "No. Renov Reach works remotely with contractors across the United States, including El Paso. We do not claim a local address or a local crew.",
+      },
+      {
+        q: "What does the $297 plan include for an HVAC company?",
+        a: "A fast website with a page for each service, local SEO, Google Business Profile work, weekly articles, missed-call text-back, review requests, quote forms and a lead CRM. $297 a month, $0 setup, month to month.",
+      },
+    ],
+    sources: [
+      {
+        label: "El Paso's 100 degree days: the 1991-2020 average, the record year and the longest streak",
+        publisher: "National Weather Service, El Paso",
+        url: "https://www.weather.gov/epz/elpaso_100_degree_page",
+      },
+      {
+        label: "1991-2020 climate normals for El Paso, including monthly normal highs and rainfall",
+        publisher: "National Weather Service, El Paso",
+        url: "https://www.weather.gov/epz/epz_area_climate",
+      },
+      {
+        label: "Evaporative coolers: how the cooling works, the energy use and the maintenance schedule",
+        publisher: "U.S. Department of Energy, Energy Saver",
+        url: "https://www.energy.gov/energysaver/home-cooling-systems/evaporative-coolers",
+      },
+      {
+        label: "El Paso extreme weather records, including the mean date of the first freeze in fall",
+        publisher: "National Weather Service, El Paso",
+        url: "https://www.weather.gov/epz/elpaso_extreme_weather",
+      },
+    ],
+    relatedPages: [
+      { label: "HVAC marketing", href: "/hvac-marketing" },
+      { label: "El Paso contractor SEO", href: "/seo-for-contractors-el-paso" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+    ],
+    related: ["el-paso-roofing-sun-and-monsoon", "el-paso-plumbing-slab-leaks"],
+  },
+  {
+    slug: "el-paso-roofing-sun-and-monsoon",
+    published: true,
+    ...elPaso,
+    trade: "Roofing",
+    tradeHref: "/roofing-company-marketing",
+    title: "Roofing SEO in El Paso: Sun, Wind and Monsoon",
+    description:
+      "El Paso gets 8.8 inches of rain a year and most of it in three months. Here are the roofing pages, coating content and storm follow-up that win local jobs.",
+    h1: "Roofing marketing in El Paso: sun, wind and the monsoon",
+    dek: "A desert roof fails in two ways: slow sun damage that nobody notices, and one monsoon storm that finds every weak flashing detail.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "El Paso averages 8.78 inches of rain a year, and July, August and September bring more than half of it.",
+      "Cool roof coatings are a real product, not a pitch: the Department of Energy reports reflective surfaces can stay more than 50°F cooler than a dark roof in summer sun.",
+      "Write a page for roof leaks under \"monsoon\", because that is the word customers use in July and August.",
+      "Have the inspection and repair pages live by June, before the first storm, and keep a photo set of real local roofs.",
+    ],
+    sections: [
+      {
+        id: "the-rain",
+        h2: "The rain is real, and it arrives in a hurry",
+        paras: [
+          "The [1991-2020 normals](https://www.weather.gov/epz/epz_area_climate) for El Paso show 8.78 inches of rain in a year, and the monthly split matters more than the total: July 1.58, August 1.67, September 1.52. May brings 0.43 and April 0.17. Three months carry more than half the year's water.",
+          "That pattern produces the same call every July: a ceiling stain after the first hard storm, on a roof nobody looked at since the spring. The customer did not plan to buy a roof. They want the leak stopped before the next one.",
+        ],
+      },
+      {
+        id: "sun",
+        h2: "Sun damage is the slow half of the problem",
+        paras: [
+          "Desert sun breaks down shingles, sealants and coatings long before it rips them off. Homeowners see chalky granules in the gutter, cracking around vents, or a dark patch where a sealant has failed, and they wait.",
+          "Coatings are the product that fits this climate, and the pitch is honest: the Department of Energy's [cool roof guide](https://www.energy.gov/energysaver/cool-roofs) reports that conventional roofs can reach 150°F or more on a sunny afternoon, while a reflective roof can stay more than 50°F cooler under the same conditions. On a flat or low-slope roof, that is a comfort and energy argument a customer can feel in the room below.",
+          "Say plainly what a coating does and does not fix. It will not repair a wet deck or a failed membrane. It does extend the life of a sound roof. That honesty is what turns a coating question into a coating job.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages an El Paso roofing company needs",
+        paras: [
+          "One \"roofing\" page leaves most of the local searches without a landing place. Split the work by job and by material.",
+        ],
+        bullets: [
+          "Roof leak repair and storm damage, with the words \"monsoon\" and \"storm\" in the copy.",
+          "Roof inspection, and what the inspection covers, including photographing the attic side if you check it.",
+          "Shingle roof replacement, with material options and the wind rating of each.",
+          "Flat and low-slope roof repair, foam or membrane, because this stock is common here.",
+          "Roof coating and cool roof coating, with the reflectance and emittance explained in plain words.",
+          "Metal roofing, including how painted metal compares with the bare or clear-coated product.",
+        ],
+      },
+      {
+        id: "storm-posts",
+        h2: "Run the storm clock all summer",
+        paras: [
+          "When a monsoon cell drops rain on one side of the Franklin Mountains and not the other, search volume for roof leaks jumps the next morning. A page published in June is indexed by then. A page published after the storm is late for the calls that pay for the year.",
+          "Keep a set of before-and-after photos from real local jobs, ready to post. Owners share storm photos, and a profile post with a real roof and a real street beats a stock image every time. Do not invent a job or borrow a photo from another company.",
+        ],
+      },
+      {
+        id: "trust",
+        h2: "Answer the questions a storm customer asks",
+        paras: [
+          "After a leak, three questions decide who gets the call, and most roofing websites do not answer any of them.",
+        ],
+        bullets: [
+          "Can you come out this week, and does the visit cost anything?",
+          "Can you tarp it today if rain is coming back?",
+          "Will my insurance cover it, and what do you give me for the claim?",
+          "Do you pull permits, and who handles the inspection?",
+        ],
+      },
+      {
+        id: "worth-it",
+        h2: "Measure the calls, then decide",
+        paras: [
+          "Track which page each call came from and what the job was worth. Most roofing companies find one page earns far more than the rest, and it is rarely the one they expected.",
+          "The [roofing company marketing](/roofing-company-marketing) page covers the full page set. For the local picture, see [SEO for contractors in El Paso](/seo-for-contractors-el-paso). To talk through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is there roofing work in El Paso in winter?",
+        a: "Yes. The mean first freeze is November 13 and winter days are often clear and mild, so many crews install through the cooler months. That is also the quiet season for storm searches, which makes it the right time to build the pages.",
+      },
+      {
+        q: "How much rain does El Paso get in the monsoon?",
+        a: "The 1991-2020 normals show 1.58 inches in July, 1.67 in August and 1.52 in September, against 8.78 inches for the whole year.",
+      },
+      {
+        q: "Do roof coatings really lower the temperature in the house?",
+        a: "The Department of Energy reports that a reflective roof can stay more than 50°F cooler than a conventional roof on a sunny summer afternoon, which lowers the heat coming through the roof. A coating will not fix a wet deck or a failed membrane.",
+      },
+      {
+        q: "Do you guarantee a ranking or a number of leads?",
+        a: "No. Nobody can promise a position in Google for a local service. We build the pages, the profile and the follow-up that give you a fair chance, and we report what changed each month.",
+      },
+    ],
+    sources: [
+      {
+        label: "1991-2020 climate normals for El Paso: monthly rainfall and normal high temperatures",
+        publisher: "National Weather Service, El Paso",
+        url: "https://www.weather.gov/epz/epz_area_climate",
+      },
+      {
+        label: "Cool roofs: surface temperature, reflectance and the climates where they save the most energy",
+        publisher: "U.S. Department of Energy, Energy Saver",
+        url: "https://www.energy.gov/energysaver/cool-roofs",
+      },
+      {
+        label: "El Paso extreme weather records, including the mean first freeze date and the hottest readings",
+        publisher: "National Weather Service, El Paso",
+        url: "https://www.weather.gov/epz/elpaso_extreme_weather",
+      },
+    ],
+    relatedPages: [
+      { label: "Roofing company marketing", href: "/roofing-company-marketing" },
+      { label: "El Paso contractor SEO", href: "/seo-for-contractors-el-paso" },
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+    ],
+    related: ["el-paso-ac-and-swamp-cooler-pages", "el-paso-plumbing-slab-leaks"],
+  },
+  {
+    slug: "el-paso-plumbing-slab-leaks",
+    published: true,
+    ...elPaso,
+    trade: "Plumbing",
+    tradeHref: "/plumber-marketing",
+    title: "Plumber Marketing in El Paso: Slab Leaks and Scale",
+    description:
+      "El Paso water is hard, homes sit on slabs, and the first freeze comes in November. Here are the plumbing pages and profile work that win those searches.",
+    h1: "Plumbing marketing in El Paso: slab leaks, scale and the first freeze",
+    dek: "Hard water wears on the equipment, a slab hides the leak, and a November freeze finds every exposed line.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "El Paso Water describes the city's water as moderately hard to hard, so scale and water heater sediment are local selling points.",
+      "Teach the meter test on your leak page: with every tap off, a moving dial means a leak.",
+      "The mean first freeze is November 13, with the latest on record on December 20, so the frozen pipe pages belong in place by October.",
+      "Show your master plumber license and the Responsible Master Plumber on the page. Texas requires it, and customers check.",
+    ],
+    sections: [
+      {
+        id: "water",
+        h2: "Hard water is a page, not a footnote",
+        paras: [
+          "El Paso Water's own [water quality FAQ](https://www.epwater.org/our-water/water-quality/water-quality-faq) describes city water as moderately hard to hard, because of the calcium and magnesium it carries. That is not a health problem, and the utility does not recommend a softener for drinking water.",
+          "It is a plumbing problem. Scale collects in water heaters, on fixtures and inside older pipes, and it shortens the life of the equipment your customer paid for. A water heater page that talks about sediment, flushing and the sound a kettling tank makes will read as expert to a local homeowner, because they have heard that sound.",
+        ],
+      },
+      {
+        id: "slab",
+        h2: "A slab leak page that helps before it sells",
+        paras: [
+          "Most El Paso houses sit on concrete slabs, so a supply or drain line can leak under the floor with nothing visible above it. The customer notices a bill, a warm tile or a hiss, and starts searching.",
+          "El Paso Water publishes the [meter test](https://www.epwater.org/residential/services-and-information/leaks-and-property-protection/finding-leaks) on its own site: turn every tap off, find the meter, and watch the triangular dial. If it moves, there is a leak. Put that test on your page in three steps, in your own words, with a photo of a local meter box.",
+          "Then explain what happens next: how you locate the leak, what detection equipment you use, whether you repair in place, reroute the line or repipe, and what the customer should do about flooring. A confident explanation of the process is the whole sale.",
+        ],
+      },
+      {
+        id: "freeze",
+        h2: "The freeze page is annual work",
+        paras: [
+          "El Paso is a desert, but the [records](https://www.weather.gov/epz/elpaso_extreme_weather) show a mean first freeze of November 13, a latest first freeze of December 20, and a low of -8°F in January 1962. Exposed lines on a west-side house, a hose bib, or a backflow preventer can split in one cold night.",
+          "Publish a frozen and burst pipe page before October every year, with the shut-off valve location, what to do first, and whether you take after-hours calls. It is the same page each year, updated, not a new one. Never publish two pages that compete for the same search.",
+        ],
+      },
+      {
+        id: "license",
+        h2: "Show the license and the permit",
+        paras: [
+          "The [Texas State Board of Plumbing Examiners](https://tsbpe.texas.gov/license-types) licenses plumbers in Texas, and a company that contracts plumbing work to the public must be connected to a Responsible Master Plumber with insurance on file. Customers can look this up in the board's public search in a minute.",
+          "So put it on the page: your license number, the name of your Responsible Master Plumber, and a line that you pull permits for water heater replacements and repipes. It is the cheapest trust signal a plumbing company has, and most competitors hide it in a footer.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The plumbing pages that earn calls in El Paso",
+        paras: [
+          "Group the work by what the customer is facing, not by your internal job codes.",
+        ],
+        bullets: [
+          "Slab leak detection and repair, with the meter test and the repair options.",
+          "Water heater repair and replacement, including sediment and scale from hard water.",
+          "Frozen and burst pipes, live from October.",
+          "Sewer line camera inspection and repair, because older cast iron and clay lines fail here.",
+          "Backflow testing and repair, if you hold that work.",
+          "Repiping, with the difference between a reroute and a full repipe explained.",
+        ],
+      },
+      {
+        id: "next",
+        h2: "Put the phone first and measure the result",
+        paras: [
+          "A person with water under the floor does not fill in a long form. Keep a tap-to-call button on screen, answer the phone, and let missed-call text-back reply in seconds when you cannot.",
+          "Then watch the calls from each page and the jobs they turn into. The [plumber marketing](/plumber-marketing) page covers the page set, and [SEO for contractors in El Paso](/seo-for-contractors-el-paso) covers the city. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is El Paso water hard?",
+        a: "El Paso Water describes its water as moderately hard to hard in its water quality FAQ. That means more calcium and magnesium, more scale in water heaters and fixtures, and a good reason to talk about flushing and maintenance on your pages.",
+      },
+      {
+        q: "How do I check for a slab leak before I call a plumber?",
+        a: "Use the meter test: turn off every tap and appliance that uses water, find your meter, and watch the small triangular dial. If it moves, water is passing through, which usually means a leak. El Paso Water publishes the same test.",
+      },
+      {
+        q: "Do El Paso pipes freeze?",
+        a: "They can. The National Weather Service gives a mean first freeze of November 13 for El Paso, with the latest first freeze on record on December 20. Exposed and uninsulated lines are the ones that split.",
+      },
+      {
+        q: "Do you write the pages, or do I?",
+        a: "We write them, and you check the facts: your hours, your service area, your license number and what your crew actually does. We never invent a review, a job or a local address.",
+      },
+    ],
+    sources: [
+      {
+        label: "Water quality FAQ: what makes El Paso water moderately hard to hard",
+        publisher: "El Paso Water",
+        url: "https://www.epwater.org/our-water/water-quality/water-quality-faq",
+      },
+      {
+        label: "Finding leaks: the water meter test for a leak with every tap off",
+        publisher: "El Paso Water",
+        url: "https://www.epwater.org/residential/services-and-information/leaks-and-property-protection/finding-leaks",
+      },
+      {
+        label: "El Paso extreme weather records: mean and latest first freeze dates, and the record low",
+        publisher: "National Weather Service, El Paso",
+        url: "https://www.weather.gov/epz/elpaso_extreme_weather",
+      },
+      {
+        label: "Plumbing license types in Texas and the Responsible Master Plumber rule",
+        publisher: "Texas State Board of Plumbing Examiners",
+        url: "https://tsbpe.texas.gov/license-types",
+      },
+    ],
+    relatedPages: [
+      { label: "Plumber marketing", href: "/plumber-marketing" },
+      { label: "El Paso contractor SEO", href: "/seo-for-contractors-el-paso" },
+      { label: "Review request automation", href: "/services#google-review-automation" },
+    ],
+    related: ["el-paso-ac-and-swamp-cooler-pages", "el-paso-roofing-sun-and-monsoon"],
   },
 ];
 
