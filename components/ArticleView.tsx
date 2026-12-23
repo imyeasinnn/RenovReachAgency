@@ -172,7 +172,7 @@ export function ArticleView({ article }: { article: Article }) {
                 <h2 className="h3">Questions we get</h2>
                 <div className="mt-5">
                   <FaqList
-                    items={article.faqs.map((faq) => ({ ...faq, group: "Article" }))}
+                    items={article.faqs.map((faq) => ({ ...faq, group: "Blog post" }))}
                     defaultOpen={0}
                   />
                 </div>
@@ -182,7 +182,7 @@ export function ArticleView({ article }: { article: Article }) {
             <div className="mt-12 rounded-2xl border border-line bg-card/60 p-5 sm:p-6">
               <h2 className="h3">Sources</h2>
               <p className="mt-2 text-[0.85rem] leading-[1.6] text-muted">
-                Local figures and rules in this article come from these pages. Dates are normals
+                Local figures and rules in this blog post come from these pages. Dates are normals
                 and averages, not forecasts.
               </p>
               <ol className="mt-4 space-y-3">

@@ -41,7 +41,7 @@ const demoMeta: Record<string, { title: string; note: string }> = {
   },
   blog: {
     title: "Content workflow",
-    note: "Illustrative publishing workflow with a fictional sample article.",
+    note: "Illustrative publishing workflow with a fictional sample blog post.",
   },
   "missed-call": {
     title: "Missed-call text-back",

@@ -55,7 +55,7 @@ export const servicePages: LandingPage[] = [
       {
         h2: "What we do each month",
         paras: [
-          "We audit the site and profile, then fix the basics: titles, headings, internal links, page speed and structured data. After that we publish one researched article a week that answers a question your customers ask, and we link it from the right service page.",
+          "We audit the site and profile, then fix the basics: titles, headings, internal links, page speed and structured data. After that we publish one researched blog post a week that answers a question your customers ask, and we link it from the right service page.",
           "We report what changed and what we saw in Search Console. We do not promise a position, because no one controls Google's results.",
           "For the standard we work to, read the [service page checklist](/blog/contractor-service-page-seo-checklist) and the guide to [service area pages that are not doorway pages](/blog/contractor-service-area-pages-without-doorway-pages).",
         ],
@@ -247,7 +247,7 @@ export const servicePages: LandingPage[] = [
     faqs: [
       {
         q: "Can you write content for both heating and cooling?",
-        a: "Yes. We publish weekly articles and service pages for both seasons, planned around your local climate and the work you actually do.",
+        a: "Yes. We publish weekly blog posts and service pages for both seasons, planned around your local climate and the work you actually do.",
       },
       {
         q: "Do you manage Google Ads?",
@@ -542,7 +542,7 @@ export const cityPages: LandingPage[] = [
       {
         h2: "What the $297 plan covers in Indianapolis",
         paras: [
-          "It is one price for the whole system: a fast website with a page for each service and each suburb, local SEO and Google Business Profile work, a weekly article, missed-call text-back, automatic review requests, quote forms and a lead CRM. $297 a month, $0 setup fee, month to month.",
+          "It is one price for the whole system: a fast website with a page for each service and each suburb, local SEO and Google Business Profile work, a weekly blog post, missed-call text-back, automatic review requests, quote forms and a lead CRM. $297 a month, $0 setup fee, month to month.",
           "Most Indianapolis contractors start with the trade page that earns the most calls: [plumber marketing](/plumber-marketing), [electrician marketing](/electrician-marketing) or [HVAC marketing](/hvac-marketing). The [blog](/blog) shows the kind of page we write before you buy.",
         ],
       },
@@ -680,7 +680,7 @@ export const cityPages: LandingPage[] = [
       {
         h2: "What the monthly plan covers in El Paso",
         paras: [
-          "One invoice covers the website and hosting, local SEO, Google Business Profile work, weekly articles, missed-call text-back, review requests, quote forms and CRM. It is $297 a month with a $0 setup fee, and you can cancel any month.",
+          "One invoice covers the website and hosting, local SEO, Google Business Profile work, weekly blog posts, missed-call text-back, review requests, quote forms and CRM. It is $297 a month with a $0 setup fee, and you can cancel any month.",
           "Cooling and roofing carry most of the search demand in the desert, so those pages come first: [HVAC marketing](/hvac-marketing) and [roofing company marketing](/roofing-company-marketing). The rest are on the [services page](/services). The guide to [AC and swamp cooler pages in El Paso](/blog/el-paso-ac-and-swamp-cooler-pages) shows the page structure we would build first.",
         ],
       },
@@ -811,14 +811,14 @@ export const cityPages: LandingPage[] = [
       {
         h2: "Weather-driven demand, planned ahead",
         paras: [
-          "Spring hail means roof inspections. Summer heat means cooling repair. Winter freezes mean burst pipes and heating calls. We publish pages and articles before each season so they are indexed when demand arrives.",
+          "Spring hail means roof inspections. Summer heat means cooling repair. Winter freezes mean burst pipes and heating calls. We publish pages and blog posts before each season so they are indexed when demand arrives.",
           "Text-back covers the calls you miss while you are on a roof or under a house, and every lead lands in one inbox. The local guides go into the detail: [hail, wind and roofing permits](/blog/enid-roofing-hail-wind-and-registration), [heat, freeze and HVAC permits](/blog/enid-hvac-heat-freeze-and-permits), and [well water, lead and frozen pipes](/blog/enid-plumbing-groundwater-lead-and-freezes).",
         ],
       },
       {
         h2: "A small market on a simple plan",
         paras: [
-          "The plan is $297 a month with a $0 setup fee: website and hosting, local SEO, Google Business Profile work, weekly articles, text-back, review requests, quote forms and CRM. In a smaller market you do not need a bigger budget. You need the basics finished.",
+          "The plan is $297 a month with a $0 setup fee: website and hosting, local SEO, Google Business Profile work, weekly blog posts, text-back, review requests, quote forms and CRM. In a smaller market you do not need a bigger budget. You need the basics finished.",
           "Start with [contractor SEO](/contractor-seo) and [local SEO services](/local-seo-services). The [blog](/blog) shows the guides we write for each trade and city.",
         ],
       },

@@ -73,7 +73,7 @@ export function BlogScene({ paused = false, speed = 1 }: SceneProps) {
                   </span>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[0.66rem] font-medium text-ink">
-                      {shown ? a.title : "Next article"}
+                      {shown ? a.title : "Next blog post"}
                     </p>
                     <p className="text-[0.52rem] text-muted">{a.tag}</p>
                   </div>
@@ -98,7 +98,7 @@ export function BlogScene({ paused = false, speed = 1 }: SceneProps) {
 
           <div className="mt-2.5 flex items-center gap-1.5 border-t border-line/60 pt-2 text-[0.54rem] text-muted">
             <Sparkles size={9} className="text-sage" />
-            {beat >= 3 ? "1 new article this week" : "Topic research in progress"}
+            {beat >= 3 ? "1 new blog post this week" : "Topic research in progress"}
           </div>
         </div>
 

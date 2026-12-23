@@ -64,11 +64,11 @@ export const services: Service[] = [
     title: "Weekly SEO Blog Content",
     navTitle: "Blog Content",
     icon: "pen-line",
-    short: "Weekly articles that answer real customer questions.",
+    short: "Weekly blog posts that answer real customer questions.",
     headline: "Content every week.",
-    description: "Weekly researched articles that answer the questions your customers ask.",
+    description: "Weekly researched blog posts that answer the questions your customers ask.",
     benefit: "Fresh content, handled",
-    features: ["Topic research", "Weekly articles", "Titles and meta", "Internal links"],
+    features: ["Topic research", "Weekly blog posts", "Titles and meta", "Internal links"],
     demo: "blog",
   },
   {
@@ -219,7 +219,7 @@ export const faqs: Faq[] = [
   },
   {
     group: "Content",
-    q: "What do the articles cover?",
+    q: "What do the blog posts cover?",
     a: "Questions your customers ask: spotting a problem, what a job involves, seasonal upkeep and local advice.",
   },
   {

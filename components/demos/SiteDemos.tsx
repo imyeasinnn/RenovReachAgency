@@ -162,7 +162,7 @@ export function SeoDemo({ paused = false, speed = 1 }: { paused?: boolean; speed
 
 const blogStages = [
   { label: "Keyword research", icon: Search },
-  { label: "Article creation", icon: FileText },
+  { label: "Blog post creation", icon: FileText },
   { label: "SEO optimization", icon: Sparkles },
   { label: "Publishing", icon: Upload },
   { label: "Social sharing", icon: ThumbsUp },

@@ -193,7 +193,7 @@ export default function AboutPage() {
                   },
                   {
                     t: "Every month after: content and upkeep",
-                    d: "Weekly articles, profile work, edits, review requests and a short report of what changed.",
+                    d: "Weekly blog posts, profile work, edits, review requests and a short report of what changed.",
                   },
                 ].map((step, i) => (
                   <li key={step.t} className="flex items-start gap-3">

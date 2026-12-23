@@ -167,7 +167,7 @@ export const articles: Article[] = [
         id: "first-month",
         h2: "What we would do in the first month",
         paras: [
-          "We would audit your current pages and profile, build or rewrite the frozen and burst pipe pages, add the emergency page with your real hours, connect text-back to your business number, and set the review request to go out after each completed job. Then we would publish a short article a week on the questions customers ask in winter.",
+          "We would audit your current pages and profile, build or rewrite the frozen and burst pipe pages, add the emergency page with your real hours, connect text-back to your business number, and set the review request to go out after each completed job. Then we would publish a short blog post a week on the questions customers ask in winter.",
           "It is one monthly plan: $297, no setup fee, month to month. If you want to see whether it fits your business, [book a 15-minute call](/contact).",
         ],
       },
@@ -299,7 +299,7 @@ export const articles: Article[] = [
         id: "calendar",
         h2: "A calendar you can actually run",
         paras: [
-          "July and August: audit the site, write the heating pages, fix titles and internal links. September: publish the pages, update the profile, start the weekly articles. October: check Search Console, refresh the seasonal page, add the maintenance offer. November: watch the phone, keep the follow-up moving, and ask every finished customer for a review.",
+          "July and August: audit the site, write the heating pages, fix titles and internal links. September: publish the pages, update the profile, start the weekly blog posts. October: check Search Console, refresh the seasonal page, add the maintenance offer. November: watch the phone, keep the follow-up moving, and ask every finished customer for a review.",
           "After the heating peak, run the same cycle for cooling before May. One plan covers both seasons, which is the point of [contractor SEO](/contractor-seo).",
         ],
       },
@@ -707,7 +707,7 @@ export const articles: Article[] = [
         id: "first-month",
         h2: "What we would do in the first month",
         paras: [
-          "Audit the current pages and profile, build the four cooling pages with real response times, add the license and service area to each page, connect text-back to the business number, and set a review request to go out after every completed job. Then publish one article a week on the questions your dispatchers hear.",
+          "Audit the current pages and profile, build the four cooling pages with real response times, add the license and service area to each page, connect text-back to the business number, and set a review request to go out after every completed job. Then publish one blog post a week on the questions your dispatchers hear.",
           "One plan, $297 a month, no setup fee, month to month. The [HVAC marketing page](/hvac-marketing) shows how the pieces fit, and the Laredo market page covers the city: [SEO for contractors in Laredo](/seo-for-contractors-laredo). To talk it through, [book a 15-minute call](/contact).",
         ],
       },
@@ -993,7 +993,7 @@ export const articles: Article[] = [
       },
       {
         q: "What does the $297 plan include for an HVAC company?",
-        a: "A fast website with a page for each service, local SEO, Google Business Profile work, weekly articles, missed-call text-back, review requests, quote forms and a lead CRM. $297 a month, $0 setup, month to month.",
+        a: "A fast website with a page for each service, local SEO, Google Business Profile work, weekly blog posts, missed-call text-back, review requests, quote forms and a lead CRM. $297 a month, $0 setup, month to month.",
       },
     ],
     sources: [
