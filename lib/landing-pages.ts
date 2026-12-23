@@ -57,6 +57,7 @@ export const servicePages: LandingPage[] = [
         paras: [
           "We audit the site and profile, then fix the basics: titles, headings, internal links, page speed and structured data. After that we publish one researched article a week that answers a question your customers ask, and we link it from the right service page.",
           "We report what changed and what we saw in Search Console. We do not promise a position, because no one controls Google's results.",
+          "For the standard we work to, read the [service page checklist](/blog/contractor-service-page-seo-checklist) and the guide to [service area pages that are not doorway pages](/blog/contractor-service-area-pages-without-doorway-pages).",
         ],
       },
       {
@@ -116,6 +117,7 @@ export const servicePages: LandingPage[] = [
         paras: [
           "Your prices change, you add a service, you hire a technician. The site should not need a developer for that. We keep the structure simple and make the edits for you as part of the plan.",
           "You keep your domain and your content. If you leave, we help you export the material and point the domain where you want it.",
+          "Speed is part of the build, not a later fix. The [core web vitals guide](/blog/contractor-website-speed-core-web-vitals) explains the three numbers we design to, and the [service page checklist](/blog/contractor-service-page-seo-checklist) covers what each page needs before it goes live.",
         ],
       },
       {
@@ -392,7 +394,7 @@ export const servicePages: LandingPage[] = [
         h2: "The Google Business Profile is your front door",
         paras: [
           "Categories, service list, service area, hours, photos and posts all affect whether Google shows your profile for a search. Missing details are common and cheap to fix.",
-          "We set the profile up or clean it up, keep the service list accurate, and add photos and posts that show current work.",
+          "We set the profile up or clean it up, keep the service list accurate, and add photos and posts that show current work. The [Google Business Profile guide](/blog/google-business-profile-for-contractors) covers the fields, the review time on edits and how to answer reviews.",
         ],
         bullets: [
           "Primary and secondary categories",
@@ -405,13 +407,13 @@ export const servicePages: LandingPage[] = [
         h2: "Local pages that say something",
         paras: [
           "A service-area page that repeats the same paragraph with a new city name does not help. We write pages with real local detail: the housing stock, the climate, the problems that come up in that area.",
-          "Each page links to related services and to the towns nearby, which helps both readers and crawlers understand the site.",
+          "Each page links to related services and to the towns nearby, which helps both readers and crawlers understand the site. The [service area page guide](/blog/contractor-service-area-pages-without-doorway-pages) explains where that work stops being useful and starts being a doorway page.",
         ],
       },
       {
         h2: "Reviews, citations and reporting",
         paras: [
-          "We automate review requests after each job and keep your name, address and phone details consistent wherever they appear. Inconsistent details confuse both customers and search engines.",
+          "We automate review requests after each job and keep your name, address and phone details consistent wherever they appear. Inconsistent details confuse both customers and search engines. The [review request guide](/blog/contractor-review-requests-without-fake-reviews) covers the FTC rule on fake reviews and the honest way to ask.",
           "Each month you get a short report: what changed, what we published, and what we saw in search. No fake benchmarks.",
         ],
       },
@@ -466,7 +468,7 @@ export const servicePages: LandingPage[] = [
         h2: "What changes in the first month",
         paras: [
           "The first week is a call and a details request. Then we build the site, write the first service pages, set up the profile and connect your business number.",
-          "By launch, calls and forms route into one inbox, text-back is live, and review requests start after your next completed jobs. Content continues weekly from there.",
+          "By launch, calls and forms route into one inbox, text-back is live, and review requests start after your next completed jobs. Content continues weekly from there. The [contractor SEO checklist](/blog/contractor-service-page-seo-checklist) shows the standard each page is held to.",
         ],
       },
       {
