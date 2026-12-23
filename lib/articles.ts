@@ -67,6 +67,11 @@ const corpusChristi = {
   marketHref: "/seo-for-contractors-corpus-christi",
 };
 
+const enid = {
+  market: "Enid, OK",
+  marketHref: "/seo-for-contractors-enid",
+};
+
 export const articles: Article[] = [
   {
     slug: "indianapolis-plumber-frozen-burst-pipes",
@@ -1663,6 +1668,408 @@ export const articles: Article[] = [
       { label: "Review request automation", href: "/services#google-review-automation" },
     ],
     related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-ac-humidity-and-hurricane-prep"],
+  },
+  {
+    slug: "enid-roofing-hail-wind-and-registration",
+    published: true,
+    ...enid,
+    trade: "Roofing",
+    tradeHref: "/roofing-company-marketing",
+    title: "Roofing SEO in Enid, OK: Hail, Wind and Permits",
+    description:
+      "Enid averages five or more hail days a year, and roofers need a city permit and a state registration. Here are the pages and proof that win the work.",
+    h1: "Roofing marketing in Enid: hail, wind and a new state rule",
+    dek: "Northwest Oklahoma gets hail most springs, the city wants a roofing permit, and Oklahoma now asks roofers to show a registration before they sell a job.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "The Oklahoma Climatological Survey lists 5 or more days a year with hail over 1 inch in Garfield County, and 51 thunderstorm days.",
+      "The City of Enid has its own roofing permit application, and roofs must follow the 2015 IRC or the 2015 IBC.",
+      "Oklahoma requires a roofing contractor registration through the Construction Industries Board, with $500,000 general liability for residential work.",
+      "From January 1, 2027 a roofing contractor may not subcontract with unregistered labor-only crews.",
+    ],
+    sections: [
+      {
+        id: "hail-record",
+        h2: "Hail is the local demand signal",
+        paras: [
+          "The [Garfield County climate summary](https://content.prod.mesonet.org/documents/ocs/county_climate/Products/County_Climatologies/county_climate_garfield.pdf) from the Oklahoma Climatological Survey lists an average of 5 or more days a year with hail larger than 1 inch, 51 thunderstorm days, and an average wind speed of 11 mph. It also records a low of -23°F on February 10, 2011 and a high of 118°F on August 12, 1936.",
+          "Those numbers tell a roofing company what to write about. A hail day is an inspection call. A wind day is a missing shingle. A hard freeze is a cracked flashing or a lifted ridge cap. Most Enid roofing sites mention none of the three.",
+          "Put the county numbers on your inspection page, with the source named. A homeowner who reads that hail over an inch falls here on five or more days a year understands why you want to look at the roof instead of selling a full replacement over the phone.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "The city permit is part of the pitch",
+        paras: [
+          "The City of Enid publishes a separate [roofing permit application](https://www.enid.org/home/showpublisheddocument/17499/637921174494730000) and states that residential roofs must comply with the 2015 International Residential Code, while commercial and industrial roofs follow the 2015 International Building Code. The [building permit page](https://www.enid.org/business/code-administration/permits-inspections) also lists roof permits among the work that can be approved the same day, though roofs can take two to three business days when the office is busy.",
+          "That is a page, not a footnote. Explain who pulls the permit, what the application asks for, how many layers are on the roof now and whether they come off, and when the inspection happens. A homeowner who has had a crew knock on the door after a storm and ask for a check will notice the difference.",
+          "Say plainly that the owner can pull a roofing permit for their own house. It is true, it costs you nothing, and it makes everything else on your site easier to believe.",
+        ],
+      },
+      {
+        id: "registration",
+        h2: "State registration is a trust page in a small market",
+        paras: [
+          "Oklahoma's [roofing contractor requirements](https://oklahoma.gov/cib/your-industry/roofing/active-roofing-contractor-requirements.html) state that a roofing contractor must hold a current registration from the Construction Industries Board, must show general liability insurance of at least $500,000 for residential work, must show workers' compensation coverage or an exemption, and must renew every year. The same page states that failure to register is a misdemeanor punishable by a fine up to $500.",
+          "The City of Enid adds its own step: a roofing contractor business license costs $10 a year, expires on June 30, and requires proof of the state license, according to the [Community Development page](https://www.enid.org/Business/Community-Development).",
+          "In a market this size most homeowners cannot tell one crew from another. Your registration number, your insurance certificate and your city license are the proof. Put them on the site, on the estimate and on the truck. Then add the step that wins the call: tell the customer how to check the registration themselves on the board's public search.",
+        ],
+      },
+      {
+        id: "rule-2027",
+        h2: "The residential endorsement arrives in 2027",
+        paras: [
+          "House Bill 1628 created a new Residential Roofing Endorsement, and the board's [notice on the change](https://oklahoma.gov/cib/news/new-residential-roofing-endorsement-required-by-house-bill-1628.html) states that Senate Bill 1873 moved the transition period to January 1, 2027 and set January 1, 2028 as the date the endorsement becomes required to offer residential roofing work. Contractors registered and in good standing by January 1, 2027 can be grandfathered in.",
+          "The same notice lists two other dates. From January 1, 2027 it is unlawful for a roofing contractor to subcontract with an unregistered labor-only crew, and it is unlawful to refuse to identify yourself on a job site during a board investigation.",
+          "Write about this now, while the deadline is ahead. A short page on the endorsement, who it applies to and what a homeowner should ask for in 2027 will be the only plain-language explanation in the county, and it will be indexed before the questions start.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages an Enid roofing company needs",
+        paras: [
+          "One \"roofing\" page cannot answer a hail question, an insurance question and a permit question at the same time. Split the work.",
+        ],
+        bullets: [
+          "Hail damage and roof inspection, with what you look for on shingles, vents and flashing after a storm.",
+          "Storm damage and emergency repair, including tarping and your real response area in Garfield County.",
+          "Roof replacement, with the shingle class and the wind rating you install, and the permit step.",
+          "Roof repair for wind-lifted shingles, ridge caps and flashing.",
+          "Insurance claim documentation, with the photos you take and what you do not decide for the owner.",
+          "Metal roofing and class 4 impact-rated products, for owners who are tired of hail claims.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Photos, reviews and a calendar",
+        paras: [
+          "Hail season runs through spring and early summer, and the county summary shows the first fall freeze around November 11 and the last spring freeze around April 6. That gives you two windows to write for: storm pages ready before April, and freeze and ice-dam pages ready before November.",
+          "Post real local photos: a hail-bruised shingle, a lifted ridge cap after a straight-line wind, a deck that was re-nailed. Then ask for a review by text after each job, with a direct link, and never offer anything in exchange.",
+          "Track which page each call came from, and keep a tap-to-call button on screen. The [roofing company marketing](/roofing-company-marketing) page covers the full set, and the [Enid city page](/seo-for-contractors-enid) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a roof replacement in Enid need a permit?",
+        a: "Yes. The City of Enid publishes a roofing permit application and states that residential roofs must meet the 2015 IRC and commercial roofs the 2015 IBC. A homeowner can pull the permit for their own house. Ask the Code Department at 580-616-7213 for the current requirements.",
+      },
+      {
+        q: "Do roofing contractors in Oklahoma need a state license?",
+        a: "Oklahoma requires a roofing contractor registration from the Construction Industries Board, with annual renewal, liability insurance of at least $500,000 for residential work, and proof of workers' compensation coverage or an exemption. Working without it is a misdemeanor with a fine up to $500.",
+      },
+      {
+        q: "How often does hail hit Enid?",
+        a: "The Oklahoma Climatological Survey's Garfield County summary lists 5 or more days a year with hail over 1 inch, averaged over 1986 to 2015, and 51 thunderstorm days. Hail is a normal spring event here, not a rare one.",
+      },
+      {
+        q: "Do you claim Enid clients or an Enid office?",
+        a: "No. Renov Reach works remotely and does not claim an Enid address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Garfield County climate summary: 5 or more hail days over 1 inch a year, 51 thunderstorm days, freeze dates and records",
+        publisher: "Oklahoma Climatological Survey, Oklahoma Mesonet",
+        url: "https://content.prod.mesonet.org/documents/ocs/county_climate/Products/County_Climatologies/county_climate_garfield.pdf",
+      },
+      {
+        label: "Building permits in Enid: roofing permit, code editions, and the Code Department contact number",
+        publisher: "City of Enid, Code Administration",
+        url: "https://www.enid.org/business/code-administration/permits-inspections",
+      },
+      {
+        label: "City of Enid application for roofing, with the 2015 IRC and 2015 IBC references and the existing-layer question",
+        publisher: "City of Enid, Code Administration",
+        url: "https://www.enid.org/home/showpublisheddocument/17499/637921174494730000",
+      },
+      {
+        label: "Roofing contractor registration: annual renewal, $500,000 residential liability insurance, and the penalty for working unregistered",
+        publisher: "Oklahoma Construction Industries Board",
+        url: "https://oklahoma.gov/cib/your-industry/roofing/active-roofing-contractor-requirements.html",
+      },
+      {
+        label: "Residential Roofing Endorsement from House Bill 1628: the January 1, 2027 and January 1, 2028 dates, and the rule on unregistered labor-only crews",
+        publisher: "Oklahoma Construction Industries Board",
+        url: "https://oklahoma.gov/cib/news/new-residential-roofing-endorsement-required-by-house-bill-1628.html",
+      },
+      {
+        label: "Business license fees in Enid, including the $10 annual roofing contractor license that expires on June 30 and requires a state license",
+        publisher: "City of Enid, Community Development",
+        url: "https://www.enid.org/Business/Community-Development",
+      },
+    ],
+    relatedPages: [
+      { label: "Roofing company marketing", href: "/roofing-company-marketing" },
+      { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+    ],
+    related: ["enid-hvac-heat-freeze-and-permits", "enid-plumbing-groundwater-lead-and-freezes"],
+  },
+  {
+    slug: "enid-hvac-heat-freeze-and-permits",
+    published: true,
+    ...enid,
+    trade: "HVAC",
+    tradeHref: "/hvac-marketing",
+    title: "HVAC Marketing in Enid, OK: Heat, Freeze, Permits",
+    description:
+      "Enid sees 80 days above 90°F and 85 nights below freezing a year. Here are the HVAC pages, permit rules and licence proof that win those calls.",
+    h1: "HVAC marketing in Enid: long summers, hard freezes and a permit step",
+    dek: "Garfield County runs hot in July and cold enough in January to break a heat pump. The company with a page for each season gets both calls.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "The Oklahoma Climatological Survey lists 80 days a year above 90°F in Garfield County, 18 above 100°F and 85 days with a low below 32°F.",
+      "Enid requires a permit for an HVAC change-out, and the work must be done by a licensed contractor.",
+      "Oklahoma issues mechanical contractor licenses through the Construction Industries Board, and the city checks the licence when it issues the permit.",
+      "The average first fall freeze is around November 11 and the last spring freeze around April 6, so the heating pages belong live by October.",
+    ],
+    sections: [
+      {
+        id: "two-seasons",
+        h2: "One market, two demand curves",
+        paras: [
+          "The [Garfield County climate summary](https://content.prod.mesonet.org/documents/ocs/county_climate/Products/County_Climatologies/county_climate_garfield.pdf) puts the county at 80 days a year above 90°F, 18 days above 100°F, and 85 nights below 32°F. It lists 3,976 heating degree days against 2,022 cooling degree days, and records a low of -23°F in February 2011 and a high of 118°F in August 1936.",
+          "That mix is easy to sell against and hard to write for. A cooling company writes one page about air conditioning. A heating company writes one page about furnaces. The contractor who writes both, with the local numbers, has two doors into the same house.",
+          "Use the numbers honestly. Do not say the equipment fails at -23°F unless you have seen it. Say what the county records, then explain what your crew checks when the temperature drops that far: the defrost cycle, the reversing valve, the auxiliary heat, the condensate line and the outdoor disconnect.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "The change-out needs a permit and a licence",
+        paras: [
+          "The City of Enid's [building permit page](https://www.enid.org/business/code-administration/permits-inspections) exempts only portable cooling units, window units and portable evaporative coolers from mechanical permits. Everything else, including a system change-out, goes through the Code Department. The city's [mechanical contractor ordinance](https://codelibrary.amlegal.com/codes/enidok/latest/enid_ok/0-0-0-1842) sets a $25 permit fee for a minor mechanical permit, a system change-out or a gas pressure test.",
+          "The permit office checks the trade licence. Oklahoma's [mechanical contractor licence](https://oklahoma.gov/cib/your-industry/mechanical/mechanical-contractor.html) is the highest mechanical category in the state, and the holder must be an owner, partner, officer or permanent employee of the firm.",
+          "Put this on your replacement page in plain words: the licence, the permit, the inspection and who pays for them. A homeowner comparing three quotes usually cannot tell why one is cheaper. The permit and the licence are the reason, and they are also the answer to the insurance question that follows a bad install.",
+        ],
+      },
+      {
+        id: "heat-pump",
+        h2: "Heat pumps and the cold snap",
+        paras: [
+          "The Department of Energy's [heat pump guide](https://www.energy.gov/energysaver/heat-pump-systems) explains that a heat pump moves heat instead of generating it, and that air-source units used to be avoided in areas with long subfreezing periods until the technology improved. The same page states that cold-climate heat pumps are designed to perform down to 5°F, and that dual-fuel systems switch to a gas furnace when the outdoor temperature drops.",
+          "With 85 nights below 32°F a year, that paragraph matters here. It gives you three honest pages: what a heat pump does at 20°F, what the auxiliary heat is for, and why a dual-fuel system suits a house that already has gas.",
+          "Do not oversell the coldest night of the year. Say what the equipment is rated for, say what happens below that, and say what you recommend for the house in front of you. A customer who hears a limit trusts the rest of the pitch more.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages this market needs",
+        paras: [
+          "Build the page set around the season, then around the equipment.",
+        ],
+        bullets: [
+          "AC repair, for warm air, a frozen line and water at the air handler in July.",
+          "AC replacement, with sizing, SEER2 and the permit step.",
+          "Furnace and heating repair, with the no-heat call and the igniter and flame sensor checks.",
+          "Heat pump service and repair, with the defrost cycle and auxiliary heat explained.",
+          "HVAC maintenance, with the spring cooling tune-up and the fall heating tune-up.",
+          "Indoor air and ductwork, for a house that is dry in winter and dusty in summer.",
+        ],
+      },
+      {
+        id: "calendar",
+        h2: "Publish on the calendar, not in the heat",
+        paras: [
+          "The county summary puts the average first fall freeze around November 11 and the last spring freeze around April 6, with an earliest recorded freeze on October 21. Cooling searches arrive in June and heating searches arrive with the first hard freeze, and a page published that week is too late to rank.",
+          "Write the cooling pages in March and April. Write the heating, heat pump and frozen-line pages in September and October. Write the maintenance pages early, because a tune-up is a decision made before the season, not during it.",
+          "The same calendar gives you a reason to contact past customers. A short text in October about a heating check is honest work, not a campaign, and it keeps the phone busy in the slow month. The [HVAC marketing](/hvac-marketing) page covers both halves of the year.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Catch the call you cannot answer",
+        paras: [
+          "In a one-crew shop the phone rings while the technician is in an attic. Missed-call text-back sends a short reply and a booking link within seconds, so the caller does not move to the next name on the list.",
+          "Then ask for a review by text after the job, with a direct link. A review that names the repair, such as a defrost board or a failed capacitor, helps the next caller decide. Never pay for a review or write one yourself.",
+          "The [Enid city page](/seo-for-contractors-enid) has the wider plan. To talk about your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does an HVAC replacement in Enid need a permit?",
+        a: "Yes. The City of Enid exempts only portable and window units from mechanical permits, and a system change-out goes through the Code Department. The city code sets a $25 fee for a minor mechanical permit or a system change-out.",
+      },
+      {
+        q: "Does Oklahoma license HVAC contractors?",
+        a: "Yes. The Construction Industries Board issues mechanical contractor licences, which are the highest mechanical category in the state. The licence holder must be an owner, partner, officer or permanent employee of the firm.",
+      },
+      {
+        q: "How cold does it get in Enid?",
+        a: "The Oklahoma Climatological Survey lists an average of 85 days a year with a low below 32°F in Garfield County, and a record low of -23°F on February 10, 2011. The average last spring freeze is around April 6 and the average first fall freeze around November 11.",
+      },
+      {
+        q: "Do you have an Enid office?",
+        a: "No. Renov Reach is remote and does not claim an Enid address, a local crew or local clients.",
+      },
+    ],
+    sources: [
+      {
+        label: "Garfield County climate summary: 80 days above 90°F, 85 nights below 32°F, heating and cooling degree days, freeze dates and records",
+        publisher: "Oklahoma Climatological Survey, Oklahoma Mesonet",
+        url: "https://content.prod.mesonet.org/documents/ocs/county_climate/Products/County_Climatologies/county_climate_garfield.pdf",
+      },
+      {
+        label: "Building permits in Enid: which mechanical work is exempt, and how a permit is submitted and inspected",
+        publisher: "City of Enid, Code Administration",
+        url: "https://www.enid.org/business/code-administration/permits-inspections",
+      },
+      {
+        label: "Enid city code on mechanical contractors: $25 permit for a minor mechanical permit, system change-out or gas pressure test",
+        publisher: "City of Enid, Municipal Code",
+        url: "https://codelibrary.amlegal.com/codes/enidok/latest/enid_ok/0-0-0-1842",
+      },
+      {
+        label: "Mechanical contractor licence in Oklahoma: categories, experience requirements and the firm-employee rule",
+        publisher: "Oklahoma Construction Industries Board",
+        url: "https://oklahoma.gov/cib/your-industry/mechanical/mechanical-contractor.html",
+      },
+      {
+        label: "Heat pump systems: how a heat pump moves heat, the 5°F cold-climate rating and dual-fuel systems",
+        publisher: "U.S. Department of Energy, Energy Saver",
+        url: "https://www.energy.gov/energysaver/heat-pump-systems",
+      },
+    ],
+    relatedPages: [
+      { label: "HVAC marketing", href: "/hvac-marketing" },
+      { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+    ],
+    related: ["enid-roofing-hail-wind-and-registration", "enid-plumbing-groundwater-lead-and-freezes"],
+  },
+  {
+    slug: "enid-plumbing-groundwater-lead-and-freezes",
+    published: true,
+    ...enid,
+    trade: "Plumbing",
+    tradeHref: "/plumber-marketing",
+    title: "Plumber SEO in Enid, OK: Groundwater and Freezes",
+    description:
+      "Enid water comes from 124 groundwater wells, and the county freezes on 85 nights a year. Here are the plumbing pages, permit rules and proof that win calls.",
+    h1: "Plumbing marketing in Enid: well water, lead and hard freezes",
+    dek: "The city runs on groundwater from more than a hundred wells, the annual report tracks lead at the tap, and the first freeze arrives in November.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "Enid's 2025 water quality report states that the water comes from 124 groundwater wells and lists lead at a 90th percentile of 5.1 ppb against an action level of 15 ppb.",
+      "The same report advises residents to run the tap for 30 seconds to 2 minutes when water has sat in the pipes.",
+      "Enid requires a permit when a defective concealed pipe is replaced, but not for clearing a stoppage or stopping a leak.",
+      "Garfield County averages 85 nights below 32°F, with the first fall freeze around November 11, so the frozen pipe page belongs live by October.",
+    ],
+    sections: [
+      {
+        id: "groundwater",
+        h2: "Groundwater from 124 wells is the local story",
+        paras: [
+          "Enid's [2025 Consumer Confidence Report](http://sdwis.deq.state.ok.us/DWW/CCReports/OK2002412.pdf) states that the city's water comes from 124 groundwater wells. The report lists sodium at 66 mg/L, arsenic at 5.5 ppb against a limit of 10, and combined radium at 4.91 pCi/L against a limit of 5.",
+          "Read those lines the way a plumber reads them: this is well water with a mineral load, not a soft surface supply. The report does not list a hardness figure, so do not invent one. Say what the report does say, and offer a test if a customer wants a number for their own house.",
+          "A page that quotes the city's own report and then explains what it means for a water heater, a fixture or a filter earns trust quickly. Few plumbing sites in the county link to the report at all.",
+        ],
+      },
+      {
+        id: "lead",
+        h2: "Lead at the tap is a plumbing page, not a scare page",
+        paras: [
+          "The same report lists lead at a 90th percentile of 5.1 ppb, with two sample sites above the 15 ppb action level, and copper at 0.45 ppm against an action level of 1.3 ppm. It also states that lead in drinking water comes mostly from service lines and household plumbing, and advises running the tap for 30 seconds to 2 minutes after the water has sat for several hours.",
+          "That is exactly the kind of fact a plumbing company can use well. Offer a repipe or a fixture replacement page that explains what a homeowner can check: the age of the house, the pipe at the meter, the solder on old copper, and a water test if they want certainty.",
+          "Be careful with the language. Do not tell a customer their water is unsafe. Say what the city report measures, say that lead can come from the private side, and say that a test is the only way to know about one house. The city's water production line is 580-616-7341 for questions about the supply.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "Know which jobs need a permit",
+        paras: [
+          "The City of Enid's [permit page](https://www.enid.org/business/code-administration/permits-inspections) draws a clear line for plumbing. Stopping a leak in a drain, water, soil, waste or vent pipe needs no permit, and neither does clearing a stoppage or removing and reinstalling a toilet, as long as no valve, pipe or fixture is replaced or moved. But if a concealed trap, drain or supply pipe is defective and must be replaced with new material, the city treats that as new work, and a permit and inspection are required.",
+          "Put that split on your repair page. It answers a real question, it shows that you know the code office, and it explains why a concealed repair costs more than a patch. Then name the jobs that always need a permit: a new water or sewer line, a water heater, and a gas pressure test.",
+          "Oklahoma also requires the trade licence behind the permit. The board's [plumbing contractor page](https://oklahoma.gov/cib/your-industry/plumbing/plumbing-contractor.html) states that a contractor licence requires the journeyman requirements plus another year of experience, and that a journeyman may not contract or furnish labor and materials on their own.",
+        ],
+      },
+      {
+        id: "freeze",
+        h2: "The freeze page earns its keep every November",
+        paras: [
+          "The [Garfield County climate summary](https://content.prod.mesonet.org/documents/ocs/county_climate/Products/County_Climatologies/county_climate_garfield.pdf) lists 85 days a year with a low below 32°F, an average first fall freeze around November 11, an earliest recorded freeze on October 21, and a record low of -23°F on February 10, 2011.",
+          "A frozen pipe page that names those dates reads like local knowledge. Cover the parts that matter: the outdoor spigot, the hose bib, the pipe in the garage wall, the crawlspace, and the shutoff. Then the burst pipe part: where the main shutoff is, what to do first, and when to call instead of waiting.",
+          "Publish it in October, before the first freeze, and keep it up all winter. The page will be indexed when the calls start, and the same page works again in a cold snap in March. Few competitors plan that far ahead.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages an Enid plumbing company needs",
+        paras: [
+          "Keep the set small and specific. Six good pages beat twenty thin ones.",
+        ],
+        bullets: [
+          "Frozen and burst pipes, with the shutoff and the thawing steps.",
+          "Water heater repair and replacement, with the permit and the flush.",
+          "Drain and sewer cleaning, with the difference between a private line and the city main.",
+          "Slab and concealed leak repair, with how the leak is located.",
+          "Repiping and fixture replacement, with the lead question answered honestly.",
+          "Water treatment, with a test first and a filter or softener only if the test says so.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer first, then ask",
+        paras: [
+          "A person with water on the floor does not fill in a long form. Keep a tap-to-call button on screen, answer the phone, and let missed-call text-back reply within seconds when your hands are under a sink.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. A review that names the repair, such as a burst pipe or a water heater swap, helps the next caller far more than a star count.",
+          "The [plumber marketing](/plumber-marketing) page covers the full page set, and the [Enid city page](/seo-for-contractors-enid) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Where does Enid's water come from?",
+        a: "Enid's 2025 water quality report states that the city's water comes from 124 groundwater wells. The report is published by the city and the state's drinking water program, and the water production office answers questions at 580-616-7341.",
+      },
+      {
+        q: "Does Enid water have lead in it?",
+        a: "The 2025 report lists lead at a 90th percentile of 5.1 ppb against a 15 ppb action level, with two sample sites above the action level. The report says lead comes mostly from service lines and household plumbing, and advises running the tap for 30 seconds to 2 minutes after water sits. A test is the only way to know about one house.",
+      },
+      {
+        q: "Does a plumbing repair in Enid need a permit?",
+        a: "It depends on the work. The city does not require a permit to clear a stoppage or stop a leak in a drain or supply pipe, or to remove and reinstall a toilet. Replacing a defective concealed pipe with new material is treated as new work and needs a permit and an inspection.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim an Enid address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "2025 water quality report: 124 groundwater wells, lead at 5.1 ppb with two sites over the action level, sodium, arsenic and radium results",
+        publisher: "City of Enid, Oklahoma Department of Environmental Quality",
+        url: "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2002412.pdf",
+      },
+      {
+        label: "Building permits in Enid: which plumbing work is exempt and when a concealed pipe replacement needs a permit and inspection",
+        publisher: "City of Enid, Code Administration",
+        url: "https://www.enid.org/business/code-administration/permits-inspections",
+      },
+      {
+        label: "Plumbing contractor licence in Oklahoma: experience requirements and the rule that a journeyman may not contract on their own",
+        publisher: "Oklahoma Construction Industries Board",
+        url: "https://oklahoma.gov/cib/your-industry/plumbing/plumbing-contractor.html",
+      },
+      {
+        label: "Garfield County climate summary: 85 nights below 32°F, average first and last freeze dates, and the record low",
+        publisher: "Oklahoma Climatological Survey, Oklahoma Mesonet",
+        url: "https://content.prod.mesonet.org/documents/ocs/county_climate/Products/County_Climatologies/county_climate_garfield.pdf",
+      },
+    ],
+    relatedPages: [
+      { label: "Plumber marketing", href: "/plumber-marketing" },
+      { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
+      { label: "Review request automation", href: "/services#google-review-automation" },
+    ],
+    related: ["enid-roofing-hail-wind-and-registration", "enid-hvac-heat-freeze-and-permits"],
   },
 ];
 
