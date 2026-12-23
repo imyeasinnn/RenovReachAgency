@@ -748,7 +748,7 @@ export const cityPages: LandingPage[] = [
         h2: "Storm weeks and quiet weeks cost the same",
         paras: [
           "The monthly price does not change when a storm hits or when the phone is quiet. $297 covers hosting, local SEO, profile work, weekly content, text-back, reviews, forms and the lead CRM, with a $0 setup fee and no long-term contract.",
-          "Roofing and cooling pages usually earn the most in the Coastal Bend: [roofing company marketing](/roofing-company-marketing) and [HVAC marketing](/hvac-marketing). The [blog](/blog) answers the questions customers ask before they call.",
+          "Roofing and cooling pages usually earn the most in the Coastal Bend: [roofing company marketing](/roofing-company-marketing) and [HVAC marketing](/hvac-marketing). The local guides cover [coastal roofing pages](/blog/corpus-christi-roofing-salt-air-wind) and [humidity and storm pages](/blog/corpus-christi-ac-humidity-and-hurricane-prep). The [blog](/blog) answers the questions customers ask before they call.",
         ],
       },
     ],

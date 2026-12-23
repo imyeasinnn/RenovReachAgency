@@ -62,6 +62,11 @@ const elPaso = {
   marketHref: "/seo-for-contractors-el-paso",
 };
 
+const corpusChristi = {
+  market: "Corpus Christi, TX",
+  marketHref: "/seo-for-contractors-corpus-christi",
+};
+
 export const articles: Article[] = [
   {
     slug: "indianapolis-plumber-frozen-burst-pipes",
@@ -1264,6 +1269,400 @@ export const articles: Article[] = [
       { label: "Review request automation", href: "/services#google-review-automation" },
     ],
     related: ["el-paso-ac-and-swamp-cooler-pages", "el-paso-roofing-sun-and-monsoon"],
+  },
+  {
+    slug: "corpus-christi-roofing-salt-air-wind",
+    published: true,
+    ...corpusChristi,
+    trade: "Roofing",
+    tradeHref: "/roofing-company-marketing",
+    title: "Roofing SEO in Corpus Christi: Salt Air and Wind",
+    description:
+      "Corpus Christi roofs face salt spray, a 120 mph design wind and windstorm insurance rules. Here are the pages and proof that win coastal roofing jobs.",
+    h1: "Roofing marketing in Corpus Christi: salt air, wind and insurance",
+    dek: "Salt spray eats the fasteners, the wind zone sets the roof spec, and a re-roof may need a certificate before an insurer will look at it.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "FEMA reports that salt spray and humidity corrode metal connectors and fasteners on the coast, and that failures often start at the connections.",
+      "Corpus Christi falls in the Texas windstorm program's Inland I zone, with a 120 mph 3-second gust design wind speed. The seaward zone is 130 mph.",
+      "Most roof replacements in Nueces County need a windstorm inspection and a certificate of compliance.",
+      "Publish the inspection, wind mitigation and insurance pages before June 1, when hurricane season starts.",
+    ],
+    sections: [
+      {
+        id: "salt-air",
+        h2: "Salt air attacks the parts nobody photographs",
+        paras: [
+          "A coastal roof looks the same from the street as an inland roof. Under it, the difference is the metal. FEMA's [technical bulletin on corrosion protection](https://www.fema.gov/sites/default/files/2020-07/tb8-corrosion_protection_metal_connectors_coastal_areas.pdf) reports that post-disaster assessments of wood-framed buildings often find failures at the connections rather than in the framing, and that on the coast salt spray and higher humidity corrode connectors and fasteners until the load path is lost.",
+          "That fact belongs on your roofing pages. Explain which fasteners and connectors you use in coastal air, why hot-dip galvanized or stainless parts cost more, and what a homeowner should look for at the next inspection. A homeowner who has seen rust on a strap in the attic will read that page twice.",
+          "Photograph it too. A close photo of a corroded strap from a real local roof does more than a paragraph of sales copy, and it is honest work you already do.",
+        ],
+      },
+      {
+        id: "wind-zone",
+        h2: "The wind zone sets the spec, not the sales sheet",
+        paras: [
+          "Texas divides the coast into windstorm zones, and the required design wind speed changes with the address. The [Texas Department of Insurance map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html) puts Corpus Christi in the Inland I zone, where structures are subject to a 120 mph 3-second gust design wind speed. Communities in the seaward zone, such as Port Aransas, are listed at 130 mph.",
+          "A roofing page that names the zone and the wind speed reads as local knowledge. It also starts the right conversation: the customer learns that a roof on the island and a roof off Saratoga are not the same job, and that a cheap bid may be quoting an inland spec for a coastal house.",
+          "Do not quote a code edition unless you install to it. Say which zone you work in, which product you use, and how you fasten the deck. Then let the customer compare.",
+        ],
+      },
+      {
+        id: "certificate",
+        h2: "The certificate is part of the sale",
+        paras: [
+          "TDI's [windstorm inspection guidance](https://tdi.texas.gov/tips/need-windstorm-inspection.html) states that most new construction, roof replacements and major repairs need an inspection and a certificate of compliance, and that a WPI-8 covers work in progress while a WPI-8-E covers completed work. Roof repairs under 100 square feet that do not involve the decking are listed as work that does not need an inspection.",
+          "For a homeowner in a designated catastrophe area, that certificate is not paperwork. It is often what lets the house keep windstorm coverage. A roofing company that explains the process, takes the photos and schedules the inspection is selling certainty, and that is worth more than a small difference in price.",
+          "Put the process on a page: who requests the inspection, when it happens, what the crew leaves exposed for it, and what the owner receives at the end. Answer the insurance question in plain words and say clearly that you do not give insurance advice.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages a Coastal Bend roofing company needs",
+        paras: [
+          "One \"roofing\" page cannot answer a salt-air question, a wind-zone question and an insurance question at once. Split the work.",
+        ],
+        bullets: [
+          "Roof inspection, including what the attic and the fasteners are checked for.",
+          "Roof repair and leak repair, with the words \"storm\" and \"hurricane\" in the copy.",
+          "Roof replacement, with the wind rating of each product and the deck fastening method.",
+          "Wind mitigation and insurance documentation, with the certificate process explained.",
+          "Metal roofing, with the corrosion story for coastal air.",
+          "Storm damage and emergency tarping, with your real response area and hours.",
+        ],
+      },
+      {
+        id: "season",
+        h2: "Run the season on a calendar, not on the radar",
+        paras: [
+          "The National Weather Service and the City of Corpus Christi both put hurricane season between June 1 and November 30. Pages take weeks to settle in search, and storm searches arrive with the first named system, so the storm and inspection pages belong live by late May.",
+          "Keep a temporary notice ready for the homepage. When a storm enters the Gulf, a short line that says you are booking inspections and how to reach you does more than a redesign. Your quote form and your phone line are the parts that must stay live.",
+          "After the storm, the same pages carry the second wave: insurance inspections, tarping, and full replacements. That work lasts for months, and the company with the pages already indexed gets the calls. The [roofing company marketing](/roofing-company-marketing) page covers the full set.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Prove the job, then ask for the review",
+        paras: [
+          "Coastal roofing has a trust problem: after every storm, out-of-town crews knock on doors and disappear. The counter is proof. Real local photos, the zone and the wind speed, the certificate process, and the name of the person who answers the phone.",
+          "Ask for a review by text after the job, with a direct link, and never offer anything in exchange. A review that names a street, a wind mitigation inspection or a re-roof helps the next homeowner far more than a star count.",
+          "The [Corpus Christi city page](/seo-for-contractors-corpus-christi) has the wider picture. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a roof replacement in Corpus Christi need a windstorm inspection?",
+        a: "Most roof replacements in the designated catastrophe area do. TDI lists roof repairs under 100 square feet that do not involve decking as work that does not need an inspection. Ask TDI or your appointed inspector before the job starts.",
+      },
+      {
+        q: "What wind speed must a Corpus Christi roof meet?",
+        a: "TDI's Nueces County map puts Corpus Christi in the Inland I zone, with a 120 mph 3-second gust design wind speed. Seaward communities such as Port Aransas are listed at 130 mph. Check the map for the exact address.",
+      },
+      {
+        q: "How does salt air change a roofing job?",
+        a: "It attacks the metal. FEMA reports that salt spray corrodes connectors and fasteners in coastal areas, which can break the load path in high wind. Corrosion-resistant fasteners and a close inspection of the attic connections are part of the answer.",
+      },
+      {
+        q: "Do you have a Corpus Christi office?",
+        a: "No. Renov Reach works remotely with contractors across the United States, including the Coastal Bend. We do not claim a local office, a local crew or local clients.",
+      },
+    ],
+    sources: [
+      {
+        label: "Corrosion protection for metal connectors and fasteners in coastal areas, including salt spray and load path failures",
+        publisher: "FEMA, Technical Bulletin 8",
+        url: "https://www.fema.gov/sites/default/files/2020-07/tb8-corrosion_protection_metal_connectors_coastal_areas.pdf",
+      },
+      {
+        label: "Nueces County windstorm zone map: Corpus Christi in Inland I at 120 mph, seaward zone at 130 mph",
+        publisher: "Texas Department of Insurance",
+        url: "https://www.tdi.texas.gov/wind/maps/nueces.html",
+      },
+      {
+        label: "Windstorm inspections: when a roof replacement needs a certificate, and the WPI-8 and WPI-8-E forms",
+        publisher: "Texas Department of Insurance",
+        url: "https://tdi.texas.gov/tips/need-windstorm-inspection.html",
+      },
+      {
+        label: "South Texas hurricane guide: season dates, storm hazards and preparation for the Coastal Bend",
+        publisher: "National Weather Service, Corpus Christi",
+        url: "https://www.weather.gov/crp/hurricaneguide",
+      },
+    ],
+    relatedPages: [
+      { label: "Roofing company marketing", href: "/roofing-company-marketing" },
+      { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+    ],
+    related: ["corpus-christi-ac-humidity-and-hurricane-prep", "corpus-christi-plumbing-hard-water-and-sewer"],
+  },
+  {
+    slug: "corpus-christi-ac-humidity-and-hurricane-prep",
+    published: true,
+    ...corpusChristi,
+    trade: "HVAC",
+    tradeHref: "/hvac-marketing",
+    title: "AC Marketing in Corpus Christi: Humidity First",
+    description:
+      "Coastal humidity makes an oversized AC feel cold and clammy. Here are the AC, humidity and storm-prep pages that win Corpus Christi cooling calls.",
+    h1: "AC marketing in Corpus Christi: humidity, sizing and storm season",
+    dek: "On this coast an air conditioner has two jobs. A unit that is too large does one of them well and the other one badly.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "The Department of Energy states that an air conditioner in a hot, humid climate must lower both the temperature and the humidity.",
+      "An oversized unit cools the air quickly and cycles off before it removes enough moisture, so the room feels damp.",
+      "Department of Energy guidance puts comfortable indoor relative humidity below 60%.",
+      "Hurricane season runs from June 1 to November 30, so the storm-prep page and the cooling pages must be live before then.",
+    ],
+    sections: [
+      {
+        id: "two-jobs",
+        h2: "Two jobs: sensible heat and latent heat",
+        paras: [
+          "The Department of Energy's [guide to cooling in hot, humid climates](https://www.energy.gov/energysaver/efficient-cooling-hot-humid-climates) explains the problem in one line: to make a room comfortable here, an air conditioner must lower both the indoor humidity and the air temperature. If it does not dehumidify well, the air feels damp even when the thermostat says 72°F.",
+          "A builder's guide from the same department puts the comfort target below 60% relative humidity, and a lower target again for dust mite control. That gives you a page a local homeowner can use: what indoor humidity should read, how to measure it, and when a service call is the right answer.",
+          "Most HVAC websites in the market describe equipment. Very few explain the moisture. The one that does becomes the page people share in a neighborhood group in August.",
+        ],
+      },
+      {
+        id: "sizing",
+        h2: "The oversized unit is the local problem",
+        paras: [
+          "The Department of Energy says it plainly: an oversized air conditioner will not adequately remove humidity, and an undersized one will not cool effectively on the hottest days. Both are common, and the oversized one is harder for a homeowner to notice, because the house does get cold.",
+          "The same guidance points to variable-capacity equipment, which runs longer at lower speeds and controls both temperature and moisture better than a single-speed unit. That is a real upgrade you can explain without pressure: the customer gets a comfort result, not just a bigger box.",
+          "Write a page on load calculation. Say that you measure the house instead of matching the old tonnage, and explain what changes the number: window area, attic insulation, duct location and shade. A homeowner who has had three quotes with three different sizes will read it.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The cooling pages this market needs",
+        paras: [
+          "Group the pages by the problem the caller has, then by the equipment.",
+        ],
+        bullets: [
+          "AC repair: warm air, short cycling, ice on the line, water at the air handler.",
+          "AC replacement: sizing, SEER2, variable capacity and financing if you offer it.",
+          "AC maintenance: coil cleaning, filter size, drain line flush and the spring tune-up.",
+          "Indoor humidity and dehumidifiers: target readings, whole-home units and duct sealing.",
+          "Duct repair and duct sealing, because leaky ducts in a humid attic undo good equipment.",
+          "Storm preparation: shutoff, covering the condenser, and what to do before power returns.",
+        ],
+      },
+      {
+        id: "storm",
+        h2: "Storm season is a content season",
+        paras: [
+          "The National Weather Service hurricane guide for South Texas covers the season from June 1 to November 30, and the City of Corpus Christi publishes its own preparedness page with the same dates. Both are worth reading before you write, because the questions homeowners ask are in them.",
+          "A storm-prep page is not a sales page. It lists what to do before the storm, what to photograph for a claim, and what not to touch after the water rises. Add one line about your own service: whether you take calls after the storm and how far you drive.",
+          "When a system enters the Gulf, add a short notice to the homepage and keep it current. Remove it when the threat passes. A stale storm banner in October tells a customer that nobody is home.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "Publish in spring, not in July",
+        paras: [
+          "Cooling searches peak when the house is hot, and a page published that week rarely ranks in time. Write and publish the repair, replacement, humidity and maintenance pages in March and April, and the storm page in May.",
+          "The same calendar works for the shoulder season. When the first cool front arrives, the heating questions start, and a heat pump page that is already indexed catches them. [HVAC marketing](/hvac-marketing) covers both halves of the year.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer the call while the crew is in a hot attic",
+        paras: [
+          "In cooling season the phone rings while your technician is in an attic with gloves on. Missed-call text-back sends a short message and a booking link within seconds, so the caller does not move to the next company on the list.",
+          "Then ask for the review by text, with a direct link, after the job. A review that names the problem, such as a humidity fix or a correct load calculation, helps the next caller decide. Never pay for a review or write one yourself.",
+          "The [Corpus Christi city page](/seo-for-contractors-corpus-christi) has the wider plan. To talk about your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does my AC feel cold but the house feels clammy?",
+        a: "The unit may be too large. The Department of Energy explains that an oversized air conditioner cools the air fast and cycles off before it removes enough moisture, so the room stays damp. A load calculation and the right equipment fix it.",
+      },
+      {
+        q: "What indoor humidity should a Coastal Bend home have?",
+        a: "Department of Energy guidance uses 60% relative humidity as the comfort limit in a hot, humid climate, with a lower target for dust mite control. A gauge costs little and tells you whether the equipment is doing its job.",
+      },
+      {
+        q: "When is hurricane season in Corpus Christi?",
+        a: "June 1 to November 30. The National Weather Service and the City of Corpus Christi both use those dates, and the NWS South Texas hurricane guide is free to read online.",
+      },
+      {
+        q: "Do you have a local office or local clients?",
+        a: "No. Renov Reach works remotely and does not claim a Corpus Christi address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Efficient cooling for hot, humid climates: dehumidification, sizing and variable-capacity equipment",
+        publisher: "U.S. Department of Energy, Energy Saver",
+        url: "https://www.energy.gov/energysaver/efficient-cooling-hot-humid-climates",
+      },
+      {
+        label: "Central air conditioning: how units dehumidify, and why sizing matters in humid climates",
+        publisher: "U.S. Department of Energy, Energy Saver",
+        url: "https://www.energy.gov/energysaver/central-air-conditioning",
+      },
+      {
+        label: "Supplemental humidity control in warm-humid climates, including the 60% relative humidity comfort target",
+        publisher: "U.S. Department of Energy, Building America",
+        url: "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/measure_guideline_dehumidification_warmhumid.pdf",
+      },
+      {
+        label: "South Texas hurricane guide: season dates and preparation for the Coastal Bend",
+        publisher: "National Weather Service, Corpus Christi",
+        url: "https://www.weather.gov/crp/hurricaneguide",
+      },
+      {
+        label: "Hurricane preparedness and response for Corpus Christi residents",
+        publisher: "City of Corpus Christi, Office of Emergency Management",
+        url: "https://www.corpuschristitx.gov/department-directory/office-of-emergency-management-oem/prepare-for-disasters/hurricane-preparedness-response",
+      },
+    ],
+    relatedPages: [
+      { label: "HVAC marketing", href: "/hvac-marketing" },
+      { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+    ],
+    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-plumbing-hard-water-and-sewer"],
+  },
+  {
+    slug: "corpus-christi-plumbing-hard-water-and-sewer",
+    published: true,
+    ...corpusChristi,
+    trade: "Plumbing",
+    tradeHref: "/plumber-marketing",
+    title: "Plumber Marketing in Corpus Christi: Hard Water",
+    description:
+      "Corpus Christi water is very hard at 236 mg/L, and storm rain finds weak cleanouts. Here are the plumbing pages and proof that win Coastal Bend calls.",
+    h1: "Plumbing marketing in Corpus Christi: hard water, sewers and storms",
+    dek: "The city's water carries a lot of calcium, the cleanout cap fails in heavy rain, and the clay under the slab moves with the seasons.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "The 2025 Corpus Christi Water report lists hardness at 236 mg/L as calcium carbonate, about 13.8 grains per gallon.",
+      "Scale shortens the life of a water heater, so sediment and flushing belong on your water heater page.",
+      "The city says a backup in your private line is a licensed plumber's job, and a street main is the city's 311 line.",
+      "Corpus Christi requires a plumbing permit to install a water heater.",
+    ],
+    sections: [
+      {
+        id: "hard-water",
+        h2: "Very hard water is a page, not a footnote",
+        paras: [
+          "The [2025 Corpus Christi Water quality report](https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf) lists hardness at 236 mg/L as calcium carbonate, with calcium at 70 ppm and magnesium at 14.8 ppm. The same report describes the supply as surface water from Lake Corpus Christi and Choke Canyon on the Nueces side, and from the Colorado River and Lake Texana on the other.",
+          "Hardness is not a health problem. It is an equipment problem. Scale collects in water heaters, on fixtures and inside old pipes, and it costs the homeowner money in gas, elements and replacements. A page that explains scale, flushing and the sound a kettling tank makes reads as expert to someone who has heard that sound.",
+          "Say what you actually sell: a flush, a softener, a filter or nothing. A page that admits a softener is optional still earns trust, and trust is what turns a search into a call.",
+        ],
+      },
+      {
+        id: "water-heater",
+        h2: "The water heater page is the local money page",
+        paras: [
+          "The city's [homeowner guide to permitting](https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf) lists a plumbing permit as needed when a gas or electric water heater is installed, along with new water lines and new sewer connections. Put that on the page. A homeowner who learns that a permit and an inspection come with the job can see why the cheapest quote is not the same product.",
+          "Then cover the choices: tank or tankless, gas or electric, what the old unit's age and condition say, and what the install includes. If you pull the permit and meet the inspector, say so in plain words.",
+          "This is also the page where hard water pays off. Sediment shortens tank life, and a flush is cheap work that prevents an emergency call. Offer it as maintenance, not as a scare.",
+        ],
+      },
+      {
+        id: "sewer",
+        h2: "Tell the customer who to call first",
+        paras: [
+          "The city's [grease and sewer page](https://www.corpuschristitx.gov/department-directory/corpus-christi-water/wastewater/fats-oils-and-grease-fog-disposal-prevention) draws the line clearly: a slow drain or an indoor backup in the private line is a job for a licensed plumber, and an overflowing manhole or a street main is a job for the city's 311 line at 361-826-2489.",
+          "Put that split on your page, with both numbers. It costs you nothing, it helps the caller, and it shows that you know the difference. A homeowner who calls you for a city main problem and hears the right answer will call you again for the private one.",
+          "The city also asks residents to cap the wastewater cleanout in the yard. An open cleanout lets rainwater into the sewer line, and that is one cause of backups during a heavy storm. Show a photo of a capped cleanout on your page and explain what the cap does.",
+        ],
+      },
+      {
+        id: "storm",
+        h2: "The storm page is a public service page",
+        paras: [
+          "The city's [Save My Sewer](https://savemysewer.cctexas.com/how-to-save-your-sewer) guidance asks residents to avoid running the washing machine and the dishwasher at the same time when it rains, and to keep trees and large shrubs off the sewer line. Those are small habits that prevent large backups, and they belong on a plumbing site in a coastal city.",
+          "Add the practical parts of a storm page: where the main shutoff is, how to turn off the water heater if the power goes, what to do with a flooded water heater, and when to call instead of waiting. Keep the advice general and tell the customer to follow city notices during an emergency.",
+          "Publish it in May. Hurricane season runs from June 1 to November 30, and a storm page that appears in the middle of a storm is a day late. The [NWS South Texas hurricane guide](https://www.weather.gov/crp/hurricaneguide) is a good free source to read while you write.",
+        ],
+      },
+      {
+        id: "foundation",
+        h2: "The clay under the slab is part of the story",
+        paras: [
+          "The Texas Department of Licensing and Regulation's [technical bulletin on foundations](https://www.tdlr.texas.gov/ihb/pdf/TB1001.pdf) calls expansive soils, which shrink and swell with moisture, a very common cause of foundation problems in the state. When the ground moves, the pipes buried in it move too.",
+          "That gives a plumbing company a real local page: slab leak symptoms, how a leak is located, and what a repair involves. Water under a slab can also come from the outside, so a good page tells the homeowner what to check and what the meter test shows.",
+          "Do not promise a cause you have not seen. Describe the process, the detection equipment and the repair options, and let the diagnosis be part of the visit.",
+        ],
+      },
+      {
+        id: "next",
+        h2: "Put the phone first and watch the calls",
+        paras: [
+          "A person with water on the floor does not fill in a long form. Keep a tap-to-call button on screen, answer the phone, and let missed-call text-back reply in seconds when you cannot pick up.",
+          "Then track which page each call came from and what the job was worth. The [plumber marketing](/plumber-marketing) page covers the full page set, and the [Corpus Christi city page](/seo-for-contractors-corpus-christi) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is Corpus Christi water hard?",
+        a: "Yes. The 2025 Corpus Christi Water quality report lists hardness at 236 mg/L as calcium carbonate, about 13.8 grains per gallon. That is very hard, and it is the reason scale builds in water heaters and on fixtures.",
+      },
+      {
+        q: "Who fixes a sewer backup, the city or a plumber?",
+        a: "The city says a backup in your private sewer line is a licensed plumber's job. An overflowing manhole or a blocked city main is the city's job, reported through 311 at 361-826-2489.",
+      },
+      {
+        q: "Does a water heater replacement need a permit in Corpus Christi?",
+        a: "Yes. The city's homeowner guide to permitting lists a plumbing permit for installing a gas or electric water heater, and for adding water lines or connecting to sewer lines.",
+      },
+      {
+        q: "Do you claim local customers or a local office?",
+        a: "No. Renov Reach works remotely and does not claim a Corpus Christi address, a local crew or local clients.",
+      },
+    ],
+    sources: [
+      {
+        label: "2025 water quality report: hardness at 236 mg/L as calcium carbonate, calcium and magnesium levels, and source water",
+        publisher: "City of Corpus Christi, Corpus Christi Water",
+        url: "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+      },
+      {
+        label: "Sewer backups and overflows: when to call a plumber and when to call the city at 311",
+        publisher: "City of Corpus Christi, Corpus Christi Water",
+        url: "https://www.corpuschristitx.gov/department-directory/corpus-christi-water/wastewater/fats-oils-and-grease-fog-disposal-prevention",
+      },
+      {
+        label: "How to save your sewer: cap the cleanout, and avoid laundry and dishwasher use during rain",
+        publisher: "City of Corpus Christi, Save My Sewer",
+        url: "https://savemysewer.cctexas.com/how-to-save-your-sewer",
+      },
+      {
+        label: "Homeowner guide to permitting: plumbing permits for water heater installation and new water or sewer lines",
+        publisher: "City of Corpus Christi, Development Services",
+        url: "https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf",
+      },
+      {
+        label: "Foundations on expansive soils: how shrink-swell clay causes foundation movement in Texas",
+        publisher: "Texas Department of Licensing and Regulation",
+        url: "https://www.tdlr.texas.gov/ihb/pdf/TB1001.pdf",
+      },
+      {
+        label: "South Texas hurricane guide: season dates and storm preparation",
+        publisher: "National Weather Service, Corpus Christi",
+        url: "https://www.weather.gov/crp/hurricaneguide",
+      },
+    ],
+    relatedPages: [
+      { label: "Plumber marketing", href: "/plumber-marketing" },
+      { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
+      { label: "Review request automation", href: "/services#google-review-automation" },
+    ],
+    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-ac-humidity-and-hurricane-prep"],
   },
 ];
 
