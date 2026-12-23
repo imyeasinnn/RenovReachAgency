@@ -119,7 +119,7 @@ export default function BlogPage() {
                   {[
                     { label: "How local SEO works", href: "/local-seo-services" },
                     { label: "Contractor SEO", href: "/contractor-seo" },
-                    { label: "Missed-call text-back", href: "/missed-call-text-back" },
+                    { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
                     { label: "The $297 plan", href: "/pricing" },
                   ].map((link) => (
                     <li key={link.href}>

@@ -44,8 +44,8 @@ export function Hero() {
           </motion.h1>
 
           <motion.p variants={fadeUp} className="lead mt-5 max-w-lg text-pretty">
-            Websites, local SEO and automated lead follow-up for contractors and home-service
-            businesses across the USA.
+            A marketing agency for contractors: contractor website design, local SEO and automated
+            lead follow-up for home-service businesses across the USA.
           </motion.p>
 
           <motion.div variants={fadeUp} className="mt-7">

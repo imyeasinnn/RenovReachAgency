@@ -16,9 +16,11 @@ import { Reveal, SectionHeading } from "@/components/ui/Reveal";
 import { faqs, services } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Renov Reach | Websites, Local SEO and Lead Follow-Up for Contractors",
+  title: {
+    absolute: "Marketing Agency for Contractors | Websites and Local SEO",
+  },
   description:
-    "Websites, local SEO and automated lead follow-up for US contractors and home-service businesses. $297 a month, $0 setup fee, no long-term contract.",
+    "A marketing agency for contractors and home-service businesses: contractor website design, SEO for contractors, local search and automated lead follow-up. $297 a month, $0 setup fee, no long-term contract.",
   alternates: { canonical: "/" },
 };
 

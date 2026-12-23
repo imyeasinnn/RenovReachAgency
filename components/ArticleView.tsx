@@ -9,7 +9,7 @@ import { articleBySlug } from "@/lib/articles";
 import { site } from "@/lib/content";
 
 /** Turns [label](/href) into a link and **text** into emphasis. */
-function inline(text: string) {
+export function inline(text: string) {
   const pattern = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
   const parts: React.ReactNode[] = [];
   let last = 0;

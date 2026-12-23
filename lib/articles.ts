@@ -52,6 +52,11 @@ const indianapolis = {
   marketHref: "/seo-for-contractors-indianapolis",
 };
 
+const laredo = {
+  market: "Laredo, TX",
+  marketHref: "/seo-for-contractors-laredo",
+};
+
 export const articles: Article[] = [
   {
     slug: "indianapolis-plumber-frozen-burst-pipes",
@@ -124,7 +129,7 @@ export const articles: Article[] = [
         h2: "Text-back is the difference between a lead and a lost job",
         paras: [
           "In a cold snap the phone rings while your plumber is under a house. Missed-call text-back sends a short message to that caller within seconds, from your business number, so they know a person will call back. The reply lands in one inbox with the rest of your leads, not on a personal phone.",
-          "Read how it works in [missed-call text automation](/missed-call-text-back). The point is simple: the caller stays with you instead of working down the list.",
+          "Read how it works in [missed-call text automation](/services#missed-call-text-back). The point is simple: the caller stays with you instead of working down the list.",
         ],
       },
       {
@@ -132,7 +137,7 @@ export const articles: Article[] = [
         h2: "Reviews after an emergency carry more weight",
         paras: [
           "A burst pipe repair is memorable, and the customer usually says yes when you ask for a review the same day. An automatic text after the job closes sends them a direct link to your Google review page. You do not filter, script or buy reviews, and what they write stays their choice.",
-          "Steady reviews from Indianapolis homeowners are the cheapest trust signal you have for the next cold snap. See [review request automation](/google-review-automation).",
+          "Steady reviews from Indianapolis homeowners are the cheapest trust signal you have for the next cold snap. See [review request automation](/services#google-review-automation).",
         ],
       },
       {
@@ -194,7 +199,7 @@ export const articles: Article[] = [
     ],
     relatedPages: [
       { label: "Plumber marketing", href: "/plumber-marketing" },
-      { label: "Missed-call text-back", href: "/missed-call-text-back" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
       { label: "Indianapolis contractor SEO", href: "/seo-for-contractors-indianapolis" },
     ],
     related: ["indianapolis-hvac-seo-before-furnace-season", "indianapolis-roofer-storm-damage-searches"],
@@ -272,7 +277,7 @@ export const articles: Article[] = [
         h2: "Follow up on replacement quotes",
         paras: [
           "A furnace replacement is a large, sudden purchase. Homeowners often collect two or three estimates in a week and then go quiet. The company that follows up once, politely, usually hears back first.",
-          "Put every quote request, call and text on one customer record with a stage. Then you can see which estimates are still open and send one reminder. That is the CRM part of the plan: [CRM and lead management](/crm-unified-inbox).",
+          "Put every quote request, call and text on one customer record with a stage. Then you can see which estimates are still open and send one reminder. That is the CRM part of the plan: [CRM and lead management](/services#crm-unified-inbox).",
         ],
       },
       {
@@ -329,7 +334,7 @@ export const articles: Article[] = [
     ],
     relatedPages: [
       { label: "HVAC marketing", href: "/hvac-marketing" },
-      { label: "CRM and lead management", href: "/crm-unified-inbox" },
+      { label: "CRM and lead management", href: "/services#crm-unified-inbox" },
       { label: "Indianapolis contractor SEO", href: "/seo-for-contractors-indianapolis" },
     ],
     related: ["indianapolis-plumber-frozen-burst-pipes", "indianapolis-roofer-storm-damage-searches"],
@@ -405,7 +410,7 @@ export const articles: Article[] = [
         h2: "Answer in seconds when the phone is busy",
         paras: [
           "During a storm week, your office cannot answer every call. Missed-call text-back sends the caller a message the moment the call goes unanswered, so they know you received it. The reply lands in your inbox as a lead with the phone number attached.",
-          "That single step decides a lot of storm work. The homeowner with a leaking ceiling calls three companies; the one that texts back first is the one they remember. See [missed-call text automation](/missed-call-text-back).",
+          "That single step decides a lot of storm work. The homeowner with a leaking ceiling calls three companies; the one that texts back first is the one they remember. See [missed-call text automation](/services#missed-call-text-back).",
         ],
       },
       {
@@ -467,10 +472,415 @@ export const articles: Article[] = [
     ],
     relatedPages: [
       { label: "Roofing company marketing", href: "/roofing-company-marketing" },
-      { label: "Missed-call text-back", href: "/missed-call-text-back" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
       { label: "Indianapolis contractor SEO", href: "/seo-for-contractors-indianapolis" },
     ],
     related: ["indianapolis-plumber-frozen-burst-pipes", "indianapolis-hvac-seo-before-furnace-season"],
+  },
+  {
+    slug: "laredo-bilingual-google-business-profile",
+    published: true,
+    ...laredo,
+    trade: "Local SEO",
+    tradeHref: "/local-seo-services",
+    title: "A Bilingual Google Business Profile for Laredo Contractors",
+    description:
+      "86.8% of Laredo residents age 5 and over speak a language other than English at home. Here is how a contractor profile and website should carry English and Spanish without stuffing keywords.",
+    h1: "Build a bilingual Google Business Profile for Laredo crews",
+    dek: "Most households in Laredo speak Spanish at home. A profile and a website written in one language leave the other half of the street to your competitor.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "86.8% of Laredo residents age 5 and over speak a language other than English at home, per Census QuickFacts.",
+      "Keep the business name exactly as it appears on your sign, your truck and your invoices. Google's guidelines require it.",
+      "Use your 750-character description for both languages, written as sentences a person would say out loud.",
+      "List services with the Spanish words customers use, and answer reviews in the language the customer wrote.",
+    ],
+    sections: [
+      {
+        id: "the-number",
+        h2: "Start with the number, not with a hunch",
+        paras: [
+          "The Census Bureau's QuickFacts page for Laredo reports that 86.8% of residents age 5 and over speak a language other than English at home, in the 2020-2024 estimates. The same page lists 95.1% of residents as Hispanic or Latino, and a population estimate of 269,515 for July 2025.",
+          "That does not mean every customer wants a Spanish page. It means a large share of your neighbors read and search in Spanish, or move between the two languages in one conversation. If your site and profile only exist in English, those searches never reach you.",
+        ],
+      },
+      {
+        id: "not-two-profiles",
+        h2: "One profile, not two",
+        paras: [
+          "Google allows one Business Profile per business at a physical location. Creating a second profile in Spanish to catch more searches breaks the guidelines for representing your business, and it splits your reviews in two.",
+          "The right move is one profile that serves both audiences well: a name you can prove, categories that match the work, honest hours, real photos and a description that reads like a person wrote it in both languages. Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) are short, and they decide what stays live.",
+        ],
+      },
+      {
+        id: "description",
+        h2: "Write the description for both readers",
+        paras: [
+          "The business description field holds up to 750 characters and no links or HTML, according to Google's [edit your Business Profile](https://support.google.com/business/answer/3039617) help page. That is enough room for a short English paragraph and a short Spanish paragraph.",
+        ],
+        bullets: [
+          "First sentence: what you do and where, in plain words. \"Plomería y fugas de agua en Laredo, Texas\" works better than a list of keywords.",
+          "Second: what a customer gets, such as emergency hours or free estimates, if those things are true.",
+          "Then the same message in the other language, not a word-for-word machine translation.",
+          "No offers, no prices, no claims you cannot prove.",
+        ],
+      },
+      {
+        id: "services",
+        h2: "Fill the service list with the words people use",
+        paras: [
+          "The service list is where a homeowner checks whether you do the job in front of them. Add the services in both languages where Google allows a custom name, and keep the wording close to what customers say: \"reparación de aire acondicionado\", \"fuga de agua\", \"cambio de techo\", \"panel eléctrico\".",
+          "Then make sure your website uses the same phrases on the matching pages. A person who taps the profile lands on the page and should see the same words again, in the same order.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews arrive in both languages",
+        paras: [
+          "A customer who writes a review in Spanish is telling you which language they think in. Answer in that language. A short, specific reply that thanks them and names the work is enough, and it shows the next reader that a person is behind the profile.",
+          "Ask for reviews after every finished job with a text message that carries the direct link. Do not filter, gate or buy reviews, and never write one on a customer's behalf. See [review request automation](/services#google-review-automation).",
+        ],
+      },
+      {
+        id: "website",
+        h2: "Give Spanish its own real pages",
+        paras: [
+          "A translated menu is not a Spanish website. The Spanish version needs its own service pages with their own headings, photos and answers, and a link between the two versions so a reader can switch.",
+          "Start with the three services you sell most, not with all eight. Write the Spanish page first for that trade, then link it from the English page and from the profile. [Bilingual website work](/website-design-for-contractors) fits inside the same monthly plan.",
+        ],
+      },
+      {
+        id: "what-to-measure",
+        h2: "Measure the calls, not the translations",
+        paras: [
+          "Watch calls and form fills from each language version, the search terms that brought people in, and how many turned into jobs. If the Spanish pages get visits and no calls, the problem is usually the page, not the language.",
+          "The Laredo market page explains how the pieces fit together: [SEO for contractors in Laredo](/seo-for-contractors-laredo). To walk through your own profile, [book a 15-minute call](/contact). The plan is $297 a month, no setup fee.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Should I make a separate Spanish Google Business Profile in Laredo?",
+        a: "No. Google allows one profile per business location, and a second one can break its representation guidelines and split your reviews. Use one profile with a bilingual description and service list.",
+      },
+      {
+        q: "How long can a Google Business Profile description be?",
+        a: "Up to 750 characters, with no links or HTML, per Google's help page on editing your Business Profile.",
+      },
+      {
+        q: "Do I need Spanish pages if my crew speaks English?",
+        a: "The pages serve the customer, not the crew. In Laredo, 86.8% of residents age 5 and over speak a language other than English at home, so a share of your buyers read in Spanish first.",
+      },
+      {
+        q: "Does Renov Reach translate existing pages?",
+        a: "We write the Spanish pages as new pages with their own headings and examples, because a straight translation usually reads badly. We are remote; we do not claim a Laredo office.",
+      },
+    ],
+    sources: [
+      {
+        label: "Laredo city, Texas: language spoken at home, Hispanic or Latino share and population estimates",
+        publisher: "U.S. Census Bureau, QuickFacts",
+        url: "https://www.census.gov/quickfacts/fact/table/laredocitytexas/PST045224",
+      },
+      {
+        label: "Guidelines for representing your business on Google, including the one-profile rule and the business name rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Edit your Business Profile: description length, services, hours and the fields you control",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3039617",
+      },
+      {
+        label: "How local results are ranked, and why the profile and the site should agree",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/7091",
+      },
+    ],
+    relatedPages: [
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Review request automation", href: "/services#google-review-automation" },
+      { label: "Laredo contractor SEO", href: "/seo-for-contractors-laredo" },
+    ],
+    related: ["laredo-emergency-ac-repair-calls", "laredo-roof-heat-damage-pages"],
+  },
+  {
+    slug: "laredo-emergency-ac-repair-calls",
+    published: true,
+    ...laredo,
+    trade: "HVAC",
+    tradeHref: "/hvac-marketing",
+    title: "Laredo AC Repair: How to Win the Urgent Afternoon Call",
+    description:
+      "The normal July high in Laredo is 100.3°F, so a dead air conditioner is an emergency. Here are the pages, profile hours and text-back setup that win that call.",
+    h1: "How Laredo HVAC companies win the urgent AC call",
+    dek: "A normal July afternoon in Laredo runs above 100°F. The homeowner with a hot house is not comparing brands, and not reading your About page.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 8,
+    takeaways: [
+      "1991-2020 normals for Laredo put the normal July high at 100.3°F and the July low at 77.1°F, so nights bring little relief.",
+      "Build one page for each urgent symptom: not cooling, no power, water leaking, and a system that will not turn on.",
+      "Put your real answering hours on the profile. An unanswered 8pm call goes to the next listing.",
+      "Texas air conditioning contractors need a TDLR license. Show yours where it is true for your company.",
+    ],
+    sections: [
+      {
+        id: "the-heat",
+        h2: "Why AC repair is not seasonal work in Laredo",
+        paras: [
+          "The National Centers for Environmental Information normals for 1991-2020, taken at the Laredo 2 station, put the normal July high at 100.3°F and the normal August high at 100.8°F. The normal July low is 77.1°F. A house that loses cooling overnight does not get a cool night to recover in.",
+          "That is why the cooling season is long and the searches are urgent. The phrases look like \"AC not cooling\", \"aire acondicionado no enfría\", \"emergency AC repair near me\" and \"AC repair Laredo\". People type them from a hot living room, on a phone, with one hand.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page for each thing that goes wrong",
+        paras: [
+          "A single \"Services\" page cannot answer four different emergencies. Split the work by symptom, because that is how people search.",
+        ],
+        bullets: [
+          "AC not cooling: how to check the thermostat, filter and breaker before calling, and what you do first on arrival.",
+          "AC not turning on at all: tripped breaker, float switch, capacitor, contactor, and the questions your dispatcher asks.",
+          "Water leaking from the air handler: drain line, pan, and why a clogged line stops cooling.",
+          "System replacement: how long a swap takes in summer, what the estimate covers, and whether financing exists.",
+          "Maintenance and tune-ups: what a spring check covers, and what it prevents.",
+        ],
+      },
+      {
+        id: "above-the-fold",
+        h2: "What the page must show in ten seconds",
+        paras: [
+          "The reader is uncomfortable and impatient. Put the useful part at the top, and put the phone number where a thumb can reach it.",
+        ],
+        bullets: [
+          "Whether you take same-day calls, and until what hour.",
+          "The parts of Laredo and Webb County you cover, named plainly.",
+          "A diagnostic fee, if you charge one, stated as a number.",
+          "A tap-to-call button that stays on screen while the page scrolls.",
+          "Photos of your own vans and technicians, not stock pictures.",
+        ],
+      },
+      {
+        id: "licence",
+        h2: "Show the license, because Texas requires one",
+        paras: [
+          "The Texas Department of Licensing and Regulation says contractors who install, repair or maintain air conditioning, refrigeration or heating systems must hold a TDLR license, and an ACR company must employ a licensed ACR contractor at each permanent location.",
+          "Put the license number in the footer and on the service pages. It is a fact a homeowner can check, and it separates you from the truck that appears in a parking lot. Buyers in a hurry still look for it.",
+        ],
+      },
+      {
+        id: "refrigerant",
+        h2: "The refrigerant question comes up now",
+        paras: [
+          "Under the EPA's Technology Transitions rules, new residential and light commercial air conditioning and heat pump systems have had a limit of 700 global warming potential since January 1, 2025, which moved new equipment away from the older refrigerants. The EPA has since revised some compliance dates, so check the current rule before you quote.",
+          "A short page called \"refrigerant changes and your AC\" answers the question people bring to a replacement quote: does my old system still get serviced, and what changes with a new one. Write it with your supplier's facts, not with scare language.",
+        ],
+      },
+      {
+        id: "hours-and-text-back",
+        h2: "The phone decides the job",
+        paras: [
+          "During a July heat wave your office cannot answer every call, and half of them arrive while a technician is on a roof. Two fixes carry most of the work. First, set the profile hours to the hours you actually answer, including weekend hours, so nobody assumes you are closed. Second, turn on missed-call text-back: the caller gets a text within seconds, from your business number, and the reply lands in one inbox with the rest of your leads.",
+          "Read how it works in [missed-call text automation](/services#missed-call-text-back). The caller stays with you instead of working down the list, and your team sees every request in [one inbox](/services#crm-unified-inbox).",
+        ],
+      },
+      {
+        id: "first-month",
+        h2: "What we would do in the first month",
+        paras: [
+          "Audit the current pages and profile, build the four cooling pages with real response times, add the license and service area to each page, connect text-back to the business number, and set a review request to go out after every completed job. Then publish one article a week on the questions your dispatchers hear.",
+          "One plan, $297 a month, no setup fee, month to month. The [HVAC marketing page](/hvac-marketing) shows how the pieces fit, and the Laredo market page covers the city: [SEO for contractors in Laredo](/seo-for-contractors-laredo). To talk it through, [book a 15-minute call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How hot does it normally get in Laredo in summer?",
+        a: "The 1991-2020 NOAA normals for the Laredo 2 station give a normal July high of 100.3°F, a normal August high of 100.8°F, and a normal July low of 77.1°F.",
+      },
+      {
+        q: "Do Texas air conditioning contractors need a license?",
+        a: "Yes. The Texas Department of Licensing and Regulation requires a TDLR license for contractors who install, repair or maintain air conditioning, heating or refrigeration systems, and ACR companies must employ a licensed ACR contractor at each permanent location.",
+      },
+      {
+        q: "Should I publish a page in Spanish too?",
+        a: "In Laredo, yes. Census QuickFacts reports that 86.8% of residents age 5 and over speak a language other than English at home, so a Spanish version of each urgent page earns its place.",
+      },
+      {
+        q: "Does Renov Reach answer my emergency calls?",
+        a: "No. We do not run a call center. We set up missed-call text-back so an unanswered call gets an immediate text, and your team replies from one inbox.",
+      },
+    ],
+    sources: [
+      {
+        label: "Monthly climate normals for Laredo 2, Texas, 1991-2020: normal July high 100.3°F, August high 100.8°F, July low 77.1°F",
+        publisher: "NOAA National Centers for Environmental Information, U.S. Climate Normals",
+        url: "https://www.ncei.noaa.gov/access/us-climate-normals/",
+      },
+      {
+        label: "Normals, records and rankings for Corpus Christi, Victoria and Laredo",
+        publisher: "National Weather Service, Corpus Christi",
+        url: "https://www.weather.gov/crp/localclimate",
+      },
+      {
+        label: "Air Conditioning and Refrigeration Contractors: license required for installation, repair and maintenance in Texas",
+        publisher: "Texas Department of Licensing and Regulation",
+        url: "https://www.tdlr.texas.gov/acr",
+      },
+      {
+        label: "Technology Transitions HFC restrictions by sector, including the 700 GWP limit for new residential and light commercial AC systems from January 1, 2025",
+        publisher: "U.S. Environmental Protection Agency",
+        url: "https://www.epa.gov/hfcs/technology-transitions-hfc-restrictions-sector",
+      },
+    ],
+    relatedPages: [
+      { label: "HVAC marketing", href: "/hvac-marketing" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+      { label: "Laredo contractor SEO", href: "/seo-for-contractors-laredo" },
+    ],
+    related: ["laredo-bilingual-google-business-profile", "laredo-roof-heat-damage-pages"],
+  },
+  {
+    slug: "laredo-roof-heat-damage-pages",
+    published: true,
+    ...laredo,
+    trade: "Roofing",
+    tradeHref: "/roofing-company-marketing",
+    title: "Sun-Damaged Roofs in Laredo: Pages That Earn the Inspection",
+    description:
+      "Laredo roofs take years of 100°F afternoons, and Texas insurance rules decide who pays for the repair. Build the inspection, repair and claim pages before the busy season.",
+    h1: "Sun-damaged roofs in Laredo: build the pages before the inspection call",
+    dek: "Heat damage is slow and quiet. Most homeowners search only after a stain shows on a ceiling, which is why the inspection page has to be ready.",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readMinutes: 7,
+    takeaways: [
+      "Laredo's normal August high is 100.8°F, and the roof surface runs hotter than the air.",
+      "Age and condition change what an insurer pays. Texas policies often pay replacement cost or actual cash value, and wind and hail may carry a separate deductible.",
+      "Tell homeowners to photograph damage and make only temporary repairs before the adjuster sees it.",
+      "One inspection page, one repair page and one claim page do more than a single roofing page.",
+    ],
+    sections: [
+      {
+        id: "slow-damage",
+        h2: "Heat damage is slow, and that changes the search",
+        paras: [
+          "A hail storm produces a spike in one afternoon. Sun damage builds over years. The 1991-2020 normals for the Laredo 2 station give a normal August high of 100.8°F and a normal July high of 100.3°F, and a roof in that sun runs hotter than the air around it.",
+          "That is why the searches look calm: \"roof repair Laredo\", \"roof leaking in ceiling\", \"roof inspection near me\", \"techo con goteras\". The homeowner is not panicking. They are deciding which company to call, and they will read two or three sites before they do.",
+        ],
+      },
+      {
+        id: "inspection-page",
+        h2: "The inspection page is the one that earns the call",
+        paras: [
+          "An inspection is the low-risk first step for a homeowner who is not sure the roof is bad. Say exactly what it covers and what it costs.",
+        ],
+        bullets: [
+          "A clear H1 that names the city and the service: roof inspection in Laredo.",
+          "What the inspection checks: shingles, flashing, penetrations, vents, valleys and attic decking.",
+          "Whether photos are provided, and whether you meet the insurance adjuster on site.",
+          "The price, or that it is free, and how soon you can come.",
+          "The parts of Laredo and Webb County you cover.",
+        ],
+      },
+      {
+        id: "repair-or-replace",
+        h2: "Repair or replace: give the honest test",
+        paras: [
+          "Most homeowners want to know one thing: is this a patch or a new roof. A page that explains the test without pretending to price a roof it has not seen builds trust and filters out the wrong calls.",
+        ],
+        bullets: [
+          "How old the roof is, and what the shingle warranty says about age.",
+          "Whether the damage is in one area or across several slopes.",
+          "Whether the decking under the shingles is soft.",
+          "Whether the same leak has come back after a repair.",
+          "What the estimate includes: tear-off, underlayment, flashing, ventilation and cleanup.",
+        ],
+      },
+      {
+        id: "texas-rules",
+        h2: "Texas insurance rules a homeowner should hear from you first",
+        paras: [
+          "The Texas Department of Insurance explains that some policies pay the full cost to repair a roof at current prices, called replacement cost coverage, while others pay less when the roof is older or showing wear, called actual cash value coverage. It also points out that the deductible for wind and hail damage is often different, and higher, than for other damage.",
+          "The same guidance says an insurance company will not pay for a new roof just because it is old or worn out. And it tells homeowners to photograph the damage, make only temporary repairs to keep water out, and leave permanent repairs until the adjuster has seen the damage.",
+          "Put those three points on your claim page in your own words. A homeowner who understands them is less likely to sign with a crew that promises a free roof. This is general information, not legal advice.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Show proof you did the work here",
+        paras: [
+          "Photos of finished roofs in Laredo streets are the strongest content you can publish, and they cost nothing but a phone and a habit. Shoot before, during and after. Write one line about what changed: age of the roof, material, and how long the job took.",
+          "Keep the captions honest. Do not publish a photo of a roof you did not install, and do not name a neighborhood you cannot prove. The [roofing company marketing page](/roofing-company-marketing) covers the full page set.",
+        ],
+      },
+      {
+        id: "text-back",
+        h2: "Catch the call while you are on a roof",
+        paras: [
+          "A roofer on a ladder cannot answer the phone. Missed-call text-back sends a short message the moment a call goes unanswered, so the homeowner knows a person will call back, and the request lands in your inbox as a lead.",
+          "That is often the whole difference in a normal week. See [missed-call text automation](/services#missed-call-text-back) and [review requests](/services#google-review-automation) so every finished roof asks for a review.",
+        ],
+      },
+      {
+        id: "start",
+        h2: "Start before the busy months",
+        paras: [
+          "Build the inspection, repair, replacement and claim pages in the quiet part of the year, link them to each other, and add the Spanish version of the inspection page. Then let them sit and be found.",
+          "If you want to see what that looks like for your company, [book a 15-minute call](/contact). One plan, $297 a month, no setup fee, month to month. The Laredo market page has the wider picture: [SEO for contractors in Laredo](/seo-for-contractors-laredo).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does heat damage a roof in Laredo?",
+        a: "Sun and heat age roofing materials over time. The 1991-2020 normals for Laredo put the normal August high at 100.8°F, and a roof surface gets hotter than the air, so an older roof should be inspected rather than judged from the ground.",
+      },
+      {
+        q: "Will insurance pay for an old roof in Texas?",
+        a: "The Texas Department of Insurance says a company will not pay for a new roof just because it is old or worn out. Many policies reduce what they pay based on the roof's age and condition.",
+      },
+      {
+        q: "What should a homeowner do before the adjuster visits?",
+        a: "Photograph the damage, make only temporary repairs that keep water out, keep the receipts, and leave permanent repairs until the adjuster has seen the damage, per Texas Department of Insurance guidance.",
+      },
+      {
+        q: "Do you install roofs in Laredo?",
+        a: "No. Renov Reach builds websites, local SEO and follow-up systems for contractors. We are remote and do not claim a Laredo office or install any roofing.",
+      },
+    ],
+    sources: [
+      {
+        label: "Monthly climate normals for Laredo 2, Texas, 1991-2020: normal July high 100.3°F and August high 100.8°F",
+        publisher: "NOAA National Centers for Environmental Information, U.S. Climate Normals",
+        url: "https://www.ncei.noaa.gov/access/us-climate-normals/",
+      },
+      {
+        label: "Insurance and your roof: replacement cost versus actual cash value, wind and hail deductibles, and filing a claim",
+        publisher: "Texas Department of Insurance",
+        url: "https://www.tdi.texas.gov/tips/replacing-your-roof.html",
+      },
+      {
+        label: "FAQ: homeowners insurance and disaster claims, including temporary repairs and adjuster inspections",
+        publisher: "Texas Department of Insurance",
+        url: "https://www.tdi.texas.gov/consumer/storms/home-damaged-faq.html",
+      },
+      {
+        label: "Normals, records and rankings for Corpus Christi, Victoria and Laredo",
+        publisher: "National Weather Service, Corpus Christi",
+        url: "https://www.weather.gov/crp/localclimate",
+      },
+    ],
+    relatedPages: [
+      { label: "Roofing company marketing", href: "/roofing-company-marketing" },
+      { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
+      { label: "Laredo contractor SEO", href: "/seo-for-contractors-laredo" },
+    ],
+    related: ["laredo-bilingual-google-business-profile", "laredo-emergency-ac-repair-calls"],
   },
 ];
 

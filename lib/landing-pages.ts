@@ -91,7 +91,7 @@ export const servicePages: LandingPage[] = [
     title: "Website Design for Contractors and Home-Service Companies",
     h1: "Website design for contractors that turns visitors into booked jobs",
     description:
-      "Fast, mobile-first contractor websites with service pages, quote forms, click-to-call and hosting included in one $297 monthly plan.",
+      "Contractor website design and development: fast, mobile-first sites with service pages, quote forms, click-to-call and hosting in one $297 monthly plan.",
     intro: [
       "A contractor website has one job: help a homeowner decide to call you. That takes a clear service list, proof that you do the work, and a phone number that is easy to tap on a phone.",
       "We design and build the site, host it, and keep editing it while you are on the plan. No setup fee, no separate design invoice, no plugin bill.",
@@ -382,7 +382,7 @@ export const servicePages: LandingPage[] = [
     title: "Local SEO Services for US Home-Service Businesses",
     h1: "Local SEO services that make nearby customers find you",
     description:
-      "Local SEO for contractors: Google Business Profile setup and optimization, local pages, citations, reviews and monthly reporting.",
+      "Local SEO for contractors: Google Business Profile optimization, Google Maps profile work, local pages, citations, reviews and monthly reporting.",
     intro: [
       "Local search is where home-service work is won. Most jobs come from a short list of nearby businesses, and Google decides who makes that list from signals you can improve.",
       "We work on the three that matter most for a contractor: a complete Google Business Profile, pages that match local searches, and a steady flow of real reviews.",
@@ -398,7 +398,7 @@ export const servicePages: LandingPage[] = [
           "Primary and secondary categories",
           "Services and service areas",
           "Hours, contact details and website link",
-          "Photo and post cadence",
+          "Google Maps profile optimization, photos and posts",
         ],
       },
       {
@@ -501,10 +501,10 @@ export const cityPages: LandingPage[] = [
     kind: "city",
     navLabel: "Indianapolis, IN",
     eyebrow: "Indianapolis, Indiana",
-    title: "SEO for Contractors in Indianapolis, Indiana | Renov Reach",
-    h1: "SEO and websites for contractors in Indianapolis",
+    title: "SEO for Contractors in Indianapolis, IN",
+    h1: "SEO for contractors in Indianapolis, Indiana",
     description:
-      "Remote SEO, website design and lead follow-up for Indianapolis contractors. Local pages for Marion County and the north-side suburbs, $297 a month.",
+      "Contractor SEO in Indianapolis: a fast website, local pages for Marion County and the north-side suburbs, Google Business Profile work and lead follow-up. $297 a month.",
     intro: [
       "Indianapolis is a steady market for the trades: older neighborhoods where pipes, panels and roofs need work, and fast-growing suburbs where new homeowners need a plumber or an electrician they can trust. Search competition is real but local, which means a focused site can compete with bigger companies.",
       "Renov Reach works remotely with contractors in Indianapolis and across Indiana. We do not have an office in the city, and we do not claim one. What we do is build the site, the local pages and the follow-up that turn searches into calls.",
@@ -537,6 +537,13 @@ export const cityPages: LandingPage[] = [
           "Content is planned around Indiana seasons: frozen pipes in January, AC calls in July, gutters and roofs after spring storms.",
         ],
       },
+      {
+        h2: "What the $297 plan covers in Indianapolis",
+        paras: [
+          "It is one price for the whole system: a fast website with a page for each service and each suburb, local SEO and Google Business Profile work, a weekly article, missed-call text-back, automatic review requests, quote forms and a lead CRM. $297 a month, $0 setup fee, month to month.",
+          "Most Indianapolis contractors start with the trade page that earns the most calls: [plumber marketing](/plumber-marketing), [electrician marketing](/electrician-marketing) or [HVAC marketing](/hvac-marketing). The [articles](/blog) show the kind of page we write before you buy.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -551,6 +558,10 @@ export const cityPages: LandingPage[] = [
         q: "What does the service cost?",
         a: "$297 per month with a $0 setup fee. Website, hosting, local SEO, weekly content, text-back, reviews, forms and CRM are included.",
       },
+      {
+        q: "Can you work with remodelers and general contractors in Indianapolis?",
+        a: "Yes. Remodelers get project and service pages, and general contractors get a separate path for builder and property-manager inquiries. The plan covers every home-service trade.",
+      },
     ],
     related: ["contractor-seo", "local-seo-services", "website-design-for-contractors"],
   },
@@ -559,10 +570,10 @@ export const cityPages: LandingPage[] = [
     kind: "city",
     navLabel: "Laredo, TX",
     eyebrow: "Laredo, Texas",
-    title: "SEO for Contractors in Laredo, Texas | Renov Reach",
-    h1: "SEO and websites for contractors in Laredo",
+    title: "SEO for Contractors in Laredo, TX",
+    h1: "SEO for contractors in Laredo, Texas",
     description:
-      "Remote SEO and website design for Laredo contractors. Bilingual-friendly pages, local search work and lead follow-up for $297 a month.",
+      "Contractor SEO in Laredo: English and Spanish pages, local search work, Google Business Profile help and lead follow-up for heating, plumbing and roofing crews. $297 a month.",
     intro: [
       "Laredo is a border city with a bilingual customer base and a climate that punishes air conditioning. Much of the work is residential repair and replacement, plus commercial and logistics properties near the interstate corridors.",
       "Renov Reach works remotely with contractors in Laredo and across South Texas. We do not have a local office, and we do not pretend to. We build pages, profiles and follow-up that work for the customers you actually serve.",
@@ -595,6 +606,13 @@ export const cityPages: LandingPage[] = [
           "Quote forms land in your CRM, missed calls get an automatic text, and review requests go out after the job. All of it runs in English or Spanish.",
         ],
       },
+      {
+        h2: "One monthly plan, and what it includes in Laredo",
+        paras: [
+          "The price is the same here as everywhere we work: $297 a month, $0 setup fee, no long-term contract. It covers the website and hosting, local SEO, Google Business Profile work, weekly content, missed-call text-back, review requests, quote forms and the CRM.",
+          "If cooling work is your biggest line, start with [HVAC marketing](/hvac-marketing); the guide to [urgent AC calls in Laredo](/blog/laredo-emergency-ac-repair-calls) shows the page structure. Roofers can start with [roofing company marketing](/roofing-company-marketing).",
+        ],
+      },
     ],
     faqs: [
       {
@@ -609,6 +627,10 @@ export const cityPages: LandingPage[] = [
         q: "Can you work with commercial contractors too?",
         a: "Yes. We can add commercial service pages and a separate quote path for property managers and general contractors.",
       },
+      {
+        q: "Is the $297 price higher for a border market like Laredo?",
+        a: "No. It is one plan at $297 a month with a $0 setup fee, month to month, wherever your business is in the United States.",
+      },
     ],
     related: ["hvac-marketing", "local-seo-services", "contractor-seo"],
   },
@@ -617,10 +639,10 @@ export const cityPages: LandingPage[] = [
     kind: "city",
     navLabel: "El Paso, TX",
     eyebrow: "El Paso, Texas",
-    title: "SEO for Contractors in El Paso, Texas | Renov Reach",
-    h1: "SEO and websites for contractors in El Paso",
+    title: "SEO for Contractors in El Paso, TX",
+    h1: "SEO for contractors in El Paso, Texas",
     description:
-      "Remote SEO, website design and automated follow-up for El Paso contractors. Desert-climate content, bilingual pages, $297 a month.",
+      "Contractor SEO in El Paso: desert-climate service pages, bilingual content, Google Business Profile work and automated follow-up for local crews. $297 a month, no setup fee.",
     intro: [
       "El Paso sits in the Chihuahuan desert, ringed by the Franklin Mountains, with a customer base that moves between English and Spanish every day. Cooling, roofing and plumbing work follow the desert rhythm: brutal summers, monsoon storms, and a winter cold enough to freeze exposed pipes.",
       "Renov Reach works remotely with contractors in El Paso and the surrounding region. We are not a local firm and we do not claim to be. We build the website, local pages and follow-up that help nearby customers find and contact you.",
@@ -653,6 +675,13 @@ export const cityPages: LandingPage[] = [
           "That matters when a homeowner is deciding between three companies and only one answers in the language they are comfortable with.",
         ],
       },
+      {
+        h2: "What the monthly plan covers in El Paso",
+        paras: [
+          "One invoice covers the website and hosting, local SEO, Google Business Profile work, weekly articles, missed-call text-back, review requests, quote forms and CRM. It is $297 a month with a $0 setup fee, and you can cancel any month.",
+          "Cooling and roofing carry most of the search demand in the desert, so those pages come first: [HVAC marketing](/hvac-marketing) and [roofing company marketing](/roofing-company-marketing). The rest are on the [services page](/services).",
+        ],
+      },
     ],
     faqs: [
       {
@@ -667,6 +696,10 @@ export const cityPages: LandingPage[] = [
         q: "Is paid advertising included?",
         a: "No. The plan covers the website, local SEO, weekly content, text-back, reviews, forms, CRM and support.",
       },
+      {
+        q: "Do you write separate Spanish pages for El Paso, or translate the English ones?",
+        a: "We write them as separate pages with their own headings and examples, then link the two versions together. A straight machine translation reads badly and rarely ranks.",
+      },
     ],
     related: ["hvac-marketing", "roofing-company-marketing", "local-seo-services"],
   },
@@ -675,10 +708,10 @@ export const cityPages: LandingPage[] = [
     kind: "city",
     navLabel: "Corpus Christi, TX",
     eyebrow: "Corpus Christi, Texas",
-    title: "SEO for Contractors in Corpus Christi, Texas | Renov Reach",
-    h1: "SEO and websites for contractors in Corpus Christi",
+    title: "SEO for Contractors in Corpus Christi, TX",
+    h1: "SEO for contractors in Corpus Christi, Texas",
     description:
-      "Remote SEO and website design for Corpus Christi contractors. Coastal roofing, AC and plumbing pages, review requests and CRM for $297 a month.",
+      "Contractor SEO in Corpus Christi: coastal roofing, AC and plumbing pages, storm-season content, review requests and a lead CRM. $297 a month, month to month.",
     intro: [
       "Corpus Christi contractors work in salt air, high humidity and hurricane season. Roofs age faster than inland roofs, cooling systems run almost year-round, and storm preparation is part of the job.",
       "Renov Reach works remotely with contractors in Corpus Christi, the Coastal Bend and Padre Island. We do not have a local office. We build the site, the local pages and the lead follow-up that help you win nearby customers.",
@@ -711,6 +744,13 @@ export const cityPages: LandingPage[] = [
           "After the work, an automatic text asks for a Google review. Real reviews from local homeowners are the strongest trust signal in a market full of storm chasers.",
         ],
       },
+      {
+        h2: "Storm weeks and quiet weeks cost the same",
+        paras: [
+          "The monthly price does not change when a storm hits or when the phone is quiet. $297 covers hosting, local SEO, profile work, weekly content, text-back, reviews, forms and the lead CRM, with a $0 setup fee and no long-term contract.",
+          "Roofing and cooling pages usually earn the most in the Coastal Bend: [roofing company marketing](/roofing-company-marketing) and [HVAC marketing](/hvac-marketing). The [articles](/blog) answer the questions customers ask before they call.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -725,6 +765,10 @@ export const cityPages: LandingPage[] = [
         q: "Do you cover Padre Island and nearby towns?",
         a: "Yes. We build service-area pages for the areas you serve, including the island, Portland, Rockport and surrounding communities.",
       },
+      {
+        q: "What happens to my site when a hurricane approaches?",
+        a: "We can publish a storm-preparation page before the season and add a temporary notice to the homepage when one is coming. Your quote form and text-back stay live.",
+      },
     ],
     related: ["roofing-company-marketing", "hvac-marketing", "local-seo-services"],
   },
@@ -733,10 +777,10 @@ export const cityPages: LandingPage[] = [
     kind: "city",
     navLabel: "Enid, OK",
     eyebrow: "Enid, Oklahoma",
-    title: "SEO for Contractors in Enid, Oklahoma | Renov Reach",
-    h1: "SEO and websites for contractors in Enid",
+    title: "SEO for Contractors in Enid, OK",
+    h1: "SEO for contractors in Enid, Oklahoma",
     description:
-      "Remote SEO and website design for Enid contractors. Hail, wind and freeze content, local pages and lead follow-up for $297 a month.",
+      "Contractor SEO in Enid: hail, wind and freeze content, service pages that mention the towns you cover, and lead follow-up that catches missed calls. $297 a month.",
     intro: [
       "Enid sits in northwest Oklahoma, where oil, gas and wheat set the local economy and the weather does most of the marketing. Hail, straight-line wind and hard freezes create roof, exterior and plumbing work every year.",
       "Renov Reach works remotely with contractors in Enid and the surrounding counties. We do not have an office there, and we do not pretend to. We build a site and a follow-up system that compete in a smaller market where most competitors still have a one-page website.",
@@ -769,6 +813,13 @@ export const cityPages: LandingPage[] = [
           "Text-back covers the calls you miss while you are on a roof or under a house, and every lead lands in one inbox.",
         ],
       },
+      {
+        h2: "A small market on a simple plan",
+        paras: [
+          "The plan is $297 a month with a $0 setup fee: website and hosting, local SEO, Google Business Profile work, weekly articles, text-back, review requests, quote forms and CRM. In a smaller market you do not need a bigger budget. You need the basics finished.",
+          "Start with [contractor SEO](/contractor-seo) and [local SEO services](/local-seo-services). The [articles](/blog) page shows the guides we write for each trade and city.",
+        ],
+      },
     ],
     faqs: [
       {
@@ -782,6 +833,10 @@ export const cityPages: LandingPage[] = [
       {
         q: "Is the plan different for a small market?",
         a: "No. It is the same $297 monthly plan, month to month, with website, hosting, local SEO, content, text-back, reviews, forms and CRM.",
+      },
+      {
+        q: "Do I need a large website to compete in Enid?",
+        a: "No. Most contractors start with four or five service pages, a contact page and a complete Google Business Profile. More pages are added as the plan continues.",
       },
     ],
     related: ["contractor-seo", "local-seo-services", "roofing-company-marketing"],

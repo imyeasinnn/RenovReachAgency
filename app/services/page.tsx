@@ -7,9 +7,9 @@ import { BookButton } from "@/components/booking/Booking";
 import { services } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Digital Marketing Services for Contractors",
   description:
-    "Website design, local SEO, weekly content, missed-call text automation, review requests, quote forms, CRM and website maintenance — one plan for local service businesses.",
+    "Digital marketing for contractors in one plan: contractor website design, local SEO, Google Business Profile work, blog content, missed-call text back, review requests, CRM and hosting. $297 a month.",
   alternates: { canonical: "/services" },
 };
 
@@ -61,6 +61,35 @@ export default function ServicesPage() {
               { href: "/roofing-company-marketing", label: "Roofing marketing" },
               { href: "/local-seo-services", label: "Local SEO" },
               { href: "/home-service-business-marketing", label: "Home service marketing" },
+            ].map((l) => (
+              <li key={l.href}>
+                <a
+                  href={l.href}
+                  className="flex h-full items-center rounded-xl border border-line bg-card/60 px-4 py-3 text-[0.9rem] font-medium text-ink transition-colors hover:border-sage/40 hover:bg-[#1a2c22]"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section border-t border-line/60">
+        <div className="wrap">
+          <h2 className="h3">Cities we work with remotely</h2>
+          <p className="mt-2 max-w-xl text-[0.95rem] leading-[1.6] text-muted">
+            Local SEO and website work for contractors in five markets. Each page covers the
+            searches, seasons and suburbs of that city.
+          </p>
+          <ul className="mt-6 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { href: "/seo-for-contractors-indianapolis", label: "Indianapolis contractor SEO" },
+              { href: "/seo-for-contractors-laredo", label: "Laredo SEO for contractors" },
+              { href: "/seo-for-contractors-el-paso", label: "El Paso contractor marketing" },
+              { href: "/seo-for-contractors-corpus-christi", label: "Corpus Christi local SEO" },
+              { href: "/seo-for-contractors-enid", label: "Enid SEO for contractors" },
+              { href: "/blog", label: "Articles by trade and city" },
             ].map((l) => (
               <li key={l.href}>
                 <a

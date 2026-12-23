@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Check, MapPin } from "lucide-react";
 import { FaqList } from "@/components/FaqList";
+import { inline } from "@/components/ArticleView";
 import { FinalCta } from "@/components/home/Sections";
 import { BookButton } from "@/components/booking/Booking";
 import { Reveal, SectionHeading } from "@/components/ui/Reveal";
@@ -82,7 +83,7 @@ export function LandingPageView({ page }: { page: LandingPage }) {
                 </Reveal>
                 {section.paras?.map((para, j) => (
                   <Reveal key={j} delay={0.06}>
-                    <p className="mt-3 text-[0.98rem] leading-[1.7] text-muted">{para}</p>
+                    <p className="mt-3 text-[0.98rem] leading-[1.7] text-muted">{inline(para)}</p>
                   </Reveal>
                 ))}
                 {section.bullets ? (
