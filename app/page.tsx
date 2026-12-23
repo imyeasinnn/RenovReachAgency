@@ -20,13 +20,43 @@ export const metadata: Metadata = {
     absolute: "Marketing Agency for Contractors | Websites and Local SEO",
   },
   description:
-    "A marketing agency for contractors and home-service businesses: contractor website design, SEO for contractors, local search and automated lead follow-up. $297 a month, $0 setup fee, no long-term contract.",
+    "A marketing agency for contractors: contractor website design, local SEO and automatic lead follow-up. $297 a month, $0 setup fee, no contract.",
   alternates: { canonical: "/" },
+};
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.slice(0, 6).map((faq) => ({
+    "@type": "Question",
+    name: faq.q,
+    acceptedAnswer: { "@type": "Answer", text: faq.a },
+  })),
+};
+
+const serviceListJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Services in the Renov Reach monthly plan",
+  itemListElement: services.map((service, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: service.title,
+    url: `https://www.renovreach.com/services#${service.slug}`,
+  })),
 };
 
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceListJsonLd) }}
+      />
       <Hero />
       <StatsStrip />
       <ProblemSection />

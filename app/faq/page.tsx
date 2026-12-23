@@ -8,7 +8,7 @@ import { BookButton } from "@/components/booking/Booking";
 import { faqs, site } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "FAQ",
+  title: "Contractor Marketing FAQ | Pricing and Process",
   description:
     "Answers about the website, hosting, local SEO, content, missed-call text-back, reviews, pricing, SMS usage and cancellation.",
   alternates: { canonical: "/faq" },

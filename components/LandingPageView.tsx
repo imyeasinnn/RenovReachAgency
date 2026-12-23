@@ -6,6 +6,7 @@ import { FinalCta } from "@/components/home/Sections";
 import { BookButton } from "@/components/booking/Booking";
 import { Reveal, SectionHeading } from "@/components/ui/Reveal";
 import { planIncludes, site } from "@/lib/content";
+import { publishedArticles } from "@/lib/articles";
 import { cityPages, landingBySlug, servicePages, type LandingPage } from "@/lib/landing-pages";
 
 function relatedLink(slug: string) {
@@ -18,6 +19,12 @@ export function LandingPageView({ page }: { page: LandingPage }) {
   const otherPages = isCity ? servicePages : cityPages;
   const related = page.related.map(relatedLink).filter((item) => item !== null);
   const headingOther = isCity ? "Services" : "Cities we serve remotely";
+  // Articles for this market, so a city page links to the guides that answer
+  // the questions customers ask there. Nothing is listed for a market with no
+  // published guide yet.
+  const guides = isCity
+    ? publishedArticles.filter((article) => article.market === page.navLabel).slice(0, 4)
+    : [];
 
   return (
     <>
@@ -156,6 +163,24 @@ export function LandingPageView({ page }: { page: LandingPage }) {
                 </Link>
               </div>
             </div>
+
+            {guides.length > 0 ? (
+              <div className="rounded-2xl border border-line bg-card/60 p-6">
+                <h2 className="text-[0.95rem] font-semibold text-ink">Guides for this market</h2>
+                <ul className="mt-3 grid gap-2.5">
+                  {guides.map((article) => (
+                    <li key={article.slug}>
+                      <Link
+                        href={`/blog/${article.slug}`}
+                        className="text-[0.86rem] leading-[1.5] text-muted transition-colors hover:text-ink"
+                      >
+                        {article.h1}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
 
             {isCity ? (
               <p className="rounded-2xl border border-dashed border-line p-4 text-[0.8rem] leading-[1.6] text-muted">

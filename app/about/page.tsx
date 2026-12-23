@@ -7,7 +7,7 @@ import { Reveal, SectionHeading } from "@/components/ui/Reveal";
 import { services } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About Renov Reach | Contractor Marketing Team",
   description:
     "Renov Reach is a remote team that builds websites, local SEO and lead follow-up for US contractors and home-service businesses. $297 a month, no contract.",
   alternates: { canonical: "/about" },

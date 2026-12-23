@@ -30,7 +30,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Contractor SEO",
     eyebrow: "Contractor SEO",
-    title: "Contractor SEO Services for US Home-Service Businesses",
+    title: "Contractor SEO Services for Home-Service Businesses",
     h1: "Contractor SEO that brings in quote requests, not just visits",
     description:
       "SEO for contractors: service pages, local search, Google Business Profile work and weekly content that helps homeowners find your business and call.",
@@ -88,7 +88,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Contractor Website Design",
     eyebrow: "Website design",
-    title: "Website Design for Contractors and Home-Service Companies",
+    title: "Website Design for Contractors and Home Services",
     h1: "Website design for contractors that turns visitors into booked jobs",
     description:
       "Contractor website design and development: fast, mobile-first sites with service pages, quote forms, click-to-call and hosting in one $297 monthly plan.",
@@ -147,7 +147,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Plumber Marketing",
     eyebrow: "Plumber marketing",
-    title: "Marketing for Plumbers: More Calls, Fewer Missed Jobs",
+    title: "Plumber Marketing: More Calls, Fewer Missed Jobs",
     h1: "Marketing for plumbers who cannot afford to miss a call",
     description:
       "Plumber marketing that combines a fast website, local SEO, missed-call text-back and automated review requests for one monthly price.",
@@ -205,7 +205,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "HVAC Marketing",
     eyebrow: "HVAC marketing",
-    title: "HVAC Marketing That Fills the Schedule in Every Season",
+    title: "HVAC Marketing for Every Heating and Cooling Season",
     h1: "HVAC marketing built around peak season and slow weeks",
     description:
       "HVAC marketing with local SEO, seasonal service pages, missed-call text-back, review requests and a CRM for heating and cooling companies.",
@@ -321,7 +321,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Roofing Marketing",
     eyebrow: "Roofing marketing",
-    title: "Roofing Company Marketing: More Inspections, Better Leads",
+    title: "Roofing Company Marketing: More Qualified Leads",
     h1: "Marketing for roofing companies in storm season and slow months",
     description:
       "Roofing marketing with service pages, local SEO, storm-season content, quote forms, missed-call text-back and review requests.",
@@ -437,7 +437,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Home Service Marketing",
     eyebrow: "Home service marketing",
-    title: "Home Service Business Marketing: One System, One Price",
+    title: "Home Service Business Marketing: One Simple Plan",
     h1: "Marketing for home-service businesses that do not have a marketing team",
     description:
       "Home service business marketing: website, local SEO, weekly content, missed-call text-back, review requests, forms and CRM for $297 a month.",
@@ -504,7 +504,7 @@ export const cityPages: LandingPage[] = [
     title: "SEO for Contractors in Indianapolis, IN",
     h1: "SEO for contractors in Indianapolis, Indiana",
     description:
-      "Contractor SEO in Indianapolis: a fast website, local pages for Marion County and the north-side suburbs, Google Business Profile work and lead follow-up. $297 a month.",
+      "Contractor SEO in Indianapolis: local pages for Marion County and the north-side suburbs, Google Business Profile work and lead follow-up. $297 a month.",
     intro: [
       "Indianapolis is a steady market for the trades: older neighborhoods where pipes, panels and roofs need work, and fast-growing suburbs where new homeowners need a plumber or an electrician they can trust. Search competition is real but local, which means a focused site can compete with bigger companies.",
       "Renov Reach works remotely with contractors in Indianapolis and across Indiana. We do not have an office in the city, and we do not claim one. What we do is build the site, the local pages and the follow-up that turn searches into calls.",
@@ -573,7 +573,7 @@ export const cityPages: LandingPage[] = [
     title: "SEO for Contractors in Laredo, TX",
     h1: "SEO for contractors in Laredo, Texas",
     description:
-      "Contractor SEO in Laredo: English and Spanish pages, local search work, Google Business Profile help and lead follow-up for heating, plumbing and roofing crews. $297 a month.",
+      "Contractor SEO in Laredo: English and Spanish pages, local search work and Google Business Profile help for HVAC, plumbing and roofing crews. $297 a month.",
     intro: [
       "Laredo is a border city with a bilingual customer base and a climate that punishes air conditioning. Much of the work is residential repair and replacement, plus commercial and logistics properties near the interstate corridors.",
       "Renov Reach works remotely with contractors in Laredo and across South Texas. We do not have a local office, and we do not pretend to. We build pages, profiles and follow-up that work for the customers you actually serve.",
@@ -642,7 +642,7 @@ export const cityPages: LandingPage[] = [
     title: "SEO for Contractors in El Paso, TX",
     h1: "SEO for contractors in El Paso, Texas",
     description:
-      "Contractor SEO in El Paso: desert-climate service pages, bilingual content, Google Business Profile work and automated follow-up for local crews. $297 a month, no setup fee.",
+      "Contractor SEO in El Paso: desert-climate service pages, bilingual content and Google Business Profile work for local crews. $297 a month, $0 setup.",
     intro: [
       "El Paso sits in the Chihuahuan desert, ringed by the Franklin Mountains, with a customer base that moves between English and Spanish every day. Cooling, roofing and plumbing work follow the desert rhythm: brutal summers, monsoon storms, and a winter cold enough to freeze exposed pipes.",
       "Renov Reach works remotely with contractors in El Paso and the surrounding region. We are not a local firm and we do not claim to be. We build the website, local pages and follow-up that help nearby customers find and contact you.",
@@ -711,7 +711,7 @@ export const cityPages: LandingPage[] = [
     title: "SEO for Contractors in Corpus Christi, TX",
     h1: "SEO for contractors in Corpus Christi, Texas",
     description:
-      "Contractor SEO in Corpus Christi: coastal roofing, AC and plumbing pages, storm-season content, review requests and a lead CRM. $297 a month, month to month.",
+      "Contractor SEO in Corpus Christi: coastal roofing, AC and plumbing pages, storm-season content and review requests. $297 a month, month to month.",
     intro: [
       "Corpus Christi contractors work in salt air, high humidity and hurricane season. Roofs age faster than inland roofs, cooling systems run almost year-round, and storm preparation is part of the job.",
       "Renov Reach works remotely with contractors in Corpus Christi, the Coastal Bend and Padre Island. We do not have a local office. We build the site, the local pages and the lead follow-up that help you win nearby customers.",
@@ -780,7 +780,7 @@ export const cityPages: LandingPage[] = [
     title: "SEO for Contractors in Enid, OK",
     h1: "SEO for contractors in Enid, Oklahoma",
     description:
-      "Contractor SEO in Enid: hail, wind and freeze content, service pages that mention the towns you cover, and lead follow-up that catches missed calls. $297 a month.",
+      "Contractor SEO in Enid: hail, wind and freeze content, service pages for the towns you cover, and follow-up that catches missed calls. $297 a month.",
     intro: [
       "Enid sits in northwest Oklahoma, where oil, gas and wheat set the local economy and the weather does most of the marketing. Hail, straight-line wind and hard freezes create roof, exterior and plumbing work every year.",
       "Renov Reach works remotely with contractors in Enid and the surrounding counties. We do not have an office there, and we do not pretend to. We build a site and a follow-up system that compete in a smaller market where most competitors still have a one-page website.",

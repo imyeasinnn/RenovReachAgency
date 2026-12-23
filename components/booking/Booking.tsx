@@ -39,6 +39,10 @@ export function BookButton({
       type="button"
       data-cal-link={CAL_LINK}
       data-cal-config={CAL_CONFIG}
+      onPointerDown={() => {
+        // Start the Cal.com embed now, so it is ready before the click lands.
+        window.dispatchEvent(new CustomEvent("renov:boot-cal"));
+      }}
       onClick={(event) => {
         // Let the header close the mobile menu (and its scroll lock) first.
         window.dispatchEvent(new CustomEvent("renov:book"));

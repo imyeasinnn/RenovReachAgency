@@ -11,6 +11,43 @@ const DURATION = 0.45;
 const DISTANCE = 20;
 const STAGGER = 0.08;
 
+/**
+ * Fade-up on first sight.
+ *
+ * This is plain CSS plus one shared scroll check, not a motion component.
+ * The markup is visible by default, so the text is in the page for a crawler
+ * and for a reader without JavaScript. The script hides a block only after it
+ * has confirmed the block is below the fold, then reveals it on the way in.
+ * If the browser has no IntersectionObserver, or it never fires, a scroll or a
+ * resize still reveals the block, so it can never stay invisible.
+ */
+
+type Waiter = { el: HTMLElement; show: () => void };
+const waiters = new Set<Waiter>();
+let watching = false;
+
+function inViewport(el: HTMLElement) {
+  const rect = el.getBoundingClientRect();
+  const h = window.innerHeight || document.documentElement.clientHeight;
+  return rect.top < h * 0.95 && rect.bottom > 0;
+}
+
+function sweep() {
+  for (const waiter of Array.from(waiters)) {
+    if (inViewport(waiter.el)) {
+      waiter.show();
+      waiters.delete(waiter);
+    }
+  }
+}
+
+function watch() {
+  if (watching) return;
+  watching = true;
+  window.addEventListener("scroll", sweep, { passive: true });
+  window.addEventListener("resize", sweep);
+}
+
 export function Reveal({
   children,
   delay = 0,
@@ -24,19 +61,59 @@ export function Reveal({
   className?: string;
   as?: "div" | "section" | "li" | "article" | "span";
 }) {
+  const Tag = as as "div";
+  const ref = useRef<HTMLDivElement | null>(null);
+  const [waiting, setWaiting] = useState(false);
+  const [shown, setShown] = useState(false);
   const reduce = useReducedMotion();
-  const MotionTag = motion[as] as typeof motion.div;
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (reduce || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    // On screen at mount: leave it alone, with no movement.
+    if (inViewport(el)) return;
+
+    // Below the fold: hold it back, then release it when it comes in.
+    setWaiting(true);
+    const waiter: Waiter = { el: el, show: () => setShown(true) };
+    waiters.add(waiter);
+    watch();
+
+    let observer: IntersectionObserver | null = null;
+    if (typeof IntersectionObserver === "function") {
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            setShown(true);
+            waiters.delete(waiter);
+            observer?.disconnect();
+          }
+        },
+        { rootMargin: "0px 0px -5% 0px" }
+      );
+      observer.observe(el);
+    }
+
+    return () => {
+      waiters.delete(waiter);
+      observer?.disconnect();
+    };
+  }, [reduce]);
 
   return (
-    <MotionTag
-      className={className}
-      initial={reduce ? false : { opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: "some" }}
-      transition={{ duration: DURATION, delay: Math.min(delay, 0.4), ease: EASE }}
+    <Tag
+      ref={ref}
+      className={clsx("reveal", waiting && !shown && "reveal-wait", className)}
+      style={
+        {
+          transitionDelay: `${Math.min(Math.max(delay, 0), 0.4)}s`,
+          "--reveal-y": `${y}px`,
+        } as React.CSSProperties
+      }
     >
       {children}
-    </MotionTag>
+    </Tag>
   );
 }
 

@@ -10,7 +10,7 @@ import { site } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Contractor Marketing Articles by Trade and City",
   description:
-    "Practical marketing guides for plumbers, HVAC companies, roofers, electricians and remodelers. Written for contractors in Indianapolis, Laredo, El Paso, Corpus Christi and Enid.",
+    "Practical marketing guides for contractors: local SEO, Google Business Profile and lead follow-up for plumbers, HVAC, roofers and electricians.",
   alternates: { canonical: "/blog" },
   openGraph: {
     type: "website",
@@ -19,6 +19,13 @@ export const metadata: Metadata = {
     description:
       "Practical marketing guides for contractors, written for one trade and one market at a time.",
     siteName: site.name,
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Renov Reach contractor marketing guides" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contractor Marketing Articles by Trade and City",
+    description: "Practical marketing guides for contractors, one trade and one market at a time.",
+    images: ["/og.png"],
   },
 };
 

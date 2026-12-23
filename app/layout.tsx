@@ -21,7 +21,7 @@ const inter = Inter({
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+  weight: ["600", "700", "800"],
   display: "swap",
   variable: "--font-jakarta",
 });
@@ -56,26 +56,38 @@ export const metadata: Metadata = {
     title: "Renov Reach | Digital Growth for Local Service Businesses",
     description: site.description,
   },
-  robots: { index: true, follow: true },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
+  applicationName: site.name,
+  category: "Marketing",
+  formatDetection: { telephone: false },
 };
 
 const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": `${site.url}/#website`,
   name: site.name,
   url: site.url,
   inLanguage: "en-US",
-  publisher: { "@type": "Organization", name: site.name, url: site.url },
+  publisher: { "@id": `${site.url}/#organization` },
 };
 
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": `${site.url}/#organization`,
   name: site.name,
   url: site.url,
   email: site.email,
+  logo: `${site.url}/logo-mark.png`,
+  image: `${site.url}/og.png`,
   description: site.description,
-  areaServed: "United States",
+  priceRange: "$297 per month, $0 setup fee",
+  areaServed: { "@type": "Country", name: "United States" },
   serviceType: [
     "Website design and development",
     "Local SEO",
@@ -90,10 +102,13 @@ const orgJsonLd = {
     "@type": "Offer",
     price: site.price,
     priceCurrency: "USD",
+    url: `${site.url}/pricing`,
+    availability: "https://schema.org/InStock",
     description:
       "All-in-one monthly growth plan including website, local SEO, weekly content, automation, forms and CRM.",
   },
 };
+
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

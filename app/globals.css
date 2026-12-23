@@ -177,10 +177,29 @@ cal-modal-box {
 
 }
 
-/* Elements that animate get their own layer, so scroll stays on the compositor. */
-.reveal-layer {
-  will-change: transform, opacity;
-  backface-visibility: hidden;
+/*
+ * Scroll reveal. The page is visible by default. The script adds .reveal-wait
+ * only to a block below the fold, then removes it when the block comes in.
+ * See components/ui/Reveal.tsx.
+ */
+.reveal {
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-wait {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 20px), 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-wait {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

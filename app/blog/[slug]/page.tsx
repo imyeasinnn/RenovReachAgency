@@ -34,11 +34,13 @@ export async function generateMetadata({
       locale: "en_US",
       publishedTime: article.datePublished,
       modifiedTime: article.dateModified,
+      images: [{ url: "/og.png", width: 1200, height: 630, alt: article.h1 }],
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.description,
+      images: ["/og.png"],
     },
   };
 }

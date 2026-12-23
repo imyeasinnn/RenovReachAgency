@@ -9,7 +9,7 @@ import { services } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Digital Marketing Services for Contractors",
   description:
-    "Digital marketing for contractors in one plan: contractor website design, local SEO, Google Business Profile work, blog content, missed-call text back, review requests, CRM and hosting. $297 a month.",
+    "Digital marketing for contractors in one plan: website design, local SEO, Google Business Profile work, weekly content, missed-call text back and CRM.",
   alternates: { canonical: "/services" },
 };
 

@@ -5,9 +5,15 @@ import { useEffect } from "react";
 /**
  * Loads the official Cal.com embed once, then initialises it.
  * The embed opens a popup for any element with data-cal-link.
+ *
+ * The script is third-party and heavy, so it is not part of the first load.
+ * It starts after the browser is idle, or on the first sign that the visitor
+ * is about to use the page (a tap, a key or a scroll). That keeps the booking
+ * popup working while the page paints and becomes usable sooner on a phone.
  */
 
 const SRC = "https://app.cal.com/embed/embed.js";
+const IDLE_TIMEOUT = 1500;
 
 type CalFn = ((...args: unknown[]) => void) & {
   loaded?: boolean;
@@ -85,7 +91,48 @@ function bootCal() {
 
 export function CalEmbed() {
   useEffect(() => {
-    bootCal();
+    let booted = false;
+    let cancelIdle: (() => void) | null = null;
+
+    const start = () => {
+      if (booted) return;
+      booted = true;
+      cleanup();
+      bootCal();
+    };
+
+    const events: string[] = [
+      "pointerdown",
+      "keydown",
+      "touchstart",
+      "wheel",
+      "scroll",
+      "renov:boot-cal",
+    ];
+
+    const onIntent = () => start();
+
+    const cleanup = () => {
+      events.forEach((name) => document.removeEventListener(name, onIntent));
+      cancelIdle?.();
+      cancelIdle = null;
+    };
+
+    events.forEach((name) =>
+      document.addEventListener(name, onIntent, { passive: true, once: true })
+    );
+
+    // Fallback for a visitor who only reads: start after the browser is idle.
+    const idle = window.requestIdleCallback;
+    if (typeof idle === "function") {
+      const handle = idle(start, { timeout: IDLE_TIMEOUT });
+      cancelIdle = () => window.cancelIdleCallback?.(handle);
+    } else {
+      const handle = window.setTimeout(start, IDLE_TIMEOUT);
+      cancelIdle = () => window.clearTimeout(handle);
+    }
+
+    return cleanup;
   }, []);
   return null;
 }
