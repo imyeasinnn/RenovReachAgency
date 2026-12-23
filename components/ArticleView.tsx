@@ -73,7 +73,7 @@ export function ArticleView({ article }: { article: Article }) {
               <li aria-hidden>/</li>
               <li>
                 <Link href="/blog" className="hover:text-ink">
-                  Articles
+                  Blog
                 </Link>
               </li>
               <li aria-hidden>/</li>
@@ -285,7 +285,7 @@ export function ArticleView({ article }: { article: Article }) {
                     href="/blog"
                     className="inline-flex items-center gap-1.5 text-[0.86rem] text-muted transition-colors hover:text-mint"
                   >
-                    All articles <ArrowRight size={12} />
+                    All blog posts <ArrowRight size={12} />
                   </Link>
                 </li>
               </ul>

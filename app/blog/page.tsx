@@ -8,14 +8,14 @@ import { publishedArticles } from "@/lib/articles";
 import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Contractor Marketing Articles by Trade and City",
+  title: "Contractor Marketing Blog by Trade and City",
   description:
     "Practical marketing guides for contractors: local SEO, Google Business Profile and lead follow-up for plumbers, HVAC, roofers and electricians.",
   alternates: { canonical: "/blog" },
   openGraph: {
     type: "website",
     url: `${site.url}/blog`,
-    title: "Contractor Marketing Articles by Trade and City | Renov Reach",
+    title: "Contractor Marketing Blog by Trade and City | Renov Reach",
     description:
       "Practical marketing guides for contractors, written for one trade and one market at a time.",
     siteName: site.name,
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contractor Marketing Articles by Trade and City",
+    title: "Contractor Marketing Blog by Trade and City",
     description: "Practical marketing guides for contractors, one trade and one market at a time.",
     images: ["/og.png"],
   },
@@ -46,7 +46,7 @@ export default function BlogPage() {
   return (
     <>
       <PageHero
-        eyebrow="Articles"
+        eyebrow="Blog"
         title="Marketing guides for one trade and one market."
         body="No generic advice. Each guide covers the searches, the pages and the follow-up for a specific trade in a specific city."
       />

@@ -57,7 +57,7 @@ export default async function ArticleRoute({ params }: { params: Promise<{ slug:
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-      { "@type": "ListItem", position: 2, name: "Articles", item: `${site.url}/blog` },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${site.url}/blog` },
       { "@type": "ListItem", position: 3, name: article.h1, item: url },
     ],
   };

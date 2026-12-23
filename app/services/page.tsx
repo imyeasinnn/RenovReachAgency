@@ -89,7 +89,7 @@ export default function ServicesPage() {
               { href: "/seo-for-contractors-el-paso", label: "El Paso contractor marketing" },
               { href: "/seo-for-contractors-corpus-christi", label: "Corpus Christi local SEO" },
               { href: "/seo-for-contractors-enid", label: "Enid SEO for contractors" },
-              { href: "/blog", label: "Articles by trade and city" },
+              { href: "/blog", label: "Blog guides by trade and city" },
             ].map((l) => (
               <li key={l.href}>
                 <a

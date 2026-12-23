@@ -541,7 +541,7 @@ export const cityPages: LandingPage[] = [
         h2: "What the $297 plan covers in Indianapolis",
         paras: [
           "It is one price for the whole system: a fast website with a page for each service and each suburb, local SEO and Google Business Profile work, a weekly article, missed-call text-back, automatic review requests, quote forms and a lead CRM. $297 a month, $0 setup fee, month to month.",
-          "Most Indianapolis contractors start with the trade page that earns the most calls: [plumber marketing](/plumber-marketing), [electrician marketing](/electrician-marketing) or [HVAC marketing](/hvac-marketing). The [articles](/blog) show the kind of page we write before you buy.",
+          "Most Indianapolis contractors start with the trade page that earns the most calls: [plumber marketing](/plumber-marketing), [electrician marketing](/electrician-marketing) or [HVAC marketing](/hvac-marketing). The [blog](/blog) shows the kind of page we write before you buy.",
         ],
       },
     ],
@@ -748,7 +748,7 @@ export const cityPages: LandingPage[] = [
         h2: "Storm weeks and quiet weeks cost the same",
         paras: [
           "The monthly price does not change when a storm hits or when the phone is quiet. $297 covers hosting, local SEO, profile work, weekly content, text-back, reviews, forms and the lead CRM, with a $0 setup fee and no long-term contract.",
-          "Roofing and cooling pages usually earn the most in the Coastal Bend: [roofing company marketing](/roofing-company-marketing) and [HVAC marketing](/hvac-marketing). The [articles](/blog) answer the questions customers ask before they call.",
+          "Roofing and cooling pages usually earn the most in the Coastal Bend: [roofing company marketing](/roofing-company-marketing) and [HVAC marketing](/hvac-marketing). The [blog](/blog) answers the questions customers ask before they call.",
         ],
       },
     ],
@@ -817,7 +817,7 @@ export const cityPages: LandingPage[] = [
         h2: "A small market on a simple plan",
         paras: [
           "The plan is $297 a month with a $0 setup fee: website and hosting, local SEO, Google Business Profile work, weekly articles, text-back, review requests, quote forms and CRM. In a smaller market you do not need a bigger budget. You need the basics finished.",
-          "Start with [contractor SEO](/contractor-seo) and [local SEO services](/local-seo-services). The [articles](/blog) page shows the guides we write for each trade and city.",
+          "Start with [contractor SEO](/contractor-seo) and [local SEO services](/local-seo-services). The [blog](/blog) shows the guides we write for each trade and city.",
         ],
       },
     ],
