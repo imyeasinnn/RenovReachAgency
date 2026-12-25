@@ -23,7 +23,7 @@ export function LandingPageView({ page }: { page: LandingPage }) {
   // the questions customers ask there. Nothing is listed for a market with no
   // published guide yet.
   const guides = isCity
-    ? publishedArticles.filter((article) => article.market === page.navLabel).slice(0, 4)
+    ? publishedArticles.filter((article) => article.market === page.navLabel).slice(0, 5)
     : [];
 
   return (

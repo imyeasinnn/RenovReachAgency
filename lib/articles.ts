@@ -2678,6 +2678,1237 @@ export const articles: Article[] = [
     ],
     related: ["contractor-service-page-seo-checklist", "google-business-profile-for-contractors"],
   },
+  {
+    slug: "indianapolis-electrician-panel-upgrades",
+    published: true,
+    ...indianapolis,
+    trade: "Electrical",
+    tradeHref: "/electrician-marketing",
+    title: "Panel Upgrade SEO in Indianapolis | Electrician Marketing",
+    description:
+      "Indianapolis requires an electrical permit for work on a power distribution system. Here are the panel upgrade pages, licence proof and answers that win those searches.",
+    h1: "Electrical panel upgrades in Indianapolis: how electricians rank for the search",
+    dek: "A home inspector flags an old panel, or a homeowner adds a heat pump or an EV charger. The next search is for a 200-amp upgrade.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "Indianapolis requires an electrical permit for construction activity related to an electrical power distribution system, with four narrow exceptions.",
+      "The city states that all contractors must be licensed and secure the required permits, and it posts a list of licensed electrical contractors.",
+      "Lawrence, Speedway, Beech Grove and Southport are excluded from the consolidated city and license their own contractors.",
+      "A panel upgrade page should answer the permit question, name the inspection steps and show your licence number.",
+    ],
+    sections: [
+      {
+        id: "why-indianapolis",
+        h2: "Why panel upgrades keep searching in Indianapolis",
+        paras: [
+          "The National Weather Service keeps the records for Central Indiana. At Indianapolis Airport the normal date of the first 32°F freeze is October 26, the normal first hard freeze at 28°F is November 5, and the normal January low is 20.9°F. These are averages, not a forecast, but they describe a winter where heating equipment runs hard for months.",
+          "Add a heat pump, an EV charger, a hot tub or a workshop and an older panel runs out of space. A home inspector often flags the panel first. The homeowner then searches for a panel upgrade, a 200-amp service, a fuse box replacement or an electrician who can add a circuit. Those searches carry a real quote behind them.",
+          "Most electrical companies write one page called Services and stop there. The company that owns the panel search puts a specific page in front of the homeowner at the moment the question is asked.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "What Indianapolis requires before the work starts",
+        paras: [
+          "The city's [residential development permits page](https://www.indy.gov/activity/residential-development-permits) states that any construction activity related to an electrical power distribution system requires a permit, with four exceptions: replacing an attic fan, bathroom exhaust fan, range hood exhaust fan or whole house fan; adding a single-phase circuit of no more than 60 amperes at 120/240 volts for a heating system, cooling system, water heater or food waste disposer when a building permit has been issued; installing household appliances where no new electrical circuit is installed; and temporary electrical power for construction.",
+          "Read that list as a sales fact. A panel upgrade, a service change, a new 240-volt circuit for a heat pump or a charger, and a subpanel for a shop all fall outside the exceptions. They go through the Department of Business and Neighborhood Services, and the work is inspected.",
+          "Put the department's name on the page, along with its phone number, 317-327-8700, and the email address the city lists for permit questions, PermitQuestions@indy.gov. A homeowner who can see the process stops wondering whether you know it.",
+        ],
+      },
+      {
+        id: "licence",
+        h2: "The licence the city checks, and where it stops",
+        paras: [
+          "The city's [licensed contractors page](https://www.indy.gov/activity/licensed-contractors) states that all contractors must be licensed and secure the required permits to perform any work. It links a list of currently licensed electrical contractors that is typically updated the first Monday of each month, and it points to the Citizen Access Portal for a contractor's permit and licence history.",
+          "The same page names four excluded cities: Lawrence, Speedway, Beech Grove and Southport. If the job is in one of those, the licence comes from that municipality, not from the consolidated city. Say this plainly on your service area page, because a homeowner in Beech Grove will check.",
+          "Add your licence number to the page and to your Google Business Profile. A homeowner can then compare your number with the city list in a minute. That small step separates you from the unlicensed quote down the street.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "What the panel upgrade page must answer",
+        paras: [
+          "A homeowner searching for a panel upgrade has one worry: is this needed, and what does it involve? Answer both before you ask for a call.",
+        ],
+        bullets: [
+          "The signs that point to an upgrade: breakers that trip, a fuse box, flickering lights, a panel with no spare spaces, or a report from a home inspector.",
+          "What a 100-amp to 200-amp upgrade includes: the new panel, the service entrance, grounding and bonding, the permit and the inspection.",
+          "How long the power is off on the day of the change, and what the homeowner should do first.",
+          "How you size the service for a heat pump, an EV charger, a hot tub or shop equipment, using a load calculation rather than a guess.",
+          "The panel brands you install and the warranty that comes with them.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer first, then ask",
+        paras: [
+          "A flagged panel usually has a deadline: a sale, an insurance request or an inspection date, so speed matters. Keep a tap-to-call button on screen, answer the phone, and let missed-call text-back reply within seconds when your hands are inside a breaker box.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. A review that names the work, such as a 200-amp upgrade or a new circuit for a heat pump, helps the next homeowner far more than a star count.",
+          "The [electrician marketing](/electrician-marketing) page covers the full page set, and the [Indianapolis city page](/seo-for-contractors-indianapolis) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a panel upgrade need a permit in Indianapolis?",
+        a: "Yes. The city requires an electrical permit for any construction activity related to an electrical power distribution system, with four narrow exceptions: fan replacement, a single-phase circuit of 60 amperes or less tied to a permitted heating, cooling, water heater or disposer job, household appliances installed without a new circuit, and temporary construction power. A panel upgrade is not on that list.",
+      },
+      {
+        q: "How do I check that an electrician is licensed in Indianapolis?",
+        a: "The city's Department of Business and Neighborhood Services posts a list of licensed electrical contractors that is typically updated the first Monday of each month, and its Citizen Access Portal shows permit and licence history. The city states that all contractors must be licensed and secure the required permits.",
+      },
+      {
+        q: "Does the same licence apply in every part of Indianapolis?",
+        a: "No. The consolidated city does not include Lawrence, Speedway, Beech Grove or Southport. Those cities license their own contractors, and the city's page lists a phone number for each.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim an Indianapolis address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Residential development permits: electrical permit requirement and its four exceptions, heating and cooling and plumbing permit rules, remodel example packet, DBNS contact details",
+        publisher: "City of Indianapolis, Department of Business and Neighborhood Services",
+        url: "https://www.indy.gov/activity/residential-development-permits",
+      },
+      {
+        label: "Licensed contractors: licensing requirement, monthly list of licensed electrical contractors, licence and permit history, excluded cities",
+        publisher: "City of Indianapolis, Department of Business and Neighborhood Services",
+        url: "https://www.indy.gov/activity/licensed-contractors",
+      },
+      {
+        label: "Frost and freeze dates for Indianapolis: normal first 32°F freeze on October 26 and normal first hard freeze at 28°F on November 5",
+        publisher: "National Weather Service, Indianapolis",
+        url: "https://www.weather.gov/ind/frostfreezedate",
+      },
+      {
+        label: "Indianapolis climate: normal January low of 20.9°F",
+        publisher: "National Weather Service, Indianapolis",
+        url: "https://www.weather.gov/ind/localcli",
+      },
+    ],
+    relatedPages: [
+      { label: "Electrician marketing", href: "/electrician-marketing" },
+      { label: "Indianapolis contractor SEO", href: "/seo-for-contractors-indianapolis" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: ["indianapolis-hvac-seo-before-furnace-season", "indianapolis-remodeler-basement-projects"],
+  },
+  {
+    slug: "indianapolis-remodeler-basement-projects",
+    published: true,
+    ...indianapolis,
+    trade: "Remodeling",
+    tradeHref: "/home-service-business-marketing",
+    title: "Basement Remodel SEO in Indianapolis | Remodeler Marketing",
+    description:
+      "Indianapolis basements sit below grade beside unheated space. Here are the pages, permit steps and photos that turn basement searches into signed quotes.",
+    h1: "Basement projects in Indianapolis: turning searches into quotes",
+    dek: "A homeowner comparing remodelers reads for weeks before calling. Your pages, the permit steps and real photos decide whether you make the short list.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "Indianapolis requires a structural permit for remodels, and the city publishes an example packet for them.",
+      "An addition over 400 square feet needs a drainage inspection before the improvement location permit.",
+      "Electrical, heating and cooling and plumbing work in a finished basement needs its own permit, with narrow exceptions.",
+      "Show the permit steps and real photos on your pages so a homeowner can compare you with confidence.",
+    ],
+    sections: [
+      {
+        id: "why-indianapolis",
+        h2: "Why a basement search is a careful buyer",
+        paras: [
+          "The American Red Cross names unheated basements and crawl spaces as places where water pipes freeze. In Indianapolis the normal first freeze is October 26 and the normal January low is 20.9°F, so a basement is the space homeowners worry about in January and want to use the rest of the year.",
+          "Someone searching for basement finishing, a basement bathroom, an egress window or waterproofing is planning a project that costs real money. They will read three or four companies before they call one. That gives you room to win the job on the page, before the phone rings.",
+        ],
+      },
+      {
+        id: "permits",
+        h2: "What the city asks for",
+        paras: [
+          "The city's [residential development permits page](https://www.indy.gov/activity/residential-development-permits) lists what a Class 2 structural permit application typically needs: a legal description of the property, a site plan drawn to scale, a foundation plan, a floor plan, a wall section, and drawings of all sides showing the existing and proposed work. It also links example packets for accessory structures, additions, remodels and site plans.",
+          "Two details on that page belong on a basement page. An addition or a project with new structure over 400 square feet needs a drainage inspection before the improvement location permit is issued. And a separate drainage permit can be required before the structural permit is released.",
+          "The trades have their own permits. Any electrical work on a power distribution system needs a permit, with narrow exceptions. Heating and cooling work needs a permit, except an identical water heater replacement and a duct extension. Plumbing work needs a permit, except replacement in kind of some piping and replacement of fixtures, valves and traps. Explain this on the page so a homeowner understands why the quote includes the permit step.",
+          "The department is the Department of Business and Neighborhood Services, and its permit line is 317-327-8700. Put that on your page, because the first thing a careful buyer does is check that you know the office.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "Pages for each basement job",
+        paras: [
+          "One basement page cannot answer four different searches. Split them by the job the homeowner is planning.",
+        ],
+        bullets: [
+          "Basement finishing: layout, egress, ceiling height, moisture and the permit path.",
+          "Basement bathroom: the drain and vent work, ventilation and the plumbing permit.",
+          "Egress window: why it is needed for a bedroom and how the excavation and inspection work.",
+          "Waterproofing and sump pumps: what the inspection finds and what the repair involves.",
+          "Guest suite or home office: insulation, heating and cooling, and electrical.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos that turn a browser into a quote",
+        paras: [
+          "Use photos from your own jobs, with the client's permission. Shoot before and after from the same angle. Show the work that is normally hidden, such as the new drain, the egress window well or the panel that was replaced.",
+          "Write a caption that names the job: a finished basement with a new bathroom in a 1950s home, or an egress window cut into a block foundation. Do not use stock photos of other people's houses, and do not post a client's address or family photos.",
+          "Link the photos to the matching service pages. The [website design page](/website-design-for-contractors) covers fast, photo-heavy pages, and it explains why large raw images slow a site down.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Make the next step easy",
+        paras: [
+          "Give the homeowner a quote form that accepts photos and a plan, and keep a tap-to-call button on screen. Answer the phone, and let missed-call text-back reply within seconds when you are in a crawl space.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. A review that names the project, such as a basement finish with a new bathroom, helps the next careful buyer decide.",
+          "The [home service marketing](/home-service-business-marketing) page covers the plan for remodelers, and the [Indianapolis city page](/seo-for-contractors-indianapolis) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a permit to finish a basement in Indianapolis?",
+        a: "Yes for the building work and for most of the trades. The city lists a structural permit application with plans, and an example packet for remodels. Electrical, heating and cooling and plumbing work each need their own permit, with narrow exceptions such as replacing a water heater with an identical unit or extending ducts.",
+      },
+      {
+        q: "When is a drainage inspection required?",
+        a: "The city states that a drainage inspection is required before the improvement location permit if the subdivision has not been pre-approved for drainage, or if the addition is over 400 square feet. A drainage permit can also be required before the structural permit is released.",
+      },
+      {
+        q: "Which permits does the city say a remodel needs?",
+        a: "The city lists structural, electrical, heating and cooling and plumbing permits, plus separate drainage, sewer and flood permits where they apply. The Department of Business and Neighborhood Services answers permit questions at 317-327-8700 and PermitQuestions@indy.gov.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim an Indianapolis address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Residential development permits: structural permit requirements, example packet for remodels, drainage inspection over 400 square feet, trade permit rules, DBNS contact details",
+        publisher: "City of Indianapolis, Department of Business and Neighborhood Services",
+        url: "https://www.indy.gov/activity/residential-development-permits",
+      },
+      {
+        label: "Frozen pipes: unheated basements and crawl spaces named among the places pipes freeze",
+        publisher: "American Red Cross",
+        url: "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html",
+      },
+      {
+        label: "Frost and freeze dates for Indianapolis: normal first 32°F freeze on October 26",
+        publisher: "National Weather Service, Indianapolis",
+        url: "https://www.weather.gov/ind/frostfreezedate",
+      },
+      {
+        label: "Indianapolis climate: normal January low of 20.9°F",
+        publisher: "National Weather Service, Indianapolis",
+        url: "https://www.weather.gov/ind/localcli",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Indianapolis contractor SEO", href: "/seo-for-contractors-indianapolis" },
+      { label: "Home service marketing", href: "/home-service-business-marketing" },
+    ],
+    related: ["indianapolis-plumber-frozen-burst-pipes", "indianapolis-electrician-panel-upgrades"],
+  },
+  {
+    slug: "laredo-electrician-bilingual-service-pages",
+    published: true,
+    ...laredo,
+    trade: "Electrical",
+    tradeHref: "/electrician-marketing",
+    title: "Bilingual Electrician Pages in Laredo, TX | SEO Guide",
+    description:
+      "Laredo prints its electrical permit application in English and Spanish. Here is how an electrician builds service pages for a city that searches in both languages.",
+    h1: "Electrician marketing in Laredo: English and Spanish service pages",
+    dek: "Most residents speak Spanish at home, and the city prints its electrical permit form in both languages. Your pages should match the customer in front of you.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "86.8% of Laredo residents age 5 and over speak a language other than English at home, per Census QuickFacts.",
+      "The City of Laredo publishes its electrical permit application with a Spanish version, and states that permits must be obtained by a licensed professional.",
+      "Texas requires non-exempt electrical work to be performed through a licensed electrical contractor, and TDLR lets a homeowner check a licence.",
+      "Build one service page per job in each language, written by a person, not a raw translation.",
+    ],
+    sections: [
+      {
+        id: "the-number",
+        h2: "Start with the number, not with a hunch",
+        paras: [
+          "The Census Bureau's QuickFacts page for Laredo reports that 86.8% of residents age 5 and over speak a language other than English at home, in the 2020-2024 estimates. The same page lists 95.1% of residents as Hispanic or Latino and a population estimate of 269,515 for July 2025.",
+          "That does not mean every customer wants a Spanish page. It means a large share of your neighbors read and search in Spanish, or move between the two languages in one conversation. An electrical company with an English-only website misses those searches.",
+          "The good news is that the work is the same. What changes is the wording, the page structure and the words a customer uses to describe a problem.",
+        ],
+      },
+      {
+        id: "the-city",
+        h2: "The city already prints the form in both languages",
+        paras: [
+          "The City of Laredo's [permit applications page](https://www.cityoflaredo.com/departments/building-development-services/permit-applications-requirements) lists the Electrical Permit Application and an Aplicación en español beside it. The same page states that electrical permits must be obtained by a licensed professional, and that on residential work electrical permits are acquired by a licensed contractor for that trade.",
+          "The page also lists the registration an electrical contractor needs with the city: a state licence and general liability insurance. And it warns that a solar panel permit is required before the work starts, and that permits expire six months after they are issued.",
+          "Put those facts on your page in both languages. A homeowner learns that you know the Laredo office, the Spanish form and the permit step, and that is a strong reason to call you instead of a competitor with a generic page.",
+        ],
+      },
+      {
+        id: "the-licence",
+        h2: "The state licence belongs on both versions",
+        paras: [
+          "The Texas Department of Licensing and Regulation's [electricians page](https://www.tdlr.texas.gov/electricians) states that anyone who performs, or offers to perform, non-exempt electrical work in Texas must be licensed and must perform that work through a licensed electrical contractor. The same site lets a customer search a licence before they call.",
+          "Show your licence number on the English page and on the Spanish page, in the footer and near the quote form. Texas consumers can verify it in a minute, and the TDLR consumer guide tells them to ask for the licence number on the bid.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per job, in both languages",
+        paras: [
+          "Write the Spanish page first if you have to, then the English one. Do not run the English text through a translation tool and publish it, because a machine translation misses the words a customer actually uses and produces stiff sentences a reader can spot.",
+          "Match the pairs to the searches a customer makes. Use the Spanish words for the job in the page title and the headings.",
+        ],
+        bullets: [
+          "Electrical repair and troubleshooting: reparación eléctrica, contactos, interruptores, apagones parciales.",
+          "Panel upgrades and service changes: cambio de panel eléctrico, caja de fusibles, servicio de 200 amperios.",
+          "Rewiring and new circuits: recableado, circuito nuevo.",
+          "Air conditioning circuits and 240-volt outlets: circuito de 240 voltios, conexión para minisplit.",
+          "EV chargers and solar preparation: cargador de auto eléctrico, preparación para paneles solares.",
+        ],
+      },
+      {
+        id: "profile",
+        h2: "The profile and the follow-up in two languages",
+        paras: [
+          "Keep one Google Business Profile, not two. Then write the service list with the Spanish words customers use, reply to reviews in the language the customer wrote in, and send missed-call text-back messages that a Spanish-speaking caller understands. The [Google Business Profile guide](/blog/google-business-profile-for-contractors) covers the fields and the replies.",
+          "After the job, ask for a review by text with a direct link, in the same language the customer speaks. Never offer anything in exchange, and never write a review yourself.",
+          "The [electrician marketing](/electrician-marketing) page covers the full page set, and the [Laredo city page](/seo-for-contractors-laredo) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does electrical work in Laredo need a permit?",
+        a: "Yes. The city publishes an Electrical Permit Application in English and in Spanish and states that permits must be obtained by a licensed professional. Electrical contractor registration with the city requires a state licence and general liability insurance.",
+      },
+      {
+        q: "How do I check a Texas electrician's licence?",
+        a: "The Texas Department of Licensing and Regulation states that non-exempt electrical work must be performed through a licensed electrical contractor. TDLR's website lets a customer search a licence by name or number.",
+      },
+      {
+        q: "Do I need two websites, one in English and one in Spanish?",
+        a: "No. One site with a Spanish page for each service is easier to keep current, and it keeps the work in one place. Two separate thin sites split your content and your effort.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim a Laredo address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Census QuickFacts for Laredo: 86.8% speak a language other than English at home, 95.1% Hispanic or Latino, population estimate 269,515",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/fact/table/laredocitytexas/PST045224",
+      },
+      {
+        label: "Permit applications: Electrical Permit Application with a Spanish version, licence requirement, electrical contractor registration, solar panel permits and 6-month permit expiry",
+        publisher: "City of Laredo Building Development Services",
+        url: "https://www.cityoflaredo.com/departments/building-development-services/permit-applications-requirements",
+      },
+      {
+        label: "Electricians: non-exempt electrical work must be licensed and performed through a licensed electrical contractor, licence search",
+        publisher: "Texas Department of Licensing and Regulation",
+        url: "https://www.tdlr.texas.gov/electricians",
+      },
+      {
+        label: "How to read and reply to reviews on your Business Profile",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3474050",
+      },
+    ],
+    relatedPages: [
+      { label: "Electrician marketing", href: "/electrician-marketing" },
+      { label: "Laredo contractor SEO", href: "/seo-for-contractors-laredo" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: ["laredo-bilingual-google-business-profile", "laredo-remodeler-project-photos-trust"],
+  },
+  {
+    slug: "laredo-remodeler-project-photos-trust",
+    published: true,
+    ...laredo,
+    trade: "Remodeling",
+    tradeHref: "/home-service-business-marketing",
+    title: "Project Photos That Win Trust in Laredo | Remodeler SEO",
+    description:
+      "Laredo homeowners compare remodelers on proof. Here is how real project photos, captions in two languages and a clear permit story turn browsing into signed quotes.",
+    h1: "Remodeling marketing in Laredo: using project photos to win trust",
+    dek: "Nobody hires a remodeler from a paragraph. In a city where most households speak Spanish at home, the proof has to be seen and understood at a glance.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "95.1% of Laredo residents are Hispanic or Latino and 86.8% speak a language other than English at home, per Census QuickFacts.",
+      "Real photos from your own jobs, taken with permission, beat stock images on a service page.",
+      "The city's residential permit page lets a hired contractor or the homeowner pull the building permit, but trade permits such as electrical and plumbing go to licensed contractors.",
+      "Captions in both languages help more neighbors understand what you did.",
+    ],
+    sections: [
+      {
+        id: "proof",
+        h2: "The proof a homeowner looks for",
+        paras: [
+          "The Census Bureau's QuickFacts page for Laredo lists 95.1% of residents as Hispanic or Latino and 86.8% of residents age 5 and over as speaking a language other than English at home, in the 2020-2024 estimates.",
+          "That describes a market where remodeling work is discussed at the kitchen table, often in Spanish, and where a neighbor's opinion carries weight. Your website has to act like that neighbor: show the work, say what changed and make the result easy to see.",
+          "A paragraph that says quality workmanship tells a homeowner nothing. A photo of your own finished kitchen, with a caption that names the job, tells them everything they need for the first call.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "What a useful project photo shows",
+        paras: [
+          "Shoot every job as it happens, not after it ends. The photo of a wall opened for a new drain or a bathroom before the tile goes down is the photo that proves the work.",
+        ],
+        bullets: [
+          "Before and after from the same spot, so the change is obvious.",
+          "The hidden work: framing, plumbing, electrical and waterproofing.",
+          "One or two photos per job on the service page, not a gallery of thirty.",
+          "Ask for written permission before you post, and keep the client's name, address and family out of the frame.",
+        ],
+      },
+      {
+        id: "captions",
+        h2: "Write the caption twice",
+        paras: [
+          "Each photo needs a caption a person would say out loud, in English and in Spanish. Name the work and the material: a kitchen remodel with new cabinets and tile, or una remodelación de cocina con gabinetes nuevos y azulejo.",
+          "Do not stop at a machine translation. Words like loseta, azulejo and madera are the words a Spanish-speaking homeowner uses when she searches. Write the caption in both languages, and check it with a native speaker on your crew.",
+          "Keep the same caption text on the service page and in your Google Business Profile posts. Consistency in both languages helps a reader trust the business.",
+        ],
+      },
+      {
+        id: "permits",
+        h2: "Show the permit step",
+        paras: [
+          "The City of Laredo's [permit applications page](https://www.cityoflaredo.com/departments/building-development-services/permit-applications-requirements) explains that the city follows the International Residential Code, and that a hired contractor typically pulls the building permit while a homeowner may pull one and be treated as the contractor. It adds that electrical, mechanical, plumbing, irrigation and mobile home permits are acquired by a licensed contractor for that trade.",
+          "The same page lists the contractor registration the city asks for, including the general contractor application. It also notes that ordinance allows up to 21 days for a residential permit review.",
+          "Explain on your page who pulls the permit, how long review can take and what the inspector checks. A homeowner who understands the process is less likely to pick the cheapest cash quote.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer, quote, follow up",
+        paras: [
+          "Give the homeowner a quote form that accepts photos of the space, and keep a tap-to-call button on every page. When you are on a ladder and miss a call, missed-call text-back replies within seconds in the language the caller uses.",
+          "After the job, ask for a review by text with a direct link. Never buy a review, never write one yourself and never offer a discount for one. The Federal Trade Commission's [rule on consumer reviews](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) bans fake and purchased reviews, and Google's [review guide](https://support.google.com/business/answer/3474050) explains how to reply.",
+          "The [home service marketing](/home-service-business-marketing) page covers the plan for remodelers, and the [Laredo city page](/seo-for-contractors-laredo) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a permit for a remodel in Laredo?",
+        a: "The city's residential permit page states that it follows the International Residential Code and that ordinance allows up to 21 days for a residential permit review. Electrical, mechanical, plumbing, irrigation and mobile home permits are acquired by a licensed contractor for that trade.",
+      },
+      {
+        q: "Can a homeowner pull the building permit in Laredo?",
+        a: "Yes for the building permit. The city's page says a homeowner can pull a permit but will be considered the contractor for the project, while trade permits such as electrical and plumbing must be obtained by a licensed contractor.",
+      },
+      {
+        q: "Can I post photos of my projects on my website?",
+        a: "Yes, with the client's written permission. Show before and after from the same angle, include the hidden work, and write a caption in English and Spanish. Keep the client's name, address and family out of the photo.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim a Laredo address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Census QuickFacts for Laredo: 95.1% Hispanic or Latino, 86.8% speak a language other than English at home, population estimate 269,515",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/fact/table/laredocitytexas/PST045224",
+      },
+      {
+        label: "Permit applications: residential permit process, who can pull permits, trade permits required from licensed contractors, International Residential Code, 21-day review, contractor registration",
+        publisher: "City of Laredo Building Development Services",
+        url: "https://www.cityoflaredo.com/departments/building-development-services/permit-applications-requirements",
+      },
+      {
+        label: "Consumer Reviews and Testimonials Rule: questions and answers on fake and purchased reviews",
+        publisher: "Federal Trade Commission",
+        url: "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+      },
+      {
+        label: "How to read and reply to reviews on your Business Profile",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3474050",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Laredo contractor SEO", href: "/seo-for-contractors-laredo" },
+      { label: "Home service marketing", href: "/home-service-business-marketing" },
+    ],
+    related: ["laredo-bilingual-google-business-profile", "laredo-electrician-bilingual-service-pages"],
+  },
+  {
+    slug: "el-paso-electrician-ev-charger-installation",
+    published: true,
+    ...elPaso,
+    trade: "Electrical",
+    tradeHref: "/electrician-marketing",
+    title: "EV Charger Installation SEO in El Paso | Electrician",
+    description:
+      "El Paso Electric credits overnight charging. Here are the EV charger pages, permit steps and licence proof an El Paso electrician needs to win the job.",
+    h1: "Electrician marketing in El Paso: ranking for EV charger installation",
+    dek: "El Paso Electric pays homeowners to charge after midnight. The electrician who explains the rate, the panel and the permit gets the charger install.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "El Paso Electric's Whole-House EV rate plan pays bill credits of about 2.5 cents per kWh for power used from midnight to 8 a.m., averaging $8 a month, with no separate meter required.",
+      "The EV Smart Rewards program pays a $125 enrollment incentive and $50 a year, and it is open to the first 880 eligible customers.",
+      "El Paso issues trade permits only to contractors registered with the city, with an exception for irrigation.",
+      "Texas requires non-exempt electrical work to be performed through a licensed electrical contractor.",
+    ],
+    sections: [
+      {
+        id: "the-utility",
+        h2: "The utility made charging a local story",
+        paras: [
+          "El Paso Electric's [Texas residential EV page](https://www.epelectric.com/texas-ev/residential) describes a Whole-House EV rate plan: participating customers receive bill credits of about 2.5 cents per kWh for energy used from midnight to 8 a.m., averaging $8 a month. The utility states that the plan needs no dedicated meter and no special charging equipment. To qualify, the vehicle must be registered with the Texas Department of Motor Vehicles at the same address on file with the utility, with annual proof of registration.",
+          "The same page describes the EV Smart Rewards program: a one-time $125 enrollment incentive, $50 a year for customers who stay for 12 consecutive months and charge during scheduled sessions with an opt-out rate under 20%, and up to $5 a month in extra rewards for low-carbon or demand response events. The page states the program is open to the first 880 eligible customers, that each household may enroll up to two vehicles, and that rewards are paid by PayPal or Venmo.",
+          "That is a local reason to buy a charger, and a local reason to call you. A homeowner reading those numbers wants a 240-volt circuit in the garage or a wall charger installed correctly. Write the page that connects the utility plan to your work.",
+        ],
+      },
+      {
+        id: "who-buys",
+        h2: "Who is buying an EV charger in El Paso",
+        paras: [
+          "Census QuickFacts for El Paso lists 245,346 households, a 60.8% owner-occupied housing rate and a median value of owner-occupied homes of $184,500 in the 2020-2024 estimates. The city has a population estimate of 683,012 for July 2025.",
+          "Owners are the ones who can install a charger, and many of them live in houses with a garage or a driveway. A clear page on the charger, the panel and the permit puts your company in front of that owner while he or she is still planning the purchase.",
+          "The searches you want are specific: EV charger installation El Paso, level 2 charger installer, 240-volt outlet for an electric car, Tesla wall charger installation, and NEMA 14-50 outlet installation. Each one deserves an answer on the page.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "What El Paso requires before the work starts",
+        paras: [
+          "The city's [When Do I Need a Permit](https://www.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/When-Do-I-Need-a-Permit.pdf) sheet states that a building permit is required to construct, enlarge, alter, repair, move, demolish or change the occupancy of a building or structure, and that a homeowner may be issued a permit for work on their own home upon proof of ownership. It adds that, with the exception of irrigation work, only a contractor registered with the city may be issued a trade permit.",
+          "The city's [contractor registration requirements](https://www.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/Business-Licensing/Contractor-Registration-Requirements.pdf) list what an electrical contractor files to register: an electrical contractor's licence, a master electrician state licence, a certificate of insurance and a blanket bond. Contractors register with the city's One Stop Shop, and the application must be filed annually to be eligible for permits.",
+          "Texas adds the state licence on top. The Texas Department of Licensing and Regulation's [electricians page](https://www.tdlr.texas.gov/electricians) states that anyone who performs non-exempt electrical work in Texas must be licensed and must perform it through a licensed electrical contractor.",
+          "None of this needs to be dull. A page that says, in order, what the homeowner buys, what the city checks and what the inspector looks at reads like competence. The same page answers the first question a careful homeowner asks: is this company allowed to pull the permit?",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "Pages an EV charger electrician needs",
+        paras: [
+          "Keep the set small and build each page around one search.",
+        ],
+        bullets: [
+          "Level 2 home charger installation: the charger, the circuit, the permit and the inspection.",
+          "240-volt outlet installation: a NEMA 14-50 or a hardwired setup, and what the homeowner should buy first.",
+          "Panel load calculation and panel upgrades: whether the existing service can carry the charger and the house.",
+          "Charger brands and models you install, and what you recommend for El Paso homes.",
+          "Apartment and commercial charging: the questions a property owner asks.",
+        ],
+      },
+      {
+        id: "panel",
+        h2: "Sell the panel check, not just the outlet",
+        paras: [
+          "Many EV charger jobs end with a panel question. The charger is one more large load on a house that already runs air conditioning for months of 100°F days. A load calculation tells the homeowner whether the existing service can carry the new circuit or whether the panel needs an upgrade first.",
+          "Explain that in plain words on the charger page, and link to your panel upgrade page. The homeowner sees an electrician who planned ahead, and you get the chance to quote the larger job that the house actually needs.",
+          "Also mention the utility plan. If the customer signs up for the Whole-House EV rate, the charger should be set to charge overnight. The utility's own page explains the hours, and a sentence on your page that refers to it shows you keep up with local programs.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer first, then ask",
+        paras: [
+          "Give the homeowner a quote form that asks for the charger model, the panel photo and the parking spot, and keep a tap-to-call button on screen. Answer the phone, and let missed-call text-back reply within seconds when you are in a garage.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. A review that names the work, such as a level 2 charger installed on a 60-amp circuit, tells the next electric car owner that you have done it.",
+          "The [electrician marketing](/electrician-marketing) page covers the full page set, and the [El Paso city page](/seo-for-contractors-el-paso) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does El Paso Electric pay for home EV charging?",
+        a: "El Paso Electric's Texas residential EV page describes a Whole-House EV rate plan that pays bill credits of about 2.5 cents per kWh for energy used from midnight to 8 a.m., averaging $8 a month, with no dedicated meter or special equipment required. It also describes EV Smart Rewards: a $125 enrollment incentive and $50 a year, open to the first 880 eligible customers, with up to two vehicles per household.",
+      },
+      {
+        q: "Do I need a permit to install an EV charger in El Paso?",
+        a: "The city states that a building permit is required to alter or repair a building and that, except for irrigation work, only a contractor registered with the City of El Paso may be issued a trade permit. Texas requires the electrical work to go through a licensed electrical contractor.",
+      },
+      {
+        q: "What does an electrical contractor need to register with El Paso?",
+        a: "The city's contractor registration requirements list an electrical contractor's licence, a master electrician state licence, a certificate of insurance and a blanket bond. The registration application must be filed annually to be eligible for permits.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim an El Paso address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Texas residential EV program: Whole-House EV rate plan credits of about 2.5 cents per kWh from midnight to 8 a.m., averaging $8 a month, eligibility, EV Smart Rewards rewards and the first 880 customers",
+        publisher: "El Paso Electric",
+        url: "https://www.epelectric.com/texas-ev/residential",
+      },
+      {
+        label: "When do I need a permit: building permit triggers, homeowner permits on proof of ownership, trade permits only for registered contractors",
+        publisher: "City of El Paso Planning and Inspections",
+        url: "https://www.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/When-Do-I-Need-a-Permit.pdf",
+      },
+      {
+        label: "Contractor registration requirements: electrical contractor licence, master electrician state licence, insurance and blanket bond",
+        publisher: "City of El Paso Planning and Inspections",
+        url: "https://www.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/Business-Licensing/Contractor-Registration-Requirements.pdf",
+      },
+      {
+        label: "Electricians: non-exempt electrical work must be licensed and performed through a licensed electrical contractor",
+        publisher: "Texas Department of Licensing and Regulation",
+        url: "https://www.tdlr.texas.gov/electricians",
+      },
+      {
+        label: "Census QuickFacts for El Paso: 683,012 population, 245,346 households, 60.8% owner-occupied, median home value $184,500",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/fact/table/elpasocitytexas/PST045224",
+      },
+    ],
+    relatedPages: [
+      { label: "Electrician marketing", href: "/electrician-marketing" },
+      { label: "El Paso contractor SEO", href: "/seo-for-contractors-el-paso" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: ["el-paso-ac-and-swamp-cooler-pages", "el-paso-plumbing-slab-leaks"],
+  },
+  {
+    slug: "el-paso-remodeler-service-area-pages",
+    published: true,
+    ...elPaso,
+    trade: "Remodeling",
+    tradeHref: "/home-service-business-marketing",
+    title: "El Paso Service Area Pages for Remodelers | SEO Guide",
+    description:
+      "El Paso covers 258 square miles. Here is how remodelers write service area pages for the parts of town they work in without creating doorway pages.",
+    h1: "Remodeling marketing in El Paso: service area pages that are not duplicates",
+    dek: "One page cannot speak to a 258-square-mile city. Five pages that say the same thing will not help either. Write the ones that match where you really work.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "El Paso covers 258.41 square miles, with 245,346 households and a population estimate of 683,012, per Census QuickFacts.",
+      "A service area page needs its own local detail: housing, common projects and the permit path for that part of town.",
+      "Google's spam policies call out pages targeted at regions or cities that funnel users to one page, and substantially similar pages.",
+      "Publish pages only for the areas you really serve, and write each one from your own jobs there.",
+    ],
+    sections: [
+      {
+        id: "city-size",
+        h2: "A big city with different houses",
+        paras: [
+          "Census QuickFacts lists El Paso's land area at 258.41 square miles in the 2020 count, with 245,346 households, a 60.8% owner-occupied rate and a median value of owner-occupied homes of $184,500 in the 2020-2024 estimates. The population estimate for July 2025 is 683,012.",
+          "A city that size is not one market. A project on the Westside, in the Northeast, in the Lower Valley or on the Eastside can mean a different house, a different budget and a different set of problems. A homeowner searching for a kitchen remodel in the Lower Valley wants to see work in the Lower Valley, not a paragraph that swaps the name of the area into the same text.",
+        ],
+      },
+      {
+        id: "doorway",
+        h2: "Where a service area page turns into a doorway",
+        paras: [
+          "Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) describe doorway abuse as pages created to rank for specific, similar queries that lead users to intermediate pages that are not as useful as the final destination. The examples include multiple pages targeted at specific regions or cities that funnel users to one page, and substantially similar pages that are closer to search results than a clearly defined hierarchy.",
+          "In plain words: a page for every neighborhood, each with the same text and a new place name, is the pattern Google penalizes. The [Search Essentials](https://developers.google.com/search/docs/essentials) put useful content first for the same reason.",
+          "The test is simple. If you cannot write three things about the area that are true only there, you do not have a page yet. You have a copy of one.",
+        ],
+      },
+      {
+        id: "what-to-write",
+        h2: "What goes on a page for a part of town",
+        paras: [
+          "Write from the jobs you have actually done, with the client's permission to describe the work. Leave out invented history and invented statistics.",
+        ],
+        bullets: [
+          "The kind of housing you work on in that area and the projects that come up there.",
+          "Two or three real projects with photos and what the job involved.",
+          "The permit path for an address in that area: the City of El Paso handles the permits, and the rules are the same across the city.",
+          "How far you travel, and how quickly you can visit to quote.",
+          "The languages your crew speaks, written plainly.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "The permit fact belongs on every area page",
+        paras: [
+          "The City of El Paso's [When Do I Need a Permit](https://www.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/When-Do-I-Need-a-Permit.pdf) sheet states that a building permit is required to construct, enlarge, alter, repair, move, demolish or change the occupancy of a building or structure. A homeowner may be issued a permit for work on their own home on proof of ownership, and with the exception of irrigation work, only a contractor registered with the city may be issued a trade permit.",
+          "That gives every area page a useful local paragraph: who pulls the permit, what the city checks, and where the homeowner can confirm the contractor registration. Link to the sheet. It shows the reader that you work with the office that governs their address.",
+        ],
+      },
+      {
+        id: "links",
+        h2: "Link the pages together",
+        paras: [
+          "Each area page should link to the city page, to the service pages that match the work you do there, and to one or two related area pages. The [El Paso city page](/seo-for-contractors-el-paso) then acts as the hub, and the reader can move in either direction.",
+          "Do not create a page for a place you do not serve. A page that cannot name a finished job there is a liability, not an asset.",
+          "After the job, ask every customer for a review by text with a direct link, and never offer anything in exchange. The [home service marketing](/home-service-business-marketing) page covers the plan for remodelers. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many service area pages should an El Paso remodeler have?",
+        a: "Only as many as you can fill with real detail from work you have done. Three good pages for the areas you serve beat ten that repeat the same text with a different place name.",
+      },
+      {
+        q: "Can I copy the same text and change the neighborhood name?",
+        a: "No. Google's spam policies describe doorway abuse, and the examples include pages targeted at specific regions or cities and substantially similar pages. Write each page from the work you have done there.",
+      },
+      {
+        q: "Who can pull a trade permit in El Paso?",
+        a: "The city states that, with the exception of irrigation work, only a contractor registered with the City of El Paso may be issued a trade permit. A homeowner may be issued a building permit for work on their own home on proof of ownership.",
+      },
+      {
+        q: "Do you claim an office in each part of El Paso?",
+        a: "No. Renov Reach works remotely and does not claim an El Paso address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Census QuickFacts for El Paso: land area 258.41 square miles, 683,012 population, 245,346 households, 60.8% owner-occupied, median home value $184,500",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/fact/table/elpasocitytexas/PST045224",
+      },
+      {
+        label: "Spam policies: doorway abuse examples, including pages targeted at regions or cities that funnel users to one page, and substantially similar pages",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials/spam-policies",
+      },
+      {
+        label: "Google Search Essentials: useful content and the key best practices",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "When do I need a permit: building permit triggers, homeowner permits on proof of ownership, trade permits only for registered contractors",
+        publisher: "City of El Paso Planning and Inspections",
+        url: "https://www.elpasotexas.gov/assets/Documents/CoEP/Planning-and-Inspections/When-Do-I-Need-a-Permit.pdf",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "El Paso contractor SEO", href: "/seo-for-contractors-el-paso" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: ["el-paso-roofing-sun-and-monsoon", "el-paso-electrician-ev-charger-installation"],
+  },
+  {
+    slug: "corpus-christi-electrician-generator-installation",
+    published: true,
+    ...corpusChristi,
+    trade: "Electrical",
+    tradeHref: "/electrician-marketing",
+    title: "Generator Installation SEO in Corpus Christi | Electrician",
+    description:
+      "Hurricane season runs June to November. Here are the standby generator pages, transfer switch facts, permit steps and licence proof that win those searches.",
+    h1: "Electrician marketing in Corpus Christi: ranking for generator installation",
+    dek: "After a storm, the power question is the first one. The electrician with a generator page live in May answers it before the first outage.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "Atlantic hurricane season runs from June 1 to November 30, per the National Weather Service hurricane guide for South Texas.",
+      "Nueces County design wind speeds are 120 mph in the Inland I zone and 130 mph in the seaward zone, per the Texas Department of Insurance.",
+      "A standby generator connects through a transfer switch, and electrical work in Texas must go through a licensed electrical contractor.",
+      "Ready.gov tells homeowners to keep portable generators at least 20 feet from windows, doors and attached garages.",
+    ],
+    sections: [
+      {
+        id: "season",
+        h2: "The page has to be ready before the season starts",
+        paras: [
+          "The National Weather Service's [South Texas hurricane guide](https://www.weather.gov/crp/hurricaneguide) covers a season that runs from June 1 to November 30. A generator page published in July is late. A generator page published in May is indexed when the first named storm appears on the news.",
+          "The same logic covers the second wave of demand. Homeowners call after an outage that lasted three days, and they call again in the quiet months when they finally decide to buy. A page that stays up and answers the technical questions catches both.",
+        ],
+      },
+      {
+        id: "wind",
+        h2: "What wind zone the county sits in",
+        paras: [
+          "The Texas Department of Insurance's [windstorm map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html) puts Corpus Christi in the Inland I zone, where structures are subject to a 120 mph 3-second gust design wind speed. Communities in the seaward zone, such as Port Aransas, are listed at 130 mph.",
+          "That is a local detail worth putting on the page. It is also a question to ask before you quote: where is the house, and what has to hold the equipment down when the next storm arrives? The answer changes the pad, the mounting and the price.",
+        ],
+      },
+      {
+        id: "safety",
+        h2: "Portable and standby are two different searches",
+        paras: [
+          "A homeowner who wants the lights to stay on during an outage has two options, and they search for both.",
+          "For portable generators, [Ready.gov](https://www.ready.gov/power-outages) states that generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages. It recommends working carbon monoxide detectors on every level of the home, keeping the generator dry, connecting appliances with heavy-duty extension cords, and letting the generator cool before refueling.",
+          "For a standby system, the wiring is the product. The Texas Department of Licensing and Regulation's [electricians page](https://www.tdlr.texas.gov/electricians) states that anyone who performs non-exempt electrical work in Texas must be licensed and must perform it through a licensed electrical contractor. A standby unit wired into the house goes through a transfer switch, so that connection is electrical work and it belongs to a licensed contractor.",
+          "Write two pages, not one. The portable page answers a safety question, and the standby page answers a buying question. Both end with the same phone number.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "Pages a generator electrician needs",
+        paras: [
+          "Keep the set small and make each page answer one question completely.",
+        ],
+        bullets: [
+          "Whole-home standby generators: sizing, fuel, the pad and the transfer switch.",
+          "Transfer switch installation: why it is needed and how the power returns safely.",
+          "Portable generator safety: extension cords, carbon monoxide and the 20-foot rule from Ready.gov.",
+          "Generator maintenance and service: the oil, battery and test schedule.",
+          "Panel load checks: whether the existing service can carry the generator and the house.",
+        ],
+      },
+      {
+        id: "permit",
+        h2: "Tell the homeowner who checks the work",
+        paras: [
+          "The City of Corpus Christi's [homeowner guide to permitting](https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf) lists the permits a home project can need. Use it as the starting point on the page, and tell the homeowner exactly who pulls which permit and what the inspector looks at. If gas is involved, say that the gas work has its own permission and its own installer.",
+          "Put your TDLR licence number in the footer and near the quote form. A homeowner can check it on TDLR's licence search before the first visit, and the state says the contractor is the one who holds the licence for the work.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer when the phones are busy",
+        paras: [
+          "During an outage the phone rings faster than any crew can answer it. Missed-call text-back sends a short message to every caller who is not picked up, so the lead stays with you instead of dialing the next company.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. A review that names the work, such as a standby generator and transfer switch installed before hurricane season, helps the next homeowner decide.",
+          "The [electrician marketing](/electrician-marketing) page covers the full page set, and the [Corpus Christi city page](/seo-for-contractors-corpus-christi) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "When is hurricane season in Corpus Christi?",
+        a: "The National Weather Service hurricane guide for South Texas gives the season as June 1 to November 30. A generator page should be live and indexed before June.",
+      },
+      {
+        q: "Do I need a permit or licence for a standby generator in Corpus Christi?",
+        a: "Electrical work in Texas must be performed through a licensed electrical contractor, per the Texas Department of Licensing and Regulation, and a standby unit is wired through a transfer switch. The city's homeowner guide to permitting lists the permits a home project can need; ask your electrician which permit covers the generator, the switch and any gas work.",
+      },
+      {
+        q: "What does Ready.gov say about portable generators?",
+        a: "Ready.gov states that generators and fuel should always be used outdoors, at least 20 feet away from windows, doors and attached garages. It recommends working carbon monoxide detectors on every level, keeping the generator dry, using heavy-duty extension cords and letting the generator cool before refueling.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim a Corpus Christi address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "South Texas hurricane guide: season runs from June 1 to November 30",
+        publisher: "National Weather Service, Corpus Christi",
+        url: "https://www.weather.gov/crp/hurricaneguide",
+      },
+      {
+        label: "Nueces County windstorm map: Corpus Christi in the Inland I zone at 120 mph, seaward communities such as Port Aransas at 130 mph",
+        publisher: "Texas Department of Insurance",
+        url: "https://www.tdi.texas.gov/wind/maps/nueces.html",
+      },
+      {
+        label: "Power outages and generator safety: outdoors at least 20 feet from windows, doors and attached garages, carbon monoxide detectors, heavy-duty cords, cool before refueling",
+        publisher: "Ready.gov, Federal Emergency Management Agency",
+        url: "https://www.ready.gov/power-outages",
+      },
+      {
+        label: "Electricians: non-exempt electrical work must be licensed and performed through a licensed electrical contractor",
+        publisher: "Texas Department of Licensing and Regulation",
+        url: "https://www.tdlr.texas.gov/electricians",
+      },
+      {
+        label: "Homeowner guide to permitting: permits a home project can need",
+        publisher: "City of Corpus Christi",
+        url: "https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf",
+      },
+      {
+        label: "Census QuickFacts for Corpus Christi: 317,247 population, 118,741 households, 57.9% owner-occupied",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/fact/table/corpuschristicitytexas/PST045224",
+      },
+    ],
+    relatedPages: [
+      { label: "Electrician marketing", href: "/electrician-marketing" },
+      { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: ["corpus-christi-ac-humidity-and-hurricane-prep", "corpus-christi-roofing-salt-air-wind"],
+  },
+  {
+    slug: "corpus-christi-remodeler-storm-resistant-upgrades",
+    published: true,
+    ...corpusChristi,
+    trade: "Remodeling",
+    tradeHref: "/home-service-business-marketing",
+    title: "Storm-Resistant Remodeling SEO in Corpus Christi",
+    description:
+      "Wind zones, connectors and inspection certificates are local facts a remodeler can build on. Here is how storm-resistant upgrade pages win searches in Corpus Christi.",
+    h1: "Remodeling marketing in Corpus Christi: marketing storm-resistant upgrades",
+    dek: "Homeowners here ask two questions about every exterior project: what will the wind do, and what will the salt air do? Answer both on the page.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "Corpus Christi sits in the Inland I wind zone at a 120 mph design wind speed; seaward communities such as Port Aransas are listed at 130 mph, per the Texas Department of Insurance.",
+      "FEMA's corrosion bulletin reports that storm failures often happen at connectors and fasteners, not the framing, in salt-exposed coastal areas.",
+      "The Texas Department of Insurance states that most new construction, roof replacements and major repairs need a windstorm inspection and a certificate of compliance.",
+      "57.9% of occupied homes in Corpus Christi are lived in by their owners, per Census QuickFacts.",
+    ],
+    sections: [
+      {
+        id: "wind",
+        h2: "The local facts to quote",
+        paras: [
+          "The Texas Department of Insurance's [windstorm map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html) puts Corpus Christi in the Inland I zone, where structures are subject to a 120 mph 3-second gust design wind speed. Communities in the seaward zone, such as Port Aransas, are listed at 130 mph.",
+          "TDI's [windstorm inspection guidance](https://tdi.texas.gov/tips/need-windstorm-inspection.html) states that most new construction, roof replacements and major repairs need an inspection and a certificate of compliance. It explains that a WPI-8 covers work in progress while a WPI-8-E covers completed work, and that roof repairs under 100 square feet that do not involve the decking do not need an inspection.",
+          "Put those facts on a page a homeowner can check. They are published by the state, they apply to the house down the street, and they give a remodeler a reason to talk about wind-rated work without making a single invented claim.",
+        ],
+      },
+      {
+        id: "corrosion",
+        h2: "Salt air is a remodeling material fact",
+        paras: [
+          "FEMA's [technical bulletin on corrosion protection](https://www.fema.gov/sites/default/files/2020-07/tb8-corrosion_protection_metal_connectors_coastal_areas.pdf) reports that post-disaster assessments of wood-framed buildings often find failures at the connections rather than in the framing itself. On the coast, salt spray and higher humidity corrode connectors and fasteners until the load path is lost.",
+          "That is the argument for the hidden upgrade. The homeowner sees the deck boards, the porch posts or the new siding. The hardware underneath is what holds them on. Explain the difference between the connectors you use and the ones a low bid leaves out, and show a photo of what you install.",
+          "The same logic covers flashing and the edges where water enters. A remodeler who can explain corrosion in one paragraph sounds like the local expert, because the paragraph is about the street, not about the catalog.",
+        ],
+      },
+      {
+        id: "searches",
+        h2: "The upgrades homeowners search for",
+        paras: [
+          "One page called Storm Proofing will not match how people search. Split the work by the project a homeowner is already planning.",
+        ],
+        bullets: [
+          "Decks, porches and carports: connections, anchoring and corrosion-resistant fasteners.",
+          "Window and door replacement: impact-rated products and what the label means.",
+          "Siding and trim: wind-rated attachment and the flashing details around openings.",
+          "Storm damage repair: what the inspector looks for and how the repair is documented.",
+          "Outdoor structures and fencing: posts, gates and hardware that survive a blow.",
+        ],
+      },
+      {
+        id: "certificate",
+        h2: "The certificate is the sales proof",
+        paras: [
+          "For work that TDI covers, the certificate of compliance is the document the homeowner keeps. Explain on your page what a WPI-8 and a WPI-8-E are, when the inspection happens and why the certificate matters after the job is done.",
+          "Link to the city's [homeowner guide to permitting](https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf) for the city permits a project can need, and tell the homeowner which permit you pull. Two links to official pages on one service page are worth more than another badge.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Show the hidden work",
+        paras: [
+          "Photograph the connectors, the flashing and the anchoring before the finish covers them. With the client's permission, post before and after photos from the same angle.",
+          "The [website design page](/website-design-for-contractors) explains how to keep photo-heavy pages fast, and the [core web vitals guide](/blog/contractor-website-speed-core-web-vitals) covers the three speed numbers to design to.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. The [home service marketing](/home-service-business-marketing) page covers the plan for remodelers, and the [Corpus Christi city page](/seo-for-contractors-corpus-christi) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a roofing or exterior repair need a windstorm inspection?",
+        a: "The Texas Department of Insurance states that most new construction, roof replacements and major repairs need an inspection and a certificate of compliance. Roof repairs under 100 square feet that do not involve the decking are listed as work that does not need an inspection.",
+      },
+      {
+        q: "What wind speed applies in Corpus Christi?",
+        a: "TDI's windstorm map for Nueces County puts Corpus Christi in the Inland I zone at a 120 mph 3-second gust design wind speed, and seaward-zone communities such as Port Aransas at 130 mph.",
+      },
+      {
+        q: "Why do connectors matter on the coast?",
+        a: "FEMA's corrosion protection bulletin reports that post-disaster assessments often find failures at the connections rather than the framing, and that salt spray and humidity corrode connectors and fasteners in coastal areas.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim a Corpus Christi address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Nueces County windstorm map: Corpus Christi in the Inland I zone at 120 mph, seaward communities such as Port Aransas at 130 mph",
+        publisher: "Texas Department of Insurance",
+        url: "https://www.tdi.texas.gov/wind/maps/nueces.html",
+      },
+      {
+        label: "Windstorm inspections: WPI-8 and WPI-8-E certificates of compliance, and the exception for roof repairs under 100 square feet",
+        publisher: "Texas Department of Insurance",
+        url: "https://tdi.texas.gov/tips/need-windstorm-inspection.html",
+      },
+      {
+        label: "Corrosion protection for metal connectors in coastal areas: failures at connections, salt spray and humidity",
+        publisher: "Federal Emergency Management Agency",
+        url: "https://www.fema.gov/sites/default/files/2020-07/tb8-corrosion_protection_metal_connectors_coastal_areas.pdf",
+      },
+      {
+        label: "Homeowner guide to permitting: permits a home project can need",
+        publisher: "City of Corpus Christi",
+        url: "https://www.corpuschristitx.gov/media/5d1d0enr/homeowners-guide-to-permitting.pdf",
+      },
+      {
+        label: "Census QuickFacts for Corpus Christi: 57.9% owner-occupied housing, 118,741 households, median home value $210,400",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/fact/table/corpuschristicitytexas/PST045224",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
+      { label: "Home service marketing", href: "/home-service-business-marketing" },
+    ],
+    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-plumbing-hard-water-and-sewer"],
+  },
+  {
+    slug: "enid-electrician-small-business-website",
+    published: true,
+    ...enid,
+    trade: "Electrical",
+    tradeHref: "/electrician-marketing",
+    title: "Electrician Website Tips for Enid, OK | Electrician SEO",
+    description:
+      "Oklahoma requires electricians to show a licence number in advertising. Here is what an Enid electrician's small website needs to win calls.",
+    h1: "Electrician marketing in Enid: what a small business website needs",
+    dek: "A small market rewards a complete site, not a big one. Four pages, the licence number in the right places and quick answers about local jobs.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "Oklahoma requires an active electrical contractor to carry a $5,000 surety bond and at least $50,000 in general liability insurance, per the Construction Industries Board.",
+      "The board states that contractors must display their licence number on all advertising, contracts and bids.",
+      "Enid has 19,745 households and a 61.3% owner-occupied rate, per Census QuickFacts.",
+      "The website a small electrical shop needs: one page per main service, licence and insurance proof, real photos and fast mobile load.",
+    ],
+    sections: [
+      {
+        id: "market",
+        h2: "The size of the market is an advantage",
+        paras: [
+          "Census QuickFacts for Enid lists a population estimate of 50,297 for July 2025, 19,745 households, a 61.3% owner-occupied rate and a median value of owner-occupied homes of $154,900 in the 2020-2024 estimates. The city covered 73.94 square miles in the 2020 count, and 82.7% of residents age 1 and over lived in the same house a year earlier.",
+          "A market that size does not need a fifty-page website. It needs the four or five pages a homeowner actually reads, written by someone who answers the phone. Fewer searches also means less competition for the searches that exist.",
+          "The advantage is speed. A small site built well can be the most complete electrical site in the county within a month, and every job becomes a review, a photo and a referral that feeds the next one.",
+        ],
+      },
+      {
+        id: "licence",
+        h2: "The licence number belongs in your header",
+        paras: [
+          "Oklahoma's [Construction Industries Board page for electrical contractors](https://oklahoma.gov/cib/your-industry/electrical/electrical-contractor.html) sets out the licence categories. An Unlimited Electrical Contractor can perform any electrical contracting and needs 12,000 verifiable hours. A Residential Electrical Contractor is limited to wiring one- and two-family dwellings and needs 8,000 verifiable hours and four years of journeyman experience.",
+          "The board's [active contractor requirements](https://oklahoma.gov/cib/your-industry/active-contractor-requirements.html) add the bond and insurance: a $5,000 corporate surety bond and at least $50,000 in commercial general liability insurance, and a licence stays inactive until the board has proof of both. The same page states that contractors must display their licence number on all advertising, contracts and bids, and that every vehicle must show the firm name and the OK licence number in letters and numerals at least two inches high on both sides.",
+          "That makes the website part of the rule, not just a sales tool. Put your licence number in the header or footer, on the quote page and in the bid you send. Say that you are bonded and insured, and say exactly what the board lists, because a homeowner can check it.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "Four pages that do the work",
+        paras: [
+          "Build one page for each job a homeowner searches for. Each page answers the question, shows a photo from your own work and ends with a way to call.",
+        ],
+        bullets: [
+          "Electrical repair: outlets, switches, breakers and lights that do not work.",
+          "Panel upgrades and service changes: what an older panel means and how the change works.",
+          "New circuits and 240-volt outlets: hot tubs, shop equipment, ranges and EV chargers.",
+          "Troubleshooting and inspections: what a home inspector flagged and what the fix involves.",
+          "About the electrician: your licence, your insurance, your years in the trade and a photo.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "The site has to load on a phone",
+        paras: [
+          "A homeowner standing in a dark garage searches on a phone. Google's [Core Web Vitals guide](https://web.dev/articles/vitals) sets three thresholds: largest contentful paint within 2.5 seconds, interaction to next paint at 200 milliseconds or less, and cumulative layout shift at 0.1 or less.",
+          "One compressed photo of your own panel work loads faster than a stock slider and looks more like a local business. Keep the page light, and test it on a phone before you launch.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Proof a small-town homeowner checks",
+        paras: [
+          "Keep a tap-to-call button on screen and answer the phone. When you are on a ladder, missed-call text-back sends a short message to the caller within seconds, so the job stays with you.",
+          "After the job, ask for a review by text with a direct link, and never offer anything in exchange. The [Google Business Profile guide](/blog/google-business-profile-for-contractors) covers the profile fields and how to reply to reviews.",
+          "The [electrician marketing](/electrician-marketing) page covers the full page set, and the [Enid city page](/seo-for-contractors-enid) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What bond and insurance does an Oklahoma electrical contractor need?",
+        a: "The Construction Industries Board's active contractor requirements list a $5,000 corporate surety bond and a minimum of $50,000 in commercial general liability insurance. A licence stays inactive until the board receives proof of both.",
+      },
+      {
+        q: "Where must an Oklahoma electrician display the licence number?",
+        a: "The board states that contractors must display their licence number on all advertising, contracts and bids, and that each vehicle must show the firm name and the OK licence number in letters and numerals at least two inches high on both sides.",
+      },
+      {
+        q: "How big is Enid's market?",
+        a: "Census QuickFacts lists a population estimate of 50,297 for July 2025, 19,745 households, a 61.3% owner-occupied rate and a median home value of $154,900. The city covers 73.94 square miles.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim an Enid address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Electrical contractor licence categories and experience requirements in Oklahoma",
+        publisher: "Oklahoma Construction Industries Board",
+        url: "https://oklahoma.gov/cib/your-industry/electrical/electrical-contractor.html",
+      },
+      {
+        label: "Active contractor requirements: $5,000 surety bond, $50,000 minimum general liability insurance, licence number on advertising, contracts, bids and vehicles",
+        publisher: "Oklahoma Construction Industries Board",
+        url: "https://oklahoma.gov/cib/your-industry/active-contractor-requirements.html",
+      },
+      {
+        label: "Census QuickFacts for Enid: 50,297 population, 19,745 households, 61.3% owner-occupied, median home value $154,900, 82.7% in the same house one year earlier, 73.94 square miles",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/enidcityoklahoma",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Electrician marketing", href: "/electrician-marketing" },
+      { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: ["enid-hvac-heat-freeze-and-permits", "enid-roofing-hail-wind-and-registration"],
+  },
+  {
+    slug: "enid-remodeler-referrals-online",
+    published: true,
+    ...enid,
+    trade: "Remodeling",
+    tradeHref: "/home-service-business-marketing",
+    title: "Turning Referrals Into Leads Online in Enid | Remodeler SEO",
+    description:
+      "In a city where most people stay for years, referrals are the engine. Here is how an Enid remodeler makes a word-of-mouth recommendation easy to find and trust.",
+    h1: "Remodeling marketing in Enid: getting referrals to find you online",
+    dek: "Your next customer already heard your name from a neighbor. The question is what they find when they type it into their phone.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 7,
+    takeaways: [
+      "82.7% of Enid residents age 1 and over lived in the same house a year earlier, and 61.3% of households own their home, per Census QuickFacts.",
+      "A referral still ends in a search. Make sure the company name, phone and licence match everywhere a homeowner looks.",
+      "Ask for reviews after the job by text with a direct link, and never offer anything in exchange; the FTC rule bans buying or faking reviews.",
+      "Enid covers 73.94 square miles with 19,745 households, so a simple set of service pages covers the market.",
+    ],
+    sections: [
+      {
+        id: "referral",
+        h2: "A referral ends with a search",
+        paras: [
+          "Census QuickFacts for Enid reports that 82.7% of residents age 1 and over lived in the same house a year earlier, 61.3% of occupied homes are lived in by their owners, and the city has 19,745 households, with a population estimate of 50,297 for July 2025.",
+          "People stay, so most remodelers here get work from neighbors, friends and past customers. But the referral does not end at the handshake. The friend says your name, and the homeowner types it into a phone. What appears next decides whether the referral turns into a call.",
+          "If the name on your Google Business Profile differs from the name on your sign, or the phone number is last year's, the search looks like two different companies. The referral cools while the homeowner tries to work out which one is you.",
+        ],
+      },
+      {
+        id: "same-name",
+        h2: "Be the same business everywhere",
+        paras: [
+          "Write down the exact business name as it appears on your sign, your truck, your invoices and your registration, and use it in the same way on your website, your Google Business Profile, your Facebook page and your truck. Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) require the name to match the real-world name, and it helps the neighbor who is searching.",
+          "Keep one phone number on every page. If you do not publish a street address, leave the address off your structured data rather than filling it with a guess, as Google's [LocalBusiness structured data guide](https://developers.google.com/search/docs/appearance/structured-data/local-business) explains.",
+          "Add your Oklahoma licence number, and link to the city's [permit and inspection page](https://www.enid.org/business/code-administration/permits-inspections) so a homeowner can see how the permit step works before the first call.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Ask past customers, the honest way",
+        paras: [
+          "A review is the online version of a neighbor's recommendation. The Federal Trade Commission's [Consumer Reviews and Testimonials Rule](https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials) bans buying positive or negative reviews, writing fake reviews, and certain other practices. The FTC's [questions and answers](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-and-answers) explain the rule in plain language.",
+          "So ask without strings attached. After the job, send one text with a direct link to your Google review form, and never offer a discount, a gift or a trade for it. Do not write a review for a customer, and do not ask a relative to post as if they were a customer.",
+          "Reply to every review. Google's [review guide](https://support.google.com/business/answer/3474050) explains how replies work and notes that your business must be verified before you can reply. Thank the neighbor, answer the question and leave the rest alone.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "What to put on the site",
+        paras: [
+          "When a referral types your name and finds the site, the page he or she needs is the one that matches the project in mind. Keep the set simple.",
+        ],
+        bullets: [
+          "Kitchens and bathrooms, each with photos from your own jobs.",
+          "Additions and whole-room remodels, with the permit path and a realistic timeline.",
+          "Decks, porches and garages, with what the city permit page requires.",
+          "A short about page with a photo of you and your crew, and the towns you serve.",
+          "A quote form that takes a phone number and a photo of the space.",
+        ],
+      },
+      {
+        id: "follow-up",
+        h2: "Answer the call, then follow up",
+        paras: [
+          "A referral calls once. Keep a tap-to-call button on screen, and let missed-call text-back reply within seconds when you are on a ladder. Send a quote the same day, and follow up once if you do not hear back.",
+          "The [home service marketing](/home-service-business-marketing) page covers the plan for remodelers, and the [Enid city page](/seo-for-contractors-enid) covers the market. To go through your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I turn more referrals into calls in Enid?",
+        a: "Use the same business name and phone number everywhere, ask past customers for a review by text, post real photos of finished jobs and make sure the page for the project they are planning answers their first questions.",
+      },
+      {
+        q: "Can I offer a discount for a review?",
+        a: "No. The Federal Trade Commission's Consumer Reviews and Testimonials Rule bans buying and faking reviews. Ask for a review without anything in exchange and never write one yourself.",
+      },
+      {
+        q: "How many households are in Enid?",
+        a: "Census QuickFacts lists 19,745 households, a population estimate of 50,297 for July 2025, a 61.3% owner-occupied rate and 73.94 square miles of land area.",
+      },
+      {
+        q: "Do you claim local clients or a local office?",
+        a: "No. Renov Reach works remotely and does not claim an Enid address, a local crew or local customers.",
+      },
+    ],
+    sources: [
+      {
+        label: "Census QuickFacts for Enid: 50,297 population, 19,745 households, 61.3% owner-occupied, 82.7% in the same house one year earlier, 73.94 square miles",
+        publisher: "United States Census Bureau",
+        url: "https://www.census.gov/quickfacts/enidcityoklahoma",
+      },
+      {
+        label: "Trade Regulation Rule on the Use of Consumer Reviews and Testimonials",
+        publisher: "Federal Register",
+        url: "https://www.federalregister.gov/documents/2024/08/22/2024-18519/trade-regulation-rule-on-the-use-of-consumer-reviews-and-testimonials",
+      },
+      {
+        label: "Consumer Reviews and Testimonials Rule: questions and answers",
+        publisher: "Federal Trade Commission",
+        url: "https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-and-answers",
+      },
+      {
+        label: "How to read and reply to reviews on your Business Profile",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3474050",
+      },
+      {
+        label: "Guidelines for representing your business on Google",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Building permits in Enid: permit and inspection information",
+        publisher: "City of Enid, Code Administration",
+        url: "https://www.enid.org/business/code-administration/permits-inspections",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
+      { label: "Home service marketing", href: "/home-service-business-marketing" },
+    ],
+    related: ["enid-hvac-heat-freeze-and-permits", "enid-plumbing-groundwater-lead-and-freezes"],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);
