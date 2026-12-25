@@ -234,6 +234,7 @@ export const servicePages: LandingPage[] = [
         paras: [
           "A full system replacement is a large purchase. Most homeowners get three quotes and decide weeks later. If nobody follows up, the cheapest quote usually wins.",
           "Your CRM keeps every quote request, call and text in one record with a stage, so you can see which estimates are still open and send one reminder.",
+          "Missed calls are the other half of that gap. The guide to [missed call text back for HVAC](/blog/missed-call-text-back-for-hvac) covers the message to send and how to set it up.",
         ],
       },
       {

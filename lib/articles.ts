@@ -3909,6 +3909,763 @@ export const articles: Article[] = [
     ],
     related: ["enid-hvac-heat-freeze-and-permits", "enid-plumbing-groundwater-lead-and-freezes"],
   },
+  {
+    slug: "missed-call-text-back-for-plumbers",
+    published: true,
+    market: "All markets",
+    marketHref: "/services#missed-call-text-back",
+    trade: "Plumbing",
+    tradeHref: "/plumber-marketing",
+    title: "Missed Call Text Back for Plumbers",
+    description:
+      "How a missed call text back works for plumbers: the message to send, quiet hours, consent rules, setup steps and the four numbers to track.",
+    h1: "Missed call text back for plumbers: keep the caller when you cannot pick up",
+    dek: "A missed call text back sends one short text to the person who called you. It is the cheapest way to stop a caller from dialing the next plumber.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 6,
+    takeaways: [
+      "A missed call text back sends one short text to the caller within seconds of the ring-out.",
+      "Name your business, ask one question and promise a callback you can keep.",
+      "FCC rules require consent before an autodialed or prerecorded text to a wireless number, and commercial texts need written consent.",
+      "Track four numbers each month: missed calls, texts sent, replies and jobs booked.",
+    ],
+    sections: [
+      {
+        id: "lost-job",
+        h2: "Why a missed call costs you the job",
+        paras: [
+          "You cannot answer when you are under a sink, on a ladder or driving between jobs. That is normal, and no plumber answers every call.",
+          "The problem comes after the call. A homeowner with water on the floor calls more than one plumber, and the first person who replies gets the visit. A voicemail does not fix that, because most callers do not leave a message. They hang up and try the next name on the list.",
+          "A text back changes that result. It reaches the caller in seconds and says you saw the call. Many people will wait for a plumber who answers by text. Almost nobody waits for a callback that never comes.",
+          "Timing still matters after the text. Most people call when they get home from work, so the calls pile up at the end of the day and the callback waits until the next morning. By then the job is often gone. Promise a window you can keep and keep it, even if the answer is that you cannot come today.",
+        ],
+      },
+      {
+        id: "message",
+        h2: "Write one short message",
+        paras: [
+          "Use your own words, not a script that sounds like a bank. A message like this works for most plumbing calls:",
+          "\"Hi, this is Ray at Ray's Plumbing. Sorry I missed your call. Is this an emergency, or can it wait for a scheduled visit? Reply with your address and I will call you back shortly.\"",
+          "Four things make it work, and each one has a job:",
+        ],
+        bullets: [
+          "Your name and business name, so the caller knows the number is real.",
+          "One question: urgent or routine. The answer tells you how fast to call back.",
+          "A small ask, such as the address or a photo of the leak.",
+          "A callback window you can keep. If you say an hour, call within the hour.",
+        ],
+      },
+      {
+        id: "reply",
+        h2: "When the caller replies",
+        paras: [
+          "The reply is the part most plumbers forget to plan. A text back only buys you a few minutes, and those minutes decide whether the job books.",
+          "Read the reply before you call. If the caller sent an address and a photo, you already know the job. If the answer is \"it's flooding\", call now, not after lunch.",
+          "Then do one of three things: book a time, ask one more question, or say plainly that you cannot take the work and name someone who can. All three end the conversation cleanly. What kills trust is a reply that sits unread until the next day.",
+          "Keep the thread together with the lead. That way the address, the photo and the callback note are in one place when you send the quote, and nobody has to search a personal phone for them.",
+        ],
+      },
+      {
+        id: "rules",
+        h2: "Quiet hours, consent and the rules",
+        paras: [
+          "Send the text when the call comes in, but send the human reply during hours you can work. If you do not run a 24-hour emergency service, tell callers when you will call back instead of texting them at 2am.",
+          "The [FCC's guide to robocalls and texts](https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts) says a caller must get oral or written consent before an autodialed or prerecorded call or text to a wireless number. The same page says commercial texts need written consent, while informational texts may rely on oral consent. It also says a person can opt out of any robotext at any time.",
+          "So keep to these habits: text only people who called you, honor a STOP reply at once and for good, and do not add callers to a marketing list without permission. Keep a record of the calls and the messages, because a complaint is easier to answer when the thread is in one place.",
+          "This is not legal advice. Ask a lawyer in your state about your setup before you grow it.",
+        ],
+      },
+      {
+        id: "setup",
+        h2: "Set it up on your own number",
+        paras: [
+          "Most plumbers can do this in one afternoon. Start with the number homeowners already call, so nobody has to learn a new one.",
+        ],
+        bullets: [
+          "Write two messages: one for an emergency and one for routine work.",
+          "Set quiet hours and a callback promise that fits your week.",
+          "Call your own number from a cell phone and let it ring out. Read the text as a customer would.",
+          "Reply to the text. Check that the reply reaches a phone a person actually reads.",
+          "Tell your crew what the text promised, so the callback matches it.",
+        ],
+      },
+      {
+        id: "measure",
+        h2: "Track four numbers",
+        paras: [
+          "Write these down each month: calls you missed, texts sent, callers who replied and jobs booked from those replies.",
+          "The four numbers tell you what to fix. If texts go out and nobody replies, the message is wrong. If people reply and nobody calls back fast, the problem is your follow-up. Both are fixable, and neither needs new software.",
+          "Then look at the jobs themselves. Ask each new customer how they found you, and write the answer next to the job. After a month or two you will know whether the text back brings in emergency calls, scheduled work, or nothing you want. That answer decides whether you keep it.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach sets this up for plumbing companies. We write the text-back message, put it on your main number, send a follow-up when the caller replies, and keep the whole thread in one inbox with the lead saved.",
+          "The plan is $297 a month with no setup fee and no long contract. You keep your phone number, your website and your data. We do not sell ad spend, so the price you see is the price you pay.",
+          "If you already have a phone tool that sends one fixed text, we can keep it and add the follow-up and the inbox. The [plumber marketing](/plumber-marketing) page covers the rest of the plan.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will customers think a text back is spam?",
+        a: "Not if it names your business, sounds like a person and arrives within a minute. A generic message about how your call matters does read as spam.",
+      },
+      {
+        q: "Can I send it from my cell phone?",
+        a: "Some business phone apps support an automatic reply. A separate business number is better because it keeps work texts away from your personal messages and gives you a record of the conversation.",
+      },
+      {
+        q: "What if the caller replies with a photo?",
+        a: "That is a good sign. A photo of a leaking valve or a rusty water heater saves a trip. Make sure your setup accepts picture messages.",
+      },
+      {
+        q: "Is it cheaper than hiring an office person?",
+        a: "In most cases, yes. A part-time office person costs far more each month. A text also cannot answer a question out loud, so many plumbers text first and call second.",
+      },
+      {
+        q: "Do I still need voicemail?",
+        a: "Keep it for people who prefer to talk. Do not depend on it. The text is what keeps the rest of the callers.",
+      },
+      {
+        q: "Will this help me rank on Google?",
+        a: "No. A text back helps you convert calls you already get. Ranking comes from your Google Business Profile, your pages and your reviews, which is separate work.",
+      },
+    ],
+    sources: [
+      {
+        label: "Stop unwanted robocalls and texts: consent before autodialed or prerecorded calls and texts to wireless numbers, written consent for commercial texts, oral consent for informational texts, and the right to opt out",
+        publisher: "Federal Communications Commission",
+        url: "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts",
+      },
+    ],
+    relatedPages: [
+      { label: "Plumber marketing", href: "/plumber-marketing" },
+      { label: "Missed-call text automation", href: "/services#missed-call-text-back" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["what-a-missed-call-text-back-costs", "contractor-review-requests-without-fake-reviews"],
+  },
+  {
+    slug: "missed-call-text-back-for-hvac",
+    published: true,
+    market: "All markets",
+    marketHref: "/services#missed-call-text-back",
+    trade: "HVAC",
+    tradeHref: "/hvac-marketing",
+    title: "Missed Call Text Back for HVAC",
+    description:
+      "What to text when an HVAC call goes unanswered: message examples for no-heat and no-cool calls, quiet hours, consent rules and setup steps.",
+    h1: "Missed call text back for HVAC: catch the no-heat call you missed",
+    dek: "An HVAC call is often a house with no heat or no cooling. A text in the first minute keeps that caller with you until you can pick up.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 6,
+    takeaways: [
+      "Write two messages: one for no heat and one for no cooling.",
+      "Ask what the system is doing before you ask for money or a time.",
+      "Keep the reply inside hours you can work, unless you truly run emergency service.",
+      "FCC rules require consent before an autodialed or prerecorded text to a wireless number.",
+    ],
+    sections: [
+      {
+        id: "why",
+        h2: "Why an HVAC missed call is different",
+        paras: [
+          "A plumbing leak can wait an hour for a callback. A house at 50 degrees with a baby in it often cannot. When a furnace quits on a Friday night, the homeowner calls down a list until someone answers, and the first reply usually wins the job.",
+          "You cannot answer while you are in an attic or under a house. That is normal. What loses the call is silence afterward. Most callers will not leave a voicemail, and they will not try you a third time.",
+          "A text back is a short message that goes out when the call is not answered. It tells the caller you saw the call and asks what the system is doing. That single reply keeps a scared homeowner from dialing the next company.",
+        ],
+      },
+      {
+        id: "messages",
+        h2: "Two messages, one for each season",
+        paras: [
+          "Keep a winter message and a summer message ready. Each one names your company, says sorry, and asks one question that sorts the call.",
+          "Winter, no heat:",
+          "\"Hi, this is Dana at Northside Heating. Sorry we missed your call. Is your furnace running at all, or is it completely dead? Reply with your address and we will call you back shortly.\"",
+          "Summer, no cooling:",
+          "\"Hi, this is Dana at Northside Heating and Air. Sorry we missed you. Is the system blowing warm air, or not running at all? Reply with your address and we will get back to you today.\"",
+          "Both messages do the same four jobs: they name you, they apologise, they ask one easy question, and they promise a callback. Nothing else belongs in the first text.",
+        ],
+      },
+      {
+        id: "triage",
+        h2: "Use the reply to save a trip",
+        paras: [
+          "The answer tells you what to bring. \"Completely dead\" points to power, a breaker, a switch or a thermostat. \"Blowing warm air\" points to a different set of parts. One question already narrows the visit.",
+          "Ask for the address and one photo of the unit or the thermostat. A photo of a model plate saves the office a call and tells the tech whether the part is on the truck.",
+          "Then say what happens next. If you cannot come today, say so in the text and give the first window you have. A caller who is told the truth early will often wait. A caller who is left guessing will not.",
+        ],
+      },
+      {
+        id: "rules",
+        h2: "Quiet hours and consent",
+        paras: [
+          "Send the text when the call comes in. Send the human reply inside hours you can work. If you do not run a 24-hour service, say when you will call back instead of texting a promise at 2am.",
+          "The [FCC's guide to robocalls and texts](https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts) says a caller must get oral or written consent before an autodialed or prerecorded call or text to a wireless number. The same page says commercial texts need written consent, while informational texts may rely on oral consent, and that a person can opt out at any time.",
+          "Text only people who called you, honor a STOP reply at once, and do not add callers to a marketing list without permission. This is not legal advice. Ask a lawyer in your state before you grow the setup.",
+        ],
+      },
+      {
+        id: "setup",
+        h2: "Set it up and check it",
+        paras: [
+          "Use the number on your truck and your Google Business Profile, so nobody has to learn a second number.",
+        ],
+        bullets: [
+          "Write the winter and summer messages and read them out loud. If they sound like a bank, rewrite them.",
+          "Set quiet hours and a callback window your crew can keep in peak season.",
+          "Call your own number from a cell phone, let it ring out, and read the text as a customer.",
+          "Reply to the text and check that the reply lands somewhere a person reads.",
+          "Each month, count missed calls, texts sent, replies and booked jobs.",
+        ],
+      },
+      {
+        id: "cannot-come",
+        h2: "When you cannot come today",
+        paras: [
+          "The hardest text to send is the honest one. A homeowner with no heat does not want to hear that you are booked until Thursday, but they would rather hear it now than wait for a callback that never comes.",
+          "Say the first window you have, and say what to do until then: close off rooms, use space heaters away from curtains, and call back if anyone in the house feels unwell. That advice costs nothing and shows you know the trade.",
+          "Then give the choice: wait for your window, or take the name of a company that can come tonight. Sending one job away often keeps that customer for the next one, and it keeps your name out of a bad review.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach sets up the text back for HVAC companies. We write both seasonal messages, put them on your main number, send a follow-up when the caller replies, and keep the thread in one inbox with the lead saved.",
+          "The plan is $297 a month with no setup fee and no long contract. You keep your number, your website and your data, and we do not sell ad spend.",
+          "The [HVAC marketing](/hvac-marketing) page covers the rest of the work, including the pages for no-heat and no-cool searches.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Should the text mention a price?",
+        a: "No. A text cannot see the system. Say you will confirm after a visit or a short call.",
+      },
+      {
+        q: "What if the caller says it is an emergency?",
+        a: "Call back first, and call now. Keep them on the line, not in a text thread. The text back only exists to buy those first few minutes.",
+      },
+      {
+        q: "Can I use one message all year?",
+        a: "You can, but two messages work better. No heat and no cooling are different fears, and a message that names the one the caller has reads more like a person.",
+      },
+      {
+        q: "Does a text back replace an answering service?",
+        a: "No. A text back replies. It does not answer a question out loud. Many HVAC companies use a text first and a call second, which is enough for most calls.",
+      },
+      {
+        q: "Will this help me rank on Google?",
+        a: "No. A text back helps you convert calls you already get. Ranking comes from your profile, your pages and your reviews, which is separate work.",
+      },
+    ],
+    sources: [
+      {
+        label: "Stop unwanted robocalls and texts: consent before autodialed or prerecorded calls and texts to wireless numbers, written consent for commercial texts, oral consent for informational texts, and the right to opt out",
+        publisher: "Federal Communications Commission",
+        url: "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts",
+      },
+    ],
+    relatedPages: [
+      { label: "HVAC marketing", href: "/hvac-marketing" },
+      { label: "Missed-call text automation", href: "/services#missed-call-text-back" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["missed-call-text-back-for-plumbers", "missed-call-text-back-for-roofers"],
+  },
+  {
+    slug: "missed-call-text-back-for-roofers",
+    published: true,
+    market: "All markets",
+    marketHref: "/services#missed-call-text-back",
+    trade: "Roofing",
+    tradeHref: "/roofing-company-marketing",
+    title: "Missed Call Text Back for Roofers",
+    description:
+      "A storm fills the phone and you are on a roof. Here is the text-back message for roofers, what to ask, and how to sort a real leak from a price shopper.",
+    h1: "Missed call text back for roofers: hold the storm callers until you call back",
+    dek: "After a storm, the phone rings faster than anyone can answer. A short text keeps the caller from hiring the next crew on the list.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 6,
+    takeaways: [
+      "Storm weeks bring more calls than any crew can answer, so a reply in the first minute matters most.",
+      "Ask one sorting question: active leak, estimate, or insurance paperwork.",
+      "Ask for two photos and the address, and you can price the visit before you drive.",
+      "FCC rules require consent before an autodialed or prerecorded text to a wireless number.",
+    ],
+    sections: [
+      {
+        id: "storm",
+        h2: "Storm weeks are a race you can lose politely",
+        paras: [
+          "A hail storm can triple your calls in an afternoon. Your crews are on roofs, the office phone is ringing, and every caller has the same three questions: can you come, when, and will insurance cover it.",
+          "Most roofers handle this by calling back in the evening. By then many homeowners have booked an inspection with someone who replied first. Nothing in that story is unusual, and nothing in it is a marketing problem. It is a phone problem.",
+          "A missed call text back replies the moment a call rings out. It does not inspect a roof or quote a job. It keeps the lead in your phone until a person can answer.",
+        ],
+      },
+      {
+        id: "message",
+        h2: "The message that fits a roofing call",
+        paras: [
+          "Roofing calls arrive in three kinds: water is coming in now, the roof is old and needs a price, or an insurance claim is already open. One question sorts them.",
+          "\"Hi, this is Mia at Summit Roofing. Sorry we missed your call. Is water coming in right now, or are you looking for an estimate? Reply with your address and a photo if you can, and we will call you back today.\"",
+          "If you work insurance claims, add one line: \"If you have a claim number, send it and we will pull it up before we call.\" That tells the homeowner you know the process, and it saves ten minutes on the phone.",
+        ],
+      },
+      {
+        id: "sort",
+        h2: "Sort the caller before you drive",
+        paras: [
+          "Two photos and an address change the visit. A photo of the ceiling stain tells you whether this is a repair or a replacement conversation. A photo of the roof from the ground tells you the pitch and the material.",
+          "Ask one more question in the same text if you need it: how old is the roof. A homeowner who says twenty-five years is ready for a replacement talk. One who says three years is a repair or a warranty call.",
+          "Then set the next step in the text. \"I can be there between 2 and 4 today\" beats \"we will be in touch\". The first one holds the job.",
+        ],
+      },
+      {
+        id: "rules",
+        h2: "Quiet hours and consent",
+        paras: [
+          "Storm season runs late. Send the reply inside the hours you can actually work, and say when you will call. If you do run storm hours, put them on your profile and your site so the promise matches.",
+          "The [FCC's guide to robocalls and texts](https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts) says a caller must get oral or written consent before an autodialed or prerecorded call or text to a wireless number. It also says commercial texts need written consent, informational texts may rely on oral consent, and a person can opt out at any time.",
+          "Text only people who called you, honor a STOP reply at once, and keep the thread with the lead. This is not legal advice. Ask a lawyer in your state before storm season.",
+        ],
+      },
+      {
+        id: "setup",
+        h2: "Set it up before the next storm",
+        paras: [
+          "Do this on a quiet week, not the morning after hail.",
+        ],
+        bullets: [
+          "Use the number that is on your truck, your yard sign and your Google Business Profile.",
+          "Write the storm message and a calmer off-season message.",
+          "Set quiet hours and the first callback window your office can keep.",
+          "Ring your own number from a cell phone and read the text as a homeowner.",
+          "Count missed calls, texts, replies and booked inspections each month.",
+        ],
+      },
+      {
+        id: "after",
+        h2: "Where the text goes after the storm",
+        paras: [
+          "Storm calls pile up in a text thread, and a thread is not a pipeline. Copy every lead into one list the day you get it: name, address, what the message said and the next step.",
+          "Then work the list in order of water. An active leak goes first. An estimate on an old roof goes second. An insurance question with a claim number goes third, because those take the longest on the phone.",
+          "Ask everyone for photos at the same time. When the photos come back, you can group the inspections by street and save a day of driving.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach sets this up for roofing companies. We write the storm message and the off-season message, put them on your main number, follow up when the caller replies, and keep the address, the photos and the notes in one inbox.",
+          "The plan is $297 a month with no setup fee and no long contract. You keep your number, your website and your data. We do not sell ad spend or storm leads.",
+          "The [roofing marketing](/roofing-company-marketing) page covers the pages and profile work that bring the calls in the first place.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Should a roofer text back after every missed call?",
+        a: "Reply to people who called your business. Skip known sales callers and wrong numbers. A short, personal text to a real homeowner costs little and can save the job.",
+      },
+      {
+        q: "What if the caller sends photos of a leak?",
+        a: "Keep them with the lead. Photos tell you whether to send a repair crew or an estimator, and they are useful later if the job goes to an insurance claim.",
+      },
+      {
+        q: "Can the text mention insurance?",
+        a: "Yes, in plain words. Say you work with insurance claims and ask for the claim number. Do not promise that the insurer will pay.",
+      },
+      {
+        q: "Is a text back enough during a storm?",
+        a: "No. It holds the caller for a short time. You still need someone to call back and book the inspection. The text only buys that window.",
+      },
+    ],
+    sources: [
+      {
+        label: "Stop unwanted robocalls and texts: consent before autodialed or prerecorded calls and texts to wireless numbers, written consent for commercial texts, oral consent for informational texts, and the right to opt out",
+        publisher: "Federal Communications Commission",
+        url: "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts",
+      },
+    ],
+    relatedPages: [
+      { label: "Roofing company marketing", href: "/roofing-company-marketing" },
+      { label: "Missed-call text automation", href: "/services#missed-call-text-back" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["missed-call-text-back-for-hvac", "missed-call-text-back-for-plumbers"],
+  },
+  {
+    slug: "what-a-missed-call-text-back-costs",
+    published: true,
+    market: "All markets",
+    marketHref: "/services",
+    trade: "Lead follow-up",
+    tradeHref: "/services#missed-call-text-back",
+    title: "What a Missed Call Text Back Costs",
+    description:
+      "Three ways to buy a missed call text back, what each one includes, and how to work out the real monthly cost for a small contracting business.",
+    h1: "What a missed call text back costs, and what you get for the fee",
+    dek: "The price depends less on the text than on who writes it, who watches the replies and what happens after the caller answers.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 6,
+    takeaways: [
+      "There are three ways to buy it: a phone app add-on, a standalone tool, or a service that runs it for you.",
+      "The cost changes with included texts, extra numbers, follow-up and who writes the messages.",
+      "Compare the monthly fee with the profit on one average job, not with the cost of a coffee.",
+      "Ask who owns the number before you sign anything.",
+    ],
+    sections: [
+      {
+        id: "three-ways",
+        h2: "The three ways to buy it",
+        paras: [
+          "Most contractors end up with one of three setups. They are not the same product, so the prices are not comparable.",
+          "**A phone app add-on.** Your existing business phone service adds an automatic reply to missed calls. It is the cheapest option, often a few dollars per user each month. You get one fixed message and a log of the texts. Nobody writes it for you and nobody follows up.",
+          "**A standalone tool.** A separate service sends the text, adds a booking link and stores the replies. Plans usually include a set number of texts and charge for extra. You still write the message and answer the replies.",
+          "**A service that runs it.** Someone writes the messages, connects your number, watches the replies and reports what came in. This is the most expensive of the three and the least work for you. It is what we do at Renov Reach.",
+        ],
+      },
+      {
+        id: "price-drivers",
+        h2: "What changes the price",
+        paras: [
+          "Two contractors can pay very different amounts for what sounds like the same thing. These are the parts that move the number:",
+        ],
+        bullets: [
+          "How many texts are included, and what an extra text costs.",
+          "How many numbers or users you connect. A second location usually costs more.",
+          "Whether picture messages are included, since roofing and remodeling calls often arrive with photos.",
+          "Whether follow-up is included, or only the first reply.",
+          "Whether someone writes and tests the messages, or you do it yourself.",
+          "One-time setup fees and carrier checks for a new texting number.",
+        ],
+      },
+      {
+        id: "ask",
+        h2: "Five questions before you pay",
+        paras: [
+          "Ask these on the demo call, and write the answers down. A seller who cannot answer them is selling a demo, not a working system.",
+        ],
+        bullets: [
+          "Can the caller reply, and where does that reply land?",
+          "Does it follow a quiet-hours schedule, and can I change it myself?",
+          "Who owns the number if I leave, and how do I take the history with me?",
+          "What happens when the included texts run out?",
+          "Is there a contract, and how much notice do I give to stop?",
+        ],
+      },
+      {
+        id: "value",
+        h2: "Judge the fee against one job",
+        paras: [
+          "Do the math with your own numbers. Write down the profit on your average job, not the price you charge. Then ask how many extra jobs a month the text back would need to bring in to cover the fee.",
+          "For most trades the answer is less than one. That is the honest test. If a plan costs about the profit on a small repair, one saved call a month pays for it. If it costs the profit on a full kitchen, look at a cheaper setup first.",
+          "Then check the number a month later. If the texts go out and nobody replies, the message is wrong. If people reply and nobody calls them back, the service is not doing the follow-up you paid for.",
+        ],
+      },
+      {
+        id: "no-budget",
+        h2: "What to do with no budget",
+        paras: [
+          "You can test the idea before you pay anything. Turn on the auto-reply in your phone app, write one message and use it for a month.",
+          "Count how many callers reply. If the replies come in and you answer them, the habit works and a paid setup adds the follow-up. If nobody replies, the message is the problem, and a new tool will not fix it.",
+          "The test also tells you what to ask a seller. You will know how many texts you send, what callers ask and where the replies get lost, so a demo call stops being a sales pitch and starts being a comparison.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "What Renov Reach charges",
+        paras: [
+          "Our price is $297 a month with no setup fee and no long contract. That covers the messages, the setup on your number, the follow-up when a caller replies, and one inbox with the lead saved.",
+          "You keep your phone number, your website and your data. We do not sell ad spend or paid leads, so there is no second invoice. If you already pay for a phone app that sends one fixed text, we can keep it and add the parts it is missing.",
+          "The [services page](/services#missed-call-text-back) shows what is included, and the [pricing page](/pricing) has the full plan.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is there a free way to do this?",
+        a: "Sometimes. Some business phone plans include an auto-reply at no extra cost. It sends one fixed message and does not follow up. That is enough for a very small shop.",
+      },
+      {
+        q: "Do I pay per text?",
+        a: "It depends on the seller. Some plans include a set number of texts, and some charge per message. Ask before you compare two prices, or you may compare a full plan with a partial one.",
+      },
+      {
+        q: "Is there usually a setup fee?",
+        a: "Some services charge one for writing the messages or registering a new number. Ask what the setup covers. We do not charge one.",
+      },
+      {
+        q: "Will a text back cost me more than it brings in?",
+        a: "Not if you track it. Compare the monthly fee with the profit on one average job, then count replies and booked jobs for a month. If the count stays at zero, cancel and fix your phone process instead.",
+      },
+    ],
+    sources: [
+      {
+        label: "Stop unwanted robocalls and texts: consent rules for texts to wireless numbers and the right to opt out",
+        publisher: "Federal Communications Commission",
+        url: "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts",
+      },
+    ],
+    relatedPages: [
+      { label: "Missed-call text automation", href: "/services#missed-call-text-back" },
+      { label: "The $297 plan", href: "/pricing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+    ],
+    related: ["missed-call-text-back-for-plumbers", "contractor-website-not-getting-leads"],
+  },
+  {
+    slug: "how-to-get-kitchen-remodel-leads",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Remodeling",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Get Kitchen Remodel Leads",
+    description:
+      "Where kitchen remodel leads come from, the page that earns the call, and how to sort real projects from price shoppers. A plain guide for remodelers.",
+    h1: "How to get kitchen remodel leads without buying shared leads",
+    dek: "Most kitchen jobs start with a neighbor, a search or a page you already own. The work is making each one easy to act on.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 6,
+    takeaways: [
+      "Referrals, your Google Business Profile and a kitchen page on your own site are the three sources you control.",
+      "A kitchen page needs your own photos, a real price range and a plain description of your process.",
+      "Ask four questions before you drive: scope, budget range, timeline and who decides.",
+      "Reply fast, follow up once, and write down where each lead came from.",
+    ],
+    sections: [
+      {
+        id: "sources",
+        h2: "Where kitchen leads really come from",
+        paras: [
+          "A shared lead service sells the same homeowner to several contractors. You pay for the name whether or not you win the job, and the homeowner is usually collecting three quotes. That is not a lead problem you can win by bidding faster. It is a different game.",
+          "The leads you control come from three places. Past customers and neighbors who already trust you. Your Google Business Profile, where a homeowner searches \"kitchen remodeler near me\" and picks from the map. And your own website, where the kitchen page answers the questions a homeowner has before calling.",
+          "All three reward the same habit: being easy to find, easy to check and easy to contact.",
+        ],
+      },
+      {
+        id: "page",
+        h2: "Build the one page that earns the call",
+        paras: [
+          "A page called \"Services\" with a bullet list cannot match a search for a kitchen remodel. Google's [Search Essentials](https://developers.google.com/search/docs/essentials) says to use the words people search with in the title and the main heading. That means a page about kitchens, with kitchens in the heading.",
+          "Put these on it, in this order: photos of kitchens you finished, what a typical project includes, the range you usually work in and what changes it, how long it takes, and what the first two weeks look like. Then a form that asks for a phone number and lets the homeowner add a photo of the space.",
+          "Do not use stock photos. A homeowner comparing three remodelers can tell the difference in one second, and your own slightly imperfect job photo is the proof.",
+        ],
+      },
+      {
+        id: "qualify",
+        h2: "Ask four questions before you drive",
+        paras: [
+          "A kitchen lead is not qualified until you know four things. The scope, the budget range, the timeline and who makes the decision. Ask them on the phone, in that order, and you will stop spending evenings on quotes that were never going to happen.",
+          "Ask about budget in ranges, not one number. \"Most of our kitchens land between these two figures, and here is what moves it up or down\" gives the homeowner a way to answer honestly.",
+          "If the answer is \"we are thinking about it next year\", say so kindly and diarise a call in three months. That is a real lead, just not this month's.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "Reply fast and follow up once",
+        paras: [
+          "A homeowner who fills in a form on Saturday morning is talking to three remodelers by Monday. The first useful reply usually sets the shortlist.",
+          "Answer the form the same day. If you are on a job, a missed call text back keeps the caller with you until you can ring. Then follow up once, on a date you named, and leave it if there is no answer.",
+          "Keep the lead in one place: name, address, scope, budget range, next step and date. A notebook works. A lost note does not.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages a remodeler needs",
+        paras: [
+          "One kitchen page is a start, not a site. A homeowner planning a bathroom does not read the kitchen page, and a homeowner planning an addition does not either.",
+          "Build four pages: kitchen, bathroom, whole-home and additions. Each one gets its own photos, its own range and its own timeline. Link them to each other with a sentence that makes sense, not a menu.",
+          "Then add one page about your process. It answers the question every serious homeowner asks before a deposit: who will be in my house, how long will it take, and what am I signing.",
+        ],
+      },
+      {
+        id: "measure",
+        h2: "Measure which source paid",
+        paras: [
+          "Ask every new customer how they found you, and write the answer next to the job. After three months you will know whether the kitchen page, the profile or the neighbor brings the work.",
+          "Then spend your time on the source that pays. If the page brings visits but no forms, the page is the problem, not the market. If the profile brings calls you miss, the phone is the problem.",
+          "The [home service marketing](/home-service-business-marketing) page covers the full plan for remodelers.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Are paid lead services worth it for kitchen remodels?",
+        a: "Usually not for full kitchens. Shared leads go to several contractors at once, and homeowners use them to collect quotes. A referral or a search visitor is further along before they contact you.",
+      },
+      {
+        q: "How much should a kitchen page say about price?",
+        a: "Give a range and explain what moves it: size, cabinets, layout changes, permits and finishes. A range filters out mismatched leads without turning your page into a quote.",
+      },
+      {
+        q: "Do I need a separate bathroom page?",
+        a: "Yes, if you sell bathroom remodels. One page per project type matches how people search, and it lets each page answer its own questions.",
+      },
+      {
+        q: "How many photos do I need?",
+        a: "Six to twelve finished kitchens is enough to start, each with one line about the job: the town, the size and what changed. Add new ones as you finish work.",
+      },
+    ],
+    sources: [
+      {
+        label: "Google Search Essentials: use the words people search with in the page title and main heading",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Tips to improve local ranking: complete and accurate business information helps a profile show in local results",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/7091",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service marketing", href: "/home-service-business-marketing" },
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["contractor-service-area-pages-without-doorway-pages", "contractor-website-not-getting-leads"],
+  },
+  {
+    slug: "contractor-website-not-getting-leads",
+    published: true,
+    market: "All markets",
+    marketHref: "/contractor-seo",
+    trade: "Website",
+    tradeHref: "/website-design-for-contractors",
+    title: "Contractor Website Not Getting Leads",
+    description:
+      "Traffic but no calls usually means the page is unclear, slow or hard to act on. Check these five things before you pay for more visitors.",
+    h1: "Contractor website not getting leads: five things to check first",
+    dek: "More traffic will not fix a page that never asks for the call. Fix the page before you spend a dollar on ads.",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    readMinutes: 6,
+    takeaways: [
+      "Test the contact form yourself every week. A form that sends mail nowhere is the most common quiet failure.",
+      "The first screen must say what you do, where you work, and how to call.",
+      "Google's Core Web Vitals thresholds are 2.5 seconds, 200 milliseconds and 0.1.",
+      "Ask every caller how they found you, because most leads never fill in a form.",
+    ],
+    sections: [
+      {
+        id: "form",
+        h2: "Start with the form",
+        paras: [
+          "Before you blame the market, send a test enquiry through your own form. Then check the inbox it goes to, including the spam folder, and call the number on the page.",
+          "A form that sends mail to an address nobody reads is the most common quiet failure on a contractor site. The page looks fine, the visitor is happy, and the job never reaches you. Test it every Monday. It takes two minutes.",
+          "Then count the fields. A name, a phone number and a short description of the job are enough. Every extra field loses a few people, and none of them help you quote.",
+        ],
+      },
+      {
+        id: "first-screen",
+        h2: "The first screen has one job",
+        paras: [
+          "A visitor should know three things before scrolling: what you do, where you do it and how to reach you. Put a tap-to-call button in the top corner and keep it there.",
+          "Write the heading in the words a customer uses. \"Kitchen and bath remodeling in Round Rock\" tells a homeowner they are in the right place. \"Crafting spaces, building dreams\" does not.",
+          "Then show proof above the fold: a photo of your own work, your licence and insurance line, and a review count you can link to. Proof does more work than any headline.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "The page has to load on a phone",
+        paras: [
+          "Google's [Core Web Vitals guide](https://web.dev/articles/vitals) sets three thresholds: largest contentful paint within 2.5 seconds, interaction to next paint at 200 milliseconds or less, and cumulative layout shift at 0.1 or less. A homeowner on a phone in a driveway will not wait for a hero video.",
+          "Compress your photos before you upload them. One sharp photo of a finished job loads faster than a slider of five, and it looks more like a local business.",
+          "Test the site on a phone using mobile data, not office wifi. That is the connection your customer has.",
+        ],
+      },
+      {
+        id: "trust",
+        h2: "Proof a stranger can check",
+        paras: [
+          "A homeowner who has never heard of you checks four things: your licence, your insurance, your photos and your reviews. Put all four where they can be found in one scroll.",
+          "Link the review section to your Google profile so the visitor can read the real thing. Do not write testimonials yourself, and do not use a stock photo of a model in a hard hat.",
+          "Say where you work. A short line about the towns you cover answers the question every visitor has and helps your local search at the same time.",
+        ],
+      },
+      {
+        id: "track",
+        h2: "Know what happens after the visit",
+        paras: [
+          "Most contractor leads never fill in a form. They call, or they mean to call and get distracted. Without a way to count calls, you cannot tell whether the page is broken or simply quiet.",
+          "Use one number for the site and ask every caller how they found you. Write the answer next to the job. That simple habit tells you more than any dashboard.",
+          "If the page gets visitors and the phone stays quiet, the page is asking for too little. Add one clear next step to every section, not just the top and the bottom.",
+        ],
+      },
+      {
+        id: "hour",
+        h2: "If you have one hour",
+        paras: [
+          "Fix the form, then the phone. Send a test enquiry and check that it lands. Ring the number on the page from a phone that is not yours and see how long it takes to answer.",
+          "Then read your first screen out loud. If it does not say what you do and where you work, rewrite the heading in the words a customer uses.",
+          "Last, add one line of proof above the fold: your licence, your insurance or a photo of a finished job. That is an hour of work, and it usually does more for leads than a full redesign.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and maintains contractor websites that ask for the call. One page per service, your own photos, a tested form, a phone button that works and a page that loads on a phone.",
+          "The plan is $297 a month with no setup fee and no long contract. It includes the site, hosting, edits and the text back when you cannot answer. You keep the domain and the content.",
+          "The [website design](/website-design-for-contractors) page shows what is included, and the [contractor SEO](/contractor-seo) page covers the search work.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Should I buy ads if my site gets no leads?",
+        a: "No. Ads send more people to the same page. Fix the form, the first screen and the phone button first, then spend. Otherwise you pay for visitors who leave.",
+      },
+      {
+        q: "How many pages does a contractor site need?",
+        a: "Start with a home page, one page per main service, a short about page, a contact page and a page for each town you really work in. Six to twelve pages covers most small contractors.",
+      },
+      {
+        q: "Do I need a blog on my site?",
+        a: "Not at first. A service page that answers real questions does more for leads. Add posts when you have questions worth answering in detail, like a storm, a permit change or a new service.",
+      },
+      {
+        q: "Why does my site look fine but get no calls?",
+        a: "Usually one of three things: the form is broken, the page never asks for the call, or the visitor cannot tell what you do in the first screen. Test all three before you change the design.",
+      },
+    ],
+    sources: [
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+      {
+        label: "Google Search Essentials: the technical requirements and key best practices",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: ["contractor-website-speed-core-web-vitals", "how-to-get-kitchen-remodel-leads"],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);
