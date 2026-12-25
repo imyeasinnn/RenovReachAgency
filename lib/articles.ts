@@ -2931,7 +2931,7 @@ export const articles: Article[] = [
     dateModified: "2026-12-25",
     readMinutes: 7,
     takeaways: [
-      "86.8% of Laredo residents age 5 and over speak a language other than English at home, per Census QuickFacts.",
+      "Census QuickFacts counts 86.8% of Laredo residents age 5 and over as speaking a language other than English at home.",
       "The City of Laredo publishes its electrical permit application with a Spanish version, and states that permits must be obtained by a licensed professional.",
       "Texas requires non-exempt electrical work to be performed through a licensed electrical contractor, and TDLR lets a homeowner check a licence.",
       "Build one service page per job in each language, written by a person, not a raw translation.",
@@ -2941,8 +2941,8 @@ export const articles: Article[] = [
         id: "the-number",
         h2: "Start with the number, not with a hunch",
         paras: [
-          "The Census Bureau's QuickFacts page for Laredo reports that 86.8% of residents age 5 and over speak a language other than English at home, in the 2020-2024 estimates. The same page lists 95.1% of residents as Hispanic or Latino and a population estimate of 269,515 for July 2025.",
-          "That does not mean every customer wants a Spanish page. It means a large share of your neighbors read and search in Spanish, or move between the two languages in one conversation. An electrical company with an English-only website misses those searches.",
+          "The Census Bureau's QuickFacts page for Laredo, using 2020-2024 estimates, reports 86.8% of residents age 5 and over speaking a language other than English at home. It also lists 95.1% of residents as Hispanic or Latino and puts the July 2025 population estimate at 269,515.",
+          "Not every homeowner will ask for a Spanish page, of course. But when 86.8% of residents age 5 and over speak a language other than English at home, many of your callers search in Spanish or switch between the two languages in one conversation. An electrical company with an English-only website misses those searches.",
           "The good news is that the work is the same. What changes is the wording, the page structure and the words a customer uses to describe a problem.",
         ],
       },
@@ -3437,7 +3437,7 @@ export const articles: Article[] = [
         id: "wind",
         h2: "What wind zone the county sits in",
         paras: [
-          "The Texas Department of Insurance's [windstorm map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html) puts Corpus Christi in the Inland I zone, where structures are subject to a 120 mph 3-second gust design wind speed. Communities in the seaward zone, such as Port Aransas, are listed at 130 mph.",
+          "On the Texas Department of Insurance's [windstorm map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html), Corpus Christi falls in the Inland I zone. Structures there are designed for a 120 mph gust measured over three seconds, and the map lists 130 mph for seaward communities like Port Aransas.",
           "That is a local detail worth putting on the page. It is also a question to ask before you quote: where is the house, and what has to hold the equipment down when the next storm arrives? The answer changes the pad, the mounting and the price.",
         ],
       },
@@ -3565,8 +3565,8 @@ export const articles: Article[] = [
         id: "wind",
         h2: "The local facts to quote",
         paras: [
-          "The Texas Department of Insurance's [windstorm map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html) puts Corpus Christi in the Inland I zone, where structures are subject to a 120 mph 3-second gust design wind speed. Communities in the seaward zone, such as Port Aransas, are listed at 130 mph.",
-          "TDI's [windstorm inspection guidance](https://tdi.texas.gov/tips/need-windstorm-inspection.html) states that most new construction, roof replacements and major repairs need an inspection and a certificate of compliance. It explains that a WPI-8 covers work in progress while a WPI-8-E covers completed work, and that roof repairs under 100 square feet that do not involve the decking do not need an inspection.",
+          "The Texas Department of Insurance maps Corpus Christi to Inland I on its [windstorm map for Nueces County](https://www.tdi.texas.gov/wind/maps/nueces.html), the zone with a 120 mph design wind speed for a 3-second gust. Seaward communities on the coast, Port Aransas among them, sit in a zone rated at 130 mph.",
+          "According to TDI's [windstorm inspection guidance](https://tdi.texas.gov/tips/need-windstorm-inspection.html), most new construction, roof replacements and major repairs call for an inspection and a certificate of compliance. The page also notes that a WPI-8 applies to work in progress and a WPI-8-E to finished work, and that a roof repair stays exempt when it covers less than 100 square feet and leaves the decking untouched.",
           "Put those facts on a page a homeowner can check. They are published by the state, they apply to the house down the street, and they give a remodeler a reason to talk about wind-rated work without making a single invented claim.",
         ],
       },
@@ -3614,7 +3614,7 @@ export const articles: Article[] = [
     faqs: [
       {
         q: "Does a roofing or exterior repair need a windstorm inspection?",
-        a: "The Texas Department of Insurance states that most new construction, roof replacements and major repairs need an inspection and a certificate of compliance. Roof repairs under 100 square feet that do not involve the decking are listed as work that does not need an inspection.",
+        a: "TDI states that most new construction, roof replacements and major repairs need an inspection and a certificate of compliance. A roof repair can skip the inspection only when it is under 100 square feet and the decking is not part of the job.",
       },
       {
         q: "What wind speed applies in Corpus Christi?",
