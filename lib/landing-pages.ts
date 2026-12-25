@@ -30,7 +30,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Contractor SEO",
     eyebrow: "Contractor SEO",
-    title: "Contractor SEO Services for Home-Service Businesses",
+    title: "Contractor SEO Services for Home Services",
     h1: "Contractor SEO that brings in quote requests, not just visits",
     description:
       "SEO for contractors: service pages, local search, Google Business Profile work and weekly content that helps homeowners find your business and call.",
@@ -89,7 +89,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Contractor Website Design",
     eyebrow: "Website design",
-    title: "Website Design for Contractors and Home Services",
+    title: "Website Design for Contractors",
     h1: "Website design for contractors that turns visitors into booked jobs",
     description:
       "Contractor website design and development: fast, mobile-first sites with service pages, quote forms, click-to-call and hosting in one $297 monthly plan.",
@@ -149,7 +149,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Plumber Marketing",
     eyebrow: "Plumber marketing",
-    title: "Plumber Marketing: More Calls, Fewer Missed Jobs",
+    title: "Plumber Marketing for More Booked Jobs",
     h1: "Marketing for plumbers who cannot afford to miss a call",
     description:
       "Plumber marketing that combines a fast website, local SEO, missed-call text-back and automated review requests for one monthly price.",
@@ -207,7 +207,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "HVAC Marketing",
     eyebrow: "HVAC marketing",
-    title: "HVAC Marketing for Every Heating and Cooling Season",
+    title: "HVAC Marketing for Every Season",
     h1: "HVAC marketing built around peak season and slow weeks",
     description:
       "HVAC marketing with local SEO, seasonal service pages, missed-call text-back, review requests and a CRM for heating and cooling companies.",
@@ -265,7 +265,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Electrician Marketing",
     eyebrow: "Electrician marketing",
-    title: "Marketing for Electricians: More Qualified Calls",
+    title: "Electrician Marketing for More Qualified Calls",
     h1: "Marketing for electricians, from panel upgrades to rewires",
     description:
       "Electrician marketing with a professional website, local SEO, quote forms, missed-call text-back and automated review requests.",
@@ -323,7 +323,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Roofing Marketing",
     eyebrow: "Roofing marketing",
-    title: "Roofing Company Marketing: More Qualified Leads",
+    title: "Roofing Company Marketing for Qualified Leads",
     h1: "Marketing for roofing companies in storm season and slow months",
     description:
       "Roofing marketing with service pages, local SEO, storm-season content, quote forms, missed-call text-back and review requests.",
@@ -381,7 +381,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Local SEO Services",
     eyebrow: "Local SEO",
-    title: "Local SEO Services for US Home-Service Businesses",
+    title: "Local SEO Services for US Contractors",
     h1: "Local SEO services that make nearby customers find you",
     description:
       "Local SEO for contractors: Google Business Profile optimization, Google Maps profile work, local pages, citations, reviews and monthly reporting.",
@@ -439,7 +439,7 @@ export const servicePages: LandingPage[] = [
     kind: "service",
     navLabel: "Home Service Marketing",
     eyebrow: "Home service marketing",
-    title: "Home Service Business Marketing: One Simple Plan",
+    title: "Home Service Marketing: One Simple Plan",
     h1: "Marketing for home-service businesses that do not have a marketing team",
     description:
       "Home service business marketing: website, local SEO, weekly content, missed-call text-back, review requests, forms and CRM for $297 a month.",

@@ -79,7 +79,7 @@ export const articles: Article[] = [
     ...indianapolis,
     trade: "Plumbing",
     tradeHref: "/plumber-marketing",
-    title: "Frozen Pipe Calls in Indianapolis | Plumber SEO",
+    title: "Frozen Pipe Calls in Indianapolis",
     description:
       "Indianapolis gets its first hard freeze in early November. Here is the page, profile and text-back setup that turns frozen pipe searches into booked work.",
     h1: "Frozen and burst pipes in Indianapolis: how plumbers get the call",
@@ -1156,7 +1156,7 @@ export const articles: Article[] = [
     ...elPaso,
     trade: "Plumbing",
     tradeHref: "/plumber-marketing",
-    title: "Plumber Marketing in El Paso: Slab Leaks and Scale",
+    title: "Plumber Marketing in El Paso: Slab Leaks",
     description:
       "El Paso water is hard, homes sit on slabs, and the first freeze comes in November. Here are the plumbing pages and profile work that win those searches.",
     h1: "Plumbing marketing in El Paso: slab leaks, scale and the first freeze",
@@ -1281,7 +1281,7 @@ export const articles: Article[] = [
     ...corpusChristi,
     trade: "Roofing",
     tradeHref: "/roofing-company-marketing",
-    title: "Roofing SEO in Corpus Christi: Salt Air and Wind",
+    title: "Coastal Roofing SEO in Corpus Christi",
     description:
       "Corpus Christi roofs face salt spray, a 120 mph design wind and windstorm insurance rules. Here are the pages and proof that win coastal roofing jobs.",
     h1: "Roofing marketing in Corpus Christi: salt air, wind and insurance",
@@ -1543,7 +1543,7 @@ export const articles: Article[] = [
     ...corpusChristi,
     trade: "Plumbing",
     tradeHref: "/plumber-marketing",
-    title: "Plumber Marketing in Corpus Christi: Hard Water",
+    title: "Plumber Marketing in Corpus Christi",
     description:
       "Corpus Christi water is very hard at 236 mg/L, and storm rain finds weak cleanouts. Here are the plumbing pages and proof that win Coastal Bend calls.",
     h1: "Plumbing marketing in Corpus Christi: hard water, sewers and storms",
@@ -1675,7 +1675,7 @@ export const articles: Article[] = [
     ...enid,
     trade: "Roofing",
     tradeHref: "/roofing-company-marketing",
-    title: "Roofing SEO in Enid, OK: Hail, Wind and Permits",
+    title: "Roofing SEO in Enid, OK: Hail and Wind",
     description:
       "Enid averages five or more hail days a year, and roofers need a city permit and a state registration. Here are the pages and proof that win the work.",
     h1: "Roofing marketing in Enid: hail, wind and a new state rule",
@@ -1814,7 +1814,7 @@ export const articles: Article[] = [
     ...enid,
     trade: "HVAC",
     tradeHref: "/hvac-marketing",
-    title: "HVAC Marketing in Enid, OK: Heat, Freeze, Permits",
+    title: "HVAC Marketing in Enid, OK: Heat and Freeze",
     description:
       "Enid sees 80 days above 90°F and 85 nights below freezing a year. Here are the HVAC pages, permit rules and licence proof that win those calls.",
     h1: "HVAC marketing in Enid: long summers, hard freezes and a permit step",
@@ -1948,7 +1948,7 @@ export const articles: Article[] = [
     ...enid,
     trade: "Plumbing",
     tradeHref: "/plumber-marketing",
-    title: "Plumber SEO in Enid, OK: Groundwater and Freezes",
+    title: "Plumber SEO in Enid, OK: Water and Freezes",
     description:
       "Enid water comes from 124 groundwater wells, and the county freezes on 85 nights a year. Here are the plumbing pages, permit rules and proof that win calls.",
     h1: "Plumbing marketing in Enid: well water, lead and hard freezes",
@@ -2197,7 +2197,7 @@ export const articles: Article[] = [
     marketHref: "/local-seo-services",
     trade: "Local SEO",
     tradeHref: "/local-seo-services",
-    title: "Google Business Profile for Contractors: The Basics",
+    title: "Google Business Profile for Contractors",
     description:
       "Verify the profile, complete the hours and services, answer reviews and expect edits to take up to 30 days. A plain guide for contractors and their teams.",
     h1: "Google Business Profile for contractors: the parts that move the needle",
@@ -2322,7 +2322,7 @@ export const articles: Article[] = [
     marketHref: "/local-seo-services",
     trade: "Reviews",
     tradeHref: "/services#google-review-automation",
-    title: "Contractor Review Requests Without Fake Reviews",
+    title: "Review Requests Without Fake Reviews",
     description:
       "The FTC rule bans buying or selling fake reviews. Here is how contractors ask for real reviews by text, reply to them and show them without breaking the rules.",
     h1: "Review requests for contractors: ask honestly, show the proof",
@@ -2684,9 +2684,9 @@ export const articles: Article[] = [
     ...indianapolis,
     trade: "Electrical",
     tradeHref: "/electrician-marketing",
-    title: "Panel Upgrade SEO in Indianapolis | Electrician Marketing",
+    title: "Panel Upgrade SEO in Indianapolis",
     description:
-      "Indianapolis requires an electrical permit for work on a power distribution system. Here are the panel upgrade pages, licence proof and answers that win those searches.",
+      "Indianapolis requires an electrical permit for work on a power distribution system. Here are the panel upgrade pages and answers that win those searches.",
     h1: "Electrical panel upgrades in Indianapolis: how electricians rank for the search",
     dek: "A home inspector flags an old panel, or a homeowner adds a heat pump or an EV charger. The next search is for a 200-amp upgrade.",
     datePublished: "2026-12-25",
@@ -2803,7 +2803,7 @@ export const articles: Article[] = [
     ...indianapolis,
     trade: "Remodeling",
     tradeHref: "/home-service-business-marketing",
-    title: "Basement Remodel SEO in Indianapolis | Remodeler Marketing",
+    title: "Basement Remodel SEO in Indianapolis",
     description:
       "Indianapolis basements sit below grade beside unheated space. Here are the pages, permit steps and photos that turn basement searches into signed quotes.",
     h1: "Basement projects in Indianapolis: turning searches into quotes",
@@ -2922,9 +2922,9 @@ export const articles: Article[] = [
     ...laredo,
     trade: "Electrical",
     tradeHref: "/electrician-marketing",
-    title: "Bilingual Electrician Pages in Laredo, TX | SEO Guide",
+    title: "Bilingual Electrician Pages in Laredo, TX",
     description:
-      "Laredo prints its electrical permit application in English and Spanish. Here is how an electrician builds service pages for a city that searches in both languages.",
+      "Laredo prints its electrical permit application in English and Spanish. Here is how an electrician builds service pages for a bilingual city.",
     h1: "Electrician marketing in Laredo: English and Spanish service pages",
     dek: "Most residents speak Spanish at home, and the city prints its electrical permit form in both languages. Your pages should match the customer in front of you.",
     datePublished: "2026-12-25",
@@ -3041,9 +3041,9 @@ export const articles: Article[] = [
     ...laredo,
     trade: "Remodeling",
     tradeHref: "/home-service-business-marketing",
-    title: "Project Photos That Win Trust in Laredo | Remodeler SEO",
+    title: "Project Photos That Win Trust in Laredo",
     description:
-      "Laredo homeowners compare remodelers on proof. Here is how real project photos, captions in two languages and a clear permit story turn browsing into signed quotes.",
+      "Laredo homeowners compare remodelers on proof. Here is how real project photos, bilingual captions and a clear permit story turn browsing into signed quotes.",
     h1: "Remodeling marketing in Laredo: using project photos to win trust",
     dek: "Nobody hires a remodeler from a paragraph. In a city where most households speak Spanish at home, the proof has to be seen and understood at a glance.",
     datePublished: "2026-12-25",
@@ -3159,7 +3159,7 @@ export const articles: Article[] = [
     ...elPaso,
     trade: "Electrical",
     tradeHref: "/electrician-marketing",
-    title: "EV Charger Installation SEO in El Paso | Electrician",
+    title: "EV Charger Installation SEO in El Paso",
     description:
       "El Paso Electric credits overnight charging. Here are the EV charger pages, permit steps and licence proof an El Paso electrician needs to win the job.",
     h1: "Electrician marketing in El Paso: ranking for EV charger installation",
@@ -3293,7 +3293,7 @@ export const articles: Article[] = [
     ...elPaso,
     trade: "Remodeling",
     tradeHref: "/home-service-business-marketing",
-    title: "El Paso Service Area Pages for Remodelers | SEO Guide",
+    title: "Service Area Pages for El Paso Remodelers",
     description:
       "El Paso covers 258 square miles. Here is how remodelers write service area pages for the parts of town they work in without creating doorway pages.",
     h1: "Remodeling marketing in El Paso: service area pages that are not duplicates",
@@ -3410,7 +3410,7 @@ export const articles: Article[] = [
     ...corpusChristi,
     trade: "Electrical",
     tradeHref: "/electrician-marketing",
-    title: "Generator Installation SEO in Corpus Christi | Electrician",
+    title: "Generator Installation SEO in Corpus Christi",
     description:
       "Hurricane season runs June to November. Here are the standby generator pages, transfer switch facts, permit steps and licence proof that win those searches.",
     h1: "Electrician marketing in Corpus Christi: ranking for generator installation",
@@ -3546,9 +3546,9 @@ export const articles: Article[] = [
     ...corpusChristi,
     trade: "Remodeling",
     tradeHref: "/home-service-business-marketing",
-    title: "Storm-Resistant Remodeling SEO in Corpus Christi",
+    title: "Storm-Resistant Remodel SEO in Corpus Christi",
     description:
-      "Wind zones, connectors and inspection certificates are local facts a remodeler can build on. Here is how storm-resistant upgrade pages win searches in Corpus Christi.",
+      "Wind zones, connectors and inspection certificates are local facts a remodeler can use. Here is how storm-resistant pages win searches in Corpus Christi.",
     h1: "Remodeling marketing in Corpus Christi: marketing storm-resistant upgrades",
     dek: "Homeowners here ask two questions about every exterior project: what will the wind do, and what will the salt air do? Answer both on the page.",
     datePublished: "2026-12-25",
@@ -3669,7 +3669,7 @@ export const articles: Article[] = [
     ...enid,
     trade: "Electrical",
     tradeHref: "/electrician-marketing",
-    title: "Electrician Website Tips for Enid, OK | Electrician SEO",
+    title: "Electrician Website Tips for Enid, OK",
     description:
       "Oklahoma requires electricians to show a licence number in advertising. Here is what an Enid electrician's small website needs to win calls.",
     h1: "Electrician marketing in Enid: what a small business website needs",
@@ -3787,7 +3787,7 @@ export const articles: Article[] = [
     ...enid,
     trade: "Remodeling",
     tradeHref: "/home-service-business-marketing",
-    title: "Turning Referrals Into Leads Online in Enid | Remodeler SEO",
+    title: "Turning Referrals Into Leads in Enid, OK",
     description:
       "In a city where most people stay for years, referrals are the engine. Here is how an Enid remodeler makes a word-of-mouth recommendation easy to find and trust.",
     h1: "Remodeling marketing in Enid: getting referrals to find you online",
