@@ -14,17 +14,29 @@ function relatedLink(slug: string) {
   return page ? { href: `/${page.slug}`, label: page.navLabel } : null;
 }
 
+// Trade pages that list the guides written for that trade.
+const tradePageSlugs = new Set([
+  "plumber-marketing",
+  "hvac-marketing",
+  "electrician-marketing",
+  "roofing-company-marketing",
+]);
+
 export function LandingPageView({ page }: { page: LandingPage }) {
   const isCity = page.kind === "city";
   const otherPages = isCity ? servicePages : cityPages;
   const related = page.related.map(relatedLink).filter((item) => item !== null);
   const headingOther = isCity ? "Services" : "Cities we serve remotely";
-  // Articles for this market, so a city page links to the guides that answer
-  // the questions customers ask there. Nothing is listed for a market with no
-  // published guide yet.
-  const guides = isCity
-    ? publishedArticles.filter((article) => article.market === page.navLabel).slice(0, 5)
-    : [];
+  // Articles for this market or trade, so a city or trade page links to the
+  // guides that answer the questions customers ask there. Nothing is listed
+  // when no published guide matches yet.
+  const guides = (
+    isCity
+      ? publishedArticles.filter((article) => article.market === page.navLabel)
+      : tradePageSlugs.has(page.slug)
+        ? publishedArticles.filter((article) => article.tradeHref === `/${page.slug}`)
+        : []
+  ).slice(0, 5);
 
   return (
     <>
@@ -166,7 +178,9 @@ export function LandingPageView({ page }: { page: LandingPage }) {
 
             {guides.length > 0 ? (
               <div className="rounded-2xl border border-line bg-card/60 p-6">
-                <h2 className="text-[0.95rem] font-semibold text-ink">Guides for this market</h2>
+                <h2 className="text-[0.95rem] font-semibold text-ink">
+                  {isCity ? "Guides for this market" : "Guides for this trade"}
+                </h2>
                 <ul className="mt-3 grid gap-2.5">
                   {guides.map((article) => (
                     <li key={article.slug}>
