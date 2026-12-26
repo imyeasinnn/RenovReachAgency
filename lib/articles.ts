@@ -4859,6 +4859,586 @@ export const articles: Article[] = [
       "contractor-service-area-pages-without-doorway-pages",
     ],
   },
+  {
+    slug: "how-to-get-more-pest-control-customers",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Pest Control",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Get More Pest Control Customers",
+    description:
+      "A pest control owner's plan for more booked jobs: the map profile, the pest pages, the plan sale and the follow-up that turns one treatment into a year.",
+    h1: "How to get more pest control customers without buying shared leads",
+    dek: "Most pest calls start with a pest, not with your company name. These eight fixes put you in front of that search.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 8,
+    takeaways: [
+      "A homeowner searches the pest, not the trade. Write one page per pest, in the words they use.",
+      "The map profile brings more pest calls than the website. Fill every field, add services and post photos of real jobs.",
+      "One treatment is a one-time sale. Sell the plan, and say in plain words where the plan stops.",
+      "A missed call is a lost route. Text back in under a minute and you keep the job your competitor answers second.",
+    ],
+    sections: [
+      {
+        id: "pest-first",
+        h2: "The search starts with a pest, not with your company",
+        paras: [
+          "Nobody wakes up wanting pest control. They wake up to droppings under the sink, wings on a windowsill or a wasp nest over the door. So the first search is about the pest: what it is, whether it is serious and what it costs to stop it.",
+          "If your only page says \"pest control services,\" you are waiting for a search that happens later, after the homeowner has already picked a name. You want to be the name they find while they are still working out what they have.",
+          "That changes what you write and where you point your time. Not more posts about your company. Pages that answer the pest question, in the words a worried homeowner types.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Here is the short version. Score your own setup against each line.",
+        ],
+        bullets: [
+          "Your Google Business Profile uses the pest control category, lists every treatment you offer and shows real hours.",
+          "One page per pest: termites, bed bugs, cockroaches, rodents, ants, wasps, mosquitoes, fleas.",
+          "Each pest page says what the signs are, what the treatment includes, how long it takes and what changes the price.",
+          "Each of those pages links to the town pages and to the plan page.",
+          "A page that sells your recurring plan, separate from the one-off treatment page.",
+          "A review request after every visit, sent from the truck, not from the office a week later.",
+          "A text back within a minute when a call goes unanswered, with a booking link.",
+          "Photos of your own trucks, techs and treatments on the profile, added every week.",
+        ],
+      },
+      {
+        id: "map",
+        h2: "Win the map before you touch the website",
+        paras: [
+          "Pest searches are urgent and close to home, so Google answers most of them with the map pack first. The map is built from your Business Profile, not from your site, and it is free to fix.",
+          "Start with the category. Set pest control as the main category and add the extras that match your work. Then open the services list and put in every treatment you sell, with a short price note or a range where you can. Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) are strict about names and addresses: use the name on your licence, not a keyword, and do not use a virtual office you do not staff.",
+          "Then add photos that prove you are a real company in that town: trucks with your name, a tech at a door, a treated crawlspace with the job named. Ten new photos a month does more than one big upload in January.",
+          "Check the hours. If you do not answer at 2am, do not claim 24 hours. A homeowner who calls a false 24-hour line and gets voicemail calls the next company and never comes back.",
+        ],
+      },
+      {
+        id: "pest-pages",
+        h2: "One page per pest, written for the symptom",
+        paras: [
+          "A pest page has one job: let a scared homeowner decide you know what you are doing. Write it in this order.",
+        ],
+        bullets: [
+          "The sign they are looking at, in the first line.",
+          "What it usually means, and how urgent it is. Say plainly when it is not urgent.",
+          "What your treatment includes: the product type, the number of visits, the follow-up window.",
+          "How long a normal job takes, from call to finished treatment.",
+          "What changes the price: square footage, number of structures, access, the pest.",
+          "What the homeowner should do before you arrive, and what to do after.",
+          "Three photos from real jobs of that pest.",
+        ],
+      },
+      {
+        id: "season",
+        h2: "Publish on the pest calendar",
+        paras: [
+          "Pest demand is seasonal and predictable. Write and publish ahead of the season, not during it, because a page needs weeks before it ranks.",
+        ],
+        bullets: [
+          "Late winter: termite swarm season, before the first swarm.",
+          "Early spring: ants, and mosquito plan sign-ups before the first warm weekend.",
+          "Late spring to summer: wasps and mosquitoes at their peak.",
+          "Early autumn: rodents moving in, and the first mice-in-the-house searches.",
+          "Any time: bed bugs, which follow travel and do not keep a season.",
+        ],
+      },
+      {
+        id: "plan",
+        h2: "Sell the plan, not the one-off",
+        paras: [
+          "A one-off treatment pays for the truck. A plan pays for the year, and it keeps the customer off the phone with your competitor next spring. So build a page that sells the plan on its own, separate from the page that sells a single treatment.",
+          "On that page, say exactly what the plan covers: how many visits, the inside and outside work, the callback window between visits, what happens if the pest comes back. Then say where the plan stops. A plan that sounds unlimited invites the argument you cannot win in month four.",
+          "Show the price or the starting price. Pest control is a recurring charge, and a homeowner comparing two companies will pick the one that told them the number without a phone call.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews from plan customers, all year",
+        paras: [
+          "Reviews are the second thing a homeowner checks after the map, and plan customers are the best source, because you see them four times a year. Ask after the first visit, when the problem clearly stopped, and ask again after a renewal.",
+          "Send the request by text before the tech leaves the driveway. A link that opens the review box directly gets far more responses than an email that arrives on Tuesday.",
+          "Reply to every review, including the bad ones, in two lines: what happened and what you did. Never buy reviews, never write one yourself and never offer a discount for one. Google removes fake reviews and the penalty lands on the profile you need.",
+        ],
+      },
+      {
+        id: "missed-call",
+        h2: "The missed call is where the route leaks",
+        paras: [
+          "Pest calls are short and urgent. The homeowner with a wasp nest over the front door calls three companies in ten minutes and books the first one that answers. If your techs are under a house, those calls go unanswered at exactly the busiest hour.",
+          "An automatic text back fixes most of this. The caller gets a message in under a minute with your name, a short line about the pest and a link to book a visit. Because they texted first, you also get a number you can call back the moment the job ends.",
+          "Set the text to go out in under 60 seconds, and keep it short. Long messages read like marketing and get ignored.",
+        ],
+      },
+      {
+        id: "neighbours",
+        h2: "Work the street you just treated",
+        paras: [
+          "Pests do not stop at a fence. The house next door to a rodent or cockroach job has the same problem, on the same weekend, at the same level of worry. That makes the street you just left your cheapest market.",
+          "Leave a door hanger with your name, the pest you treated and a booking code, and put the same street in your Google Business Profile post that week. When someone on that street searches the pest, your name already looks familiar.",
+          "The same idea works one level up: property managers, realtors and restaurants. A single restaurant account can be worth more than a month of one-off house calls, and it renews without a new ad.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "Some of the loudest advice costs money and brings the wrong caller:",
+        ],
+        bullets: [
+          "Shared leads from a marketplace. You pay for the same phone number as three competitors, and the homeowner picks on price.",
+          "Paying for a listing on a directory that also sells the lead back to you.",
+          "Forty town pages with the same words and a new town name. Google's [Search Essentials](https://developers.google.com/search/docs/essentials) ask for pages made to help people.",
+          "Scare copy that promises a pest-free home forever. It is the fastest way to a complaint, and in some states a licensing problem.",
+          "Coupons that teach customers to wait for the next discount instead of booking now.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "If you have an hour, fix the profile: category, services, hours, ten photos. Then call your own number from a phone that is not yours and see what a customer hears.",
+          "If you have a week, write the three pest pages you get asked about most, and add a plan page with a real price. Link each pest page to the town pages you already have.",
+          "If you have a month, add the seasonal pages before the season, set the text back live and start asking for a review at every visit. That order puts the free wins first and the writing last, because the writing takes the longest to pay off.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds the site and the follow-up that pest companies need: one page per pest, town pages with real content, a plan page, the text back when you cannot answer, review requests after every visit and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. You keep the domain and the content. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service business marketing](/home-service-business-marketing) page shows what is included. If your site gets visits and no calls, read [contractor website not getting leads](/blog/contractor-website-not-getting-leads) first.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get more pest control customers?",
+        a: "Fix the map profile first, because most pest searches are answered with the map. Then write one page per pest in the words homeowners use, sell a recurring plan with a clear price, ask for a review after every visit and text back every missed call within a minute.",
+      },
+      {
+        q: "How long does pest control SEO take?",
+        a: "The map profile can move in a few weeks, mostly from reviews, photos and a correct category. A new pest page usually takes two to four months before it earns steady visits, and competitive pest terms in a big metro take longer. Anyone who promises page one in a month is guessing.",
+      },
+      {
+        q: "Is a pest control blog worth the time?",
+        a: "Only if each post answers a pest question someone actually searches, with a link to the treatment page for that pest. Ten posts like that beat fifty posts about company news. If you would rather spend the hours on the profile and the plan page, do that first.",
+      },
+      {
+        q: "Should I buy leads from Angi, Thumbtack or HomeAdvisor?",
+        a: "They can fill a slow week, but you are paying for a phone number that several companies also get, so the homeowner picks on price. Use them as a stopgap, not a plan, and never let a bought lead replace your own map and page work.",
+      },
+      {
+        q: "How many Google reviews does a pest control company need?",
+        a: "There is no number that wins. What matters is that reviews keep arriving and that recent ones are visible, so a homeowner sees activity this month rather than two years ago. Ten new reviews a month beats a hundred from 2023.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address and hours rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the technical requirements and key best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "pest-control-seo-checklist",
+      "garage-door-repair-marketing-ideas",
+      "contractor-website-not-getting-leads",
+    ],
+  },
+  {
+    slug: "pest-control-seo-checklist",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Pest Control",
+    tradeHref: "/contractor-seo",
+    title: "Pest Control SEO Checklist",
+    description:
+      "A pest control SEO checklist: the map profile, the pest pages, the seasonal posts and the technical fixes, in the order that moves rankings.",
+    h1: "Pest control SEO checklist: what moves the map and the calls",
+    dek: "Pest control SEO is not a list of tricks. It is a profile, a set of pest pages and a review habit, done in the right order.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 8,
+    takeaways: [
+      "Most pest searches are answered with the map pack. The profile is the first thing to fix and the cheapest.",
+      "One page per pest and one page per town you really work in. Not forty pages with the same words.",
+      "Reviews that keep arriving this month matter more than a big total count.",
+      "Speed, headings and a working contact form come before any paid tool.",
+    ],
+    sections: [
+      {
+        id: "two-places",
+        h2: "You rank in two places, and the map comes first",
+        paras: [
+          "On a pest search, Google shows the map pack above the ordinary results. The map is not built from your website. It is built from your Business Profile: category, services, hours, photos, reviews and how close you are to the person searching.",
+          "So pest control SEO is two jobs. Fix the profile so you show up on the map. Then build pages so you also show up in the results under it, for the homeowner who scrolls past the map.",
+          "Companies lose months on the second job while the first one is still broken. Start with the map.",
+        ],
+      },
+      {
+        id: "ten-point",
+        h2: "The ten-point checklist",
+        paras: [
+          "Check your own setup against each line and count the misses.",
+        ],
+        bullets: [
+          "Main category set to pest control, with the right extras for your work.",
+          "Every treatment you sell listed under Services, with a price note where you can.",
+          "Real hours, and a phone number that a person answers in business hours.",
+          "Ten new photos a month of trucks, techs and treated spaces.",
+          "A review request after every visit, and a reply to every review.",
+          "One page per pest, each linked to the plan page and to the town pages.",
+          "One page per town you actually work in, with local detail, not a copy of the last one.",
+          "The same name, address and phone on the site, the profile and the main directories.",
+          "A page that loads in about three seconds on a phone using mobile data.",
+          "One clear next step on every page: call, book or request a quote.",
+        ],
+      },
+      {
+        id: "category",
+        h2: "Get the category and the services right",
+        paras: [
+          "The category is the strongest lever you control. Pest control as the main category tells Google what you are; the extra categories tell it what else you do. Pick the extras that match work you would accept this week, not every category in the list.",
+          "Then fill the services list properly. Each service gets its own line with a short description, and a price or a starting price where you can give one. This list is what Google reads when someone searches a treatment rather than a company.",
+          "Read Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) once. Most suspensions come from a keyword in the business name, an address you do not staff or hours you do not keep.",
+        ],
+      },
+      {
+        id: "pest-pages",
+        h2: "One page per pest, one page per town",
+        paras: [
+          "These are two different pages and they must not be mixed. A pest page answers the pest question for anyone, in any town. A town page answers what is different about your town: the housing stock, the pests that show up there, the season, the areas you cover.",
+          "A pest page needs: the sign, what it means, what the treatment includes, how long it takes, what changes the price and three photos from real jobs. A town page needs: the neighbourhoods you serve, the pests you get called for there and one or two local details a competitor from three states away could not write.",
+          "Do not launch forty town pages with the same text and a new town name. Google's [Search Essentials](https://developers.google.com/search/docs/essentials) ask for pages made to help people, and thin copies of one page get filtered out.",
+        ],
+      },
+      {
+        id: "seasonal",
+        h2: "Publish on a pest calendar",
+        paras: [
+          "Pest searches follow the season, and the season is the same every year. That makes the content plan easy: write each page a few weeks before its season, then leave it alone and refresh the date once a year.",
+        ],
+        bullets: [
+          "January to February: termite swarm season, before the first swarm.",
+          "March to April: ants, and mosquito plans before the first warm weekend.",
+          "May to July: wasps and mosquitoes at peak.",
+          "September to October: rodents moving indoors.",
+          "All year: bed bugs, cockroaches and fleas, which follow travel, food and pets rather than weather.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews, on a schedule",
+        paras: [
+          "Reviews do two things at once: they move the map and they answer the homeowner's real question, which is whether you turn up and whether the pest stayed gone. Ask by text before the tech leaves, and send the link straight to the Google review box.",
+          "Reply to all of them. A two-line reply to a one-star review, saying what went wrong and what you changed, reads better to a homeowner than twenty perfect reviews with no replies.",
+          "Never buy reviews, never write one for a customer and never pay for one. Google removes them, and a profile with a penalty loses the map positions you paid for with years of work.",
+        ],
+      },
+      {
+        id: "technical",
+        h2: "The technical part, kept short",
+        paras: [
+          "Most technical work on a pest site comes down to four things. Compress the photos, because a gallery of straight-from-the-phone images is the usual cause of a slow page. Keep one heading structure, one H1 per page. Make the phone number text that a thumb can tap, not part of an image. And test the quote form every week.",
+          "Google's [Core Web Vitals guide](https://web.dev/articles/vitals) gives the numbers to aim at: the main image drawn within 2.5 seconds, the page responding within 200 milliseconds, and no jump in the layout while it loads.",
+          "Test on mobile data, not office wifi. Your customer is standing in a garage with one bar of signal.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These look like SEO and are not:",
+        ],
+        bullets: [
+          "Buying a list of links from a seller who emails you.",
+          "Spin articles: the same post rewritten ten times with a new town in the title.",
+          "Keyword stuffing in the business name or the footer.",
+          "A blog with three posts from 2022. Keep it current or take the link out of the menu.",
+          "Promising a pest-free home, which is a claim you cannot keep and, in some states, one you cannot legally make.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Hour one: category, services, hours, ten photos. Hour two: call your own number and send a test enquiry through the site form.",
+          "Week one: the review request process, and the text back for missed calls.",
+          "Month one: the three pest pages you get asked for most, plus the plan page with a real price.",
+          "Month two and after: the rest of the pest pages, then the town pages, each written from scratch, then the seasonal pages ahead of their season.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach does this work for home service companies: the site with one page per service and one per town, the profile fixes, a weekly post, the text back for missed calls, review requests, and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [contractor SEO](/contractor-seo) page covers the on-page side. For the demand side, read [how to get more pest control customers](/blog/how-to-get-more-pest-control-customers).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does pest control SEO take to work?",
+        a: "Profile fixes, especially reviews and photos, can move the map in a few weeks. A new pest page usually takes two to four months to earn steady visits. Big metro terms take longer, and no honest company can name a date.",
+      },
+      {
+        q: "Do I need a separate page for every pest?",
+        a: "Yes, for the pests you actually treat and get asked about. One page per pest lets you answer the search in the homeowner's words and link to the right treatment. Skip pests you do not treat, because the page will bring calls you cannot serve.",
+      },
+      {
+        q: "Is a Google Business Profile enough on its own?",
+        a: "It wins most of the urgent calls, but it is a rented asset: a suspension or a competitor edit can take it away. The site pages are yours. Run both, and make sure the name, phone and service area match on each.",
+      },
+      {
+        q: "Should pest control companies pay for Local Services Ads?",
+        a: "It can be a fast way to get calls, because you pay per lead and the badge needs a licence and insurance check. But it is ad spend, and the cost per booked job is set by your market, not by you. Fix the free map and pages first, then test ads with a small budget.",
+      },
+      {
+        q: "How many town pages should a pest control site have?",
+        a: "Only as many as you can write with real local detail, usually three to ten to start. Each page needs something a competitor could not copy: the housing, the pests you get called for there, the areas you cover. More thin pages do not help.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address and hours rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the technical requirements and key best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "how-to-get-more-pest-control-customers",
+      "garage-door-repair-marketing-ideas",
+      "contractor-service-page-seo-checklist",
+    ],
+  },
+  {
+    slug: "garage-door-repair-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Garage Doors",
+    tradeHref: "/home-service-business-marketing",
+    title: "Garage Door Repair Marketing Ideas",
+    description:
+      "Marketing ideas for a garage door business: symptom pages, the map profile, spring and opener searches, reviews and the follow-up that sells replacements.",
+    h1: "Garage door repair marketing ideas: where the calls really come from",
+    dek: "A broken spring is an emergency with a two-hour window. Most garage door companies lose that call before the phone rings.",
+    takeaways: [
+      "Homeowners search the symptom: a broken spring, a door that will not close, an opener that hums.",
+      "Write one page per symptom, with a tap-to-call button at the top and an honest note on what drives price.",
+      "Urgent repair calls are won on the map and on answer speed, not on a big ad budget.",
+      "The replacement and opener work is the second sale. Ask for it on the repair visit.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 8,
+    sections: [
+      {
+        id: "urgent",
+        h2: "The job is urgent and the search is specific",
+        paras: [
+          "A garage door fails in one of a few ways, and the homeowner can see exactly which. The door will not close, a spring snapped, the opener hums but nothing moves, a cable came off, the door came off the track, or the car is trapped inside.",
+          "So the search is not \"garage door company.\" It is the symptom, typed in a hurry, often with a phone in one hand. That is good news for a small company: the searches are specific, they happen close to home, and the homeowner picks speed over branding.",
+          "Everything below follows from that one fact.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score your own setup against each line.",
+        ],
+        bullets: [
+          "A map profile with garage door as the main category and both repair and installation listed.",
+          "One page per symptom: spring, opener, off track, cable, panel, door will not close.",
+          "A tap-to-call button at the top of every page, not just the footer.",
+          "A plain explanation of what changes the price, with a real range where you can give one.",
+          "Photos of your own finished jobs, with the town named in the caption.",
+          "Reviews asked for at the end of every job, before the van leaves.",
+          "A text back within a minute for calls you cannot answer.",
+          "A short follow-up on every repair that offers the replacement or opener quote.",
+        ],
+      },
+      {
+        id: "symptom-pages",
+        h2: "One page per symptom",
+        paras: [
+          "Search the symptom, not the trade. A homeowner with a snapped torsion spring wants to know one thing: can this be fixed today and what will it cost. A page titled \"Garage door services\" does not answer that in the first line.",
+          "Each symptom page should open with the symptom, then say what usually causes it, how urgent it is, what the repair involves and how long the visit takes. Add the two or three things that change the price: single or double door, torsion or extension spring, door weight and material, and access to the springs.",
+          "Do not invent a flat rate. A flat rate that you cannot hold costs you the job at the door and the review after it. Give a range, say what moves it, and promise an exact number on site.",
+        ],
+      },
+      {
+        id: "map",
+        h2: "The map decides most repair calls",
+        paras: [
+          "A driver with a car trapped in the garage searches on a phone and calls the first company that looks open and nearby. That is the map pack, and the map is built from your Business Profile.",
+          "Set garage door as the main category and list both repair and installation under Services. Use the name on your licence, not a keyword, and use an address you actually staff: Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177) treat virtual addresses and keyword names as grounds for suspension.",
+          "Then add proof. A photo of a torsion spring replacement with the town in the caption, a photo of a new door on a finished install, a photo of the van. Ten a month, every month. And check the hours: if nobody answers at 7pm, do not claim to be open at 7pm.",
+        ],
+      },
+      {
+        id: "answer",
+        h2: "Answer speed beats ad spend",
+        paras: [
+          "On an emergency search, the company that answers wins, even if it is third on the map. A homeowner with a door hanging off the track does not compare three quotes. They book the first human being.",
+          "So look at the leak before you look at ads. When a tech is up a ladder, calls go to voicemail, and voicemail at 4pm on a Friday is a lost job. An automatic text back in under a minute keeps the caller: your name, a line about the door and a link to book a time.",
+          "If you do run Google Ads, send emergency searches to a page with the phone number at the top and a short form, not to the home page. And tighten the radius. Paying to reach a repair forty minutes away usually loses money once you count the drive.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Photos and reviews at the point of decision",
+        paras: [
+          "A garage door is a visible purchase. Homeowners look at the neighbours' doors and at the photos on your page. Real photos of springs, cables, tracks and finished doors, taken on a phone in good light, beat stock images of a smiling technician.",
+          "Reviews matter more here than in most trades, because an emergency caller is letting a stranger into the garage while they are at home. Ask by text before you leave the driveway, and reply to every review. Never buy one and never write one yourself.",
+          "Put two or three reviews next to the call button on every symptom page, not on a testimonials page nobody opens.",
+        ],
+      },
+      {
+        id: "second-sale",
+        h2: "The second sale is the replacement",
+        paras: [
+          "A repair pays for the visit. A replacement door or a new opener pays for the month. The moment to sell it is the repair visit, because you are standing in front of a door you can see is at the end of its life.",
+          "Build a page for replacements and a page for openers. On each, explain the choices in plain words: insulated against uninsulated, steel against wood, belt drive against chain, and what a safety sensor check means. Use photos of doors you installed on houses like theirs.",
+          "Then follow up once, a week after the repair, with a short message: the door is working, here is what a replacement would cost when you are ready. One message, no sequence of ten.",
+        ],
+      },
+      {
+        id: "partners",
+        h2: "The referrals a garage door company already has",
+        paras: [
+          "Three groups send garage door work without any ad spend: realtors who need a door fixed before a closing, property managers with a row of rentals, and builders who need doors on new houses. None of them find you on Google.",
+          "Make one page for each group, with what you do for them and a single way to reach you. Then ask at the end of every job whether the customer knows a realtor or a landlord. That one question brings repeat work that does not depend on a ranking.",
+          "Ask for a review from these commercial customers too. A line about a closing saved in two days is worth more than five reviews about a spring.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong caller:",
+        ],
+        bullets: [
+          "Shared leads from a marketplace that sells the same number to several companies.",
+          "A slider of stock photos on the home page, which hides the phone number.",
+          "Forty town pages with the same words and a new town in the title. Google's [Search Essentials](https://developers.google.com/search/docs/essentials) ask for pages made to help people.",
+          "Coupons for a \"free service call\" that you then have to price back into the repair.",
+          "A chat bubble nobody watches. A homeowner with a broken door will not wait for a reply.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Hour one: category, services, hours and ten photos on the profile. Then call your own number and check what a customer hears.",
+          "Week one: the three symptom pages for the jobs you get most, each with the phone number at the top, a price note and three photos.",
+          "Month one: the text back, the review request at every job, and a replacement page with real installed doors.",
+          "Month two and after: the remaining symptom pages, one page for realtors and property managers, and a short seasonal push before winter, when doors start to fail.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds this for garage door and other home service companies: one page per symptom, a page for replacements and openers, the map profile fixes, a weekly post, the text back when you are on a ladder, review requests and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service business marketing](/home-service-business-marketing) page shows what is included. For the map profile in detail, read [Google Business Profile for contractors](/blog/google-business-profile-for-contractors).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do garage door companies get more calls?",
+        a: "Answer faster than the next company and be easy to find for the symptom the homeowner has. That means a complete map profile, one page per symptom, a tap-to-call button at the top of each page, reviews arriving every week and a text back for missed calls.",
+      },
+      {
+        q: "Should I put prices on a garage door repair site?",
+        a: "Put a range and say what moves it: door size, spring type, door weight and access. A flat rate you cannot hold costs you the job and the review. Promise an exact price on site instead.",
+      },
+      {
+        q: "Do garage door companies need a blog?",
+        a: "Not as much as they need symptom pages, a complete profile and reviews. A blog helps for questions with real search demand, like why a door reverses or how long a spring lasts. Six useful posts beat forty news posts.",
+      },
+      {
+        q: "How much should a garage door company spend on marketing?",
+        a: "Fix the free things first: profile, symptom pages, reviews, answer speed. If you then test ads, start small, keep the radius tight and judge cost per booked job, not cost per click. A repair forty minutes away rarely pays for the drive.",
+      },
+      {
+        q: "How do I get more replacement and opener jobs?",
+        a: "Ask on the repair visit, while you are looking at the door. Then follow up once, a week later, with a price for the replacement. Add a page for replacements and one for openers with real installed photos, so a homeowner who is not in a hurry can find you too.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address and hours rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the technical requirements and key best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "how-to-get-more-pest-control-customers",
+      "pest-control-seo-checklist",
+      "contractor-website-design-checklist",
+    ],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);
