@@ -108,9 +108,58 @@ hold page 1, and it is why they hold it:
 - **skip: garage door spring repair leads** — an AI Mode answer sits on top and
   answers the question. Do not write it until that changes.
 
+## Third round: five more trades, 26 Dec 2026
+
+25 posts written, not deployed yet. Five per trade. Handyman, painting and
+cleaning sit on the widest gap between what a homeowner searches and what a
+small company publishes. Landscaping and flooring follow.
+
+| Trade | Post | Target query |
+| --- | --- | --- |
+| Handyman | /blog/handyman-marketing-ideas | handyman marketing ideas |
+| Handyman | /blog/handyman-google-business-profile | handyman google business profile |
+| Handyman | /blog/handyman-website-checklist | what should a handyman website include |
+| Handyman | /blog/handyman-marketing-for-one-person-business | handyman marketing plan one person |
+| Handyman | /blog/handyman-referrals-and-repeat-work | handyman referrals |
+| Painting | /blog/painting-contractor-marketing-ideas | painting contractor marketing ideas |
+| Painting | /blog/painting-google-business-profile | painting business google business profile |
+| Painting | /blog/how-to-get-more-painting-customers | how to get more painting customers |
+| Painting | /blog/painting-estimate-follow-up | painting estimate follow up |
+| Painting | /blog/painting-slow-season-marketing | painting marketing slow season |
+| Cleaning | /blog/cleaning-business-marketing-ideas | cleaning business marketing ideas |
+| Cleaning | /blog/how-to-get-cleaning-clients | how to get cleaning clients |
+| Cleaning | /blog/house-cleaning-google-business-profile | house cleaning google business profile |
+| Cleaning | /blog/cleaning-business-website-checklist | cleaning business website checklist |
+| Cleaning | /blog/how-to-get-commercial-cleaning-contracts | how to get commercial cleaning contracts |
+| Landscaping | /blog/landscaping-marketing-ideas | landscaping marketing ideas |
+| Landscaping | /blog/landscaping-google-business-profile | landscaping google business profile |
+| Landscaping | /blog/how-to-get-landscaping-clients | how to get landscaping clients |
+| Landscaping | /blog/commercial-landscaping-and-hoa-contracts | HOA and commercial landscaping contracts |
+| Landscaping | /blog/landscaping-slow-season-marketing | landscaping off season marketing |
+| Flooring | /blog/flooring-contractor-marketing-ideas | flooring contractor marketing ideas |
+| Flooring | /blog/flooring-google-business-profile | flooring google business profile |
+| Flooring | /blog/how-to-get-more-flooring-customers | how to get more flooring customers |
+| Flooring | /blog/flooring-contractor-website-checklist | flooring contractor website |
+| Flooring | /blog/flooring-estimate-follow-up | flooring estimate follow up |
+
+### What the checks showed
+
+- **No AI overview, small sites only:** handyman marketing ideas, landscaping
+  google business profile.
+- **Skip, AI overview on top:** painting contractor website design, landscaping
+  website design, and the web-design phrases for the other trades. Those went to
+  a checklist angle instead.
+- **Skip, jobseeker intent:** how to get handyman jobs, how to get flooring jobs,
+  how to get more cleaning jobs. These show marketplaces and job boards.
+- **Skip, lead sellers dominate:** handyman lead generation, landscaping lead
+  generation, flooring lead generation.
+- Landing pages for these trades do not exist yet, so every post points its
+  trade chip at `/home-service-business-marketing`. A dedicated page per trade
+  is the next structural job if these posts get traction.
+
 ## Next posts, in order
 
-1. **pest control spring pests** and **termite season marketing** — seasonal,
+1. **Termite season marketing** and **pest control spring pests** and **termite season marketing** — seasonal,
    written in February, before the swarm. Same for **rodent season marketing**
    in September.
 3. **contractor marketing budget** — check again first, it moved last month.

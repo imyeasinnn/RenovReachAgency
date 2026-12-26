@@ -6337,6 +6337,3627 @@ export const articles: Article[] = [
       "indianapolis-electrician-panel-upgrades",
     ],
   },
+  {
+    slug: "handyman-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Handyman",
+    tradeHref: "/home-service-business-marketing",
+    title: "Handyman Marketing Ideas",
+    description:
+      "Handyman marketing ideas for a small business: a list of the five jobs you want, one page each, real photos, reviews and repeat work from the same house.",
+    h1: "Handyman marketing ideas: pick five jobs and own them",
+    dek: "A handyman can do fifty things, and that is the problem. Pick five and rank for them.",
+    takeaways: [
+      "A handyman who says yes to everything looks like a stranger who can do anything. Pick five jobs and name them.",
+      "One page per job, written in the words a homeowner uses, beats one page called Services.",
+      "Photos of your own work are the cheapest trust you can buy.",
+      "The same house has more work in it. Ask for it on the invoice, not in a newsletter.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "the-real-job",
+        h2: "The real job is choosing",
+        paras: [
+          "A handyman is asked to hang a TV, fix a gate, patch a ceiling, replace a faucet and assemble a shed, often in the same week. That range is a strength on the job and a weakness in the search.",
+          "Google and the homeowner both need a reason to pick you over a general contractor or a specialist. That reason is a named job. A company known for drywall repair and door work gets those calls. A company called Services gets none.",
+          "So list the five jobs you want most: the ones you do well, the ones that pay, the ones you want three of next month. Then build the marketing around those five.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score your setup against each line.",
+        ],
+        bullets: [
+          "A profile with handyman as the main category and your top jobs listed as services.",
+          "One page per job you want, in the homeowner's words: drywall repair, door repair, fence repair, TV mounting, furniture assembly.",
+          "Photos of your own finished work, before and after, with the town in the caption.",
+          "A price note on every page: hourly rate, trip fee or a range for the common job.",
+          "A text back for calls you miss while you are on a ladder.",
+          "A review request the same day, by text.",
+          "A booking form that asks for the job, the address and two photos.",
+          "A note on the invoice that names the next job you do.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per job, in the homeowner's words",
+        paras: [
+          "Homeowners do not search handyman services near me only. They search what is broken: drywall hole repair, screen door replacement, gate sagging, ceiling water stain, cabinet door hinge.",
+          "Each page should say what the job includes, what usually makes it bigger, how long it takes and what it costs. Then three photos of your work and one way to book.",
+          "Start with the three pages you can write in an afternoon. A page with six real photos and an honest price beats a page with a paragraph about quality workmanship.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos do the selling",
+        paras: [
+          "Handyman work is small and visual. A patched ceiling, a straight gate and a tidy caulk line say more than any promise about craftsmanship.",
+          "Take three photos on every job: one before, one after, one detail. Ask before you post and never show a customer's face, a family photo or a house number.",
+          "Put the best ones on the job page and on the profile. A profile with forty real photos looks like a working business. A profile with three stock images looks like a side project.",
+        ],
+      },
+      {
+        id: "price",
+        h2: "Say what the visit costs",
+        paras: [
+          "The most common question a handyman gets is what do you charge. Most sites refuse to answer it, so the homeowner calls the one that does.",
+          "Give an hourly rate or a trip fee and one line about a minimum. For common jobs, give a range and say what changes it: size, height, materials, whether the wall needs paint.",
+          "You do not have to publish every price. You have to remove the fear that a small job will bring a large bill. One line about the minimum visit does that.",
+        ],
+      },
+      {
+        id: "repeat",
+        h2: "The same house has five more jobs",
+        paras: [
+          "A homeowner who called you for a door also has a loose railing, a dripping faucet and a shelf to hang. Nobody asks, so the work goes to whoever is called next.",
+          "Walk the house before you leave. Say what you saw and what it would cost. Then put two lines on the invoice and follow up once, the next month.",
+          "Keep a simple list of every customer and what you did. Twice a year, send one useful message to that list. A handyman with two hundred past customers has a business that does not depend on ads.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong call:",
+        ],
+        bullets: [
+          "Shared leads sold to several handymen at once, especially for small jobs.",
+          "A site that lists forty services and prices none of them.",
+          "Stock photos of men in hard hats who are not you.",
+          "Forty town pages with the same text and a new town name.",
+          "Discount coupons for the job you already do at a fair price.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, services, hours, service area and ten real photos on the profile. Call your own number after 6pm.",
+          "Week two: three job pages with photos and a price note, plus a booking form that asks for two photos.",
+          "Month one: the text back and a review request on every visit.",
+          "Month two: the last two job pages, the customer list, and one follow-up message to it.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for handymen and other home service companies: one page per job, the profile work, review requests, the weekly post, the text back and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. If your site gets visits but no calls, read [why your contractor website is not getting leads](/blog/contractor-website-not-getting-leads).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do handymen get more customers?",
+        a: "Name the jobs you want, give each one a page with real photos and a price note, keep the map profile complete, ask for a review the same day and follow up with the customers you already served.",
+      },
+      {
+        q: "Should a handyman show prices?",
+        a: "Show the hourly rate or the minimum visit at least. The most common reason a homeowner skips a handyman is the fear that a small job brings a large bill. One line about the minimum removes that fear.",
+      },
+      {
+        q: "Is it better to be general or to specialize?",
+        a: "Be general on the job and specific in the search. You can still fix anything. Name five jobs on the site so the search and the homeowner have a reason to pick you.",
+      },
+      {
+        q: "Do I need a website if I get work by word of mouth?",
+        a: "Yes, for the referral. When a neighbour gives your name, the next step is a search. A simple site with photos, a price note and a booking form turns that search into a call.",
+      },
+      {
+        q: "How do handymen get more reviews?",
+        a: "Ask by text before you leave the driveway, with a direct link. Say what you want in one sentence: the job and the town. Never write the review or pay for it.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "handyman-google-business-profile",
+      "handyman-website-checklist",
+      "contractor-website-not-getting-leads",
+    ],
+  },
+  {
+    slug: "handyman-google-business-profile",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Handyman",
+    tradeHref: "/home-service-business-marketing",
+    title: "Handyman Google Business Profile Guide",
+    description:
+      "Set up a handyman Google Business Profile the right way: category, services, service area, hours, photos and reviews, and the mistakes that hide the listing.",
+    h1: "Handyman Google Business Profile: the setup that brings calls",
+    dek: "Most handymen have a profile. Few have one that shows up for the jobs they want.",
+    takeaways: [
+      "The main category decides which searches your profile can appear in. Handyman is not the same as contractor.",
+      "A service-area business hides the address. That is allowed and it is the right choice for a van.",
+      "Each service you add is one more chance to match a search.",
+      "Photos and reviews are the two parts most handymen leave empty.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "category",
+        h2: "Start with the category",
+        paras: [
+          "The category is the single biggest setting on the profile. It decides which searches can show the listing at all, so a wrong category hides you from the calls you want.",
+          "Most handymen should take Handyman as the main category. Add secondary categories only for work you really do, like Contractor, Deck builder or Painter. A category you cannot serve brings the wrong call and hurts the profile.",
+          "Check it once a year. Google adds and removes categories, and a category that was right two years ago may no longer be the best one for you.",
+        ],
+      },
+      {
+        id: "area",
+        h2: "Service area, not a home address",
+        paras: [
+          "If you work from a van and do not want customers at your house, set the profile as a service-area business. Google then hides the street address and shows the areas you cover.",
+          "Choose the towns and ZIP codes you will really drive to. A wide radius looks good and brings calls you decline, which teaches both the customer and Google the wrong thing.",
+          "If you do have a shop or a yard that customers visit, show the address and keep the hours exact. A homeowner who drives to a closed gate leaves one review, and it stays.",
+        ],
+      },
+      {
+        id: "services",
+        h2: "Fill in the services list",
+        paras: [
+          "The services section is free space to name the jobs you want. Each service you add is another phrase the profile can match: drywall repair, door installation, fence repair, furniture assembly, TV mounting.",
+          "Write them the way a homeowner would say them, not the way a supplier would. Add a short description to the five that matter most and point each one at the matching page on your site.",
+          "Keep the list honest. A service you list and cannot do brings a call you must refuse, and that refusal costs more than the listing gained.",
+        ],
+      },
+      {
+        id: "hours",
+        h2: "Hours that match your phone",
+        paras: [
+          "The hours on the profile are a promise. If they say open until six and the phone rings out at five, the customer assumes you are closed for good.",
+          "Set hours you can keep, and mark holidays in advance. If you answer texts in the evening but not calls, say so in the description and use a text back so a missed call still gets a reply.",
+          "Then test it. Call your own number at 6pm and on Saturday morning. Most handymen find one gap in that test, and that gap is where the calls go to someone else.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos and posts",
+        paras: [
+          "Add photos every week. Before and after shots of small jobs work best: a patched wall, a new gate latch, a rebuilt step. Shoot them level, in daylight, without a mess in the frame.",
+          "Do not use stock images. They are easy to spot and they tell the customer nothing about your work. Google also asks for real photos of the business.",
+          "A short post once a week keeps the profile active. One photo, two sentences about the job and the town, and a link to the matching page on your site is enough.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews, asked for the right way",
+        paras: [
+          "Ask on the day of the visit, by text, with a link straight to the review form. A handyman who asks on the driveway gets three times the reviews of one who asks by email a week later.",
+          "Never write the review, never offer a discount for one, and never ask a friend to post one. Fake reviews break Google's rules and can remove the whole profile.",
+          "Reply to every review, and reply to the bad ones calmly. A two-line answer that says what you did to fix it convinces the next reader more than ten perfect ratings.",
+        ],
+      },
+      {
+        id: "mistakes",
+        h2: "The mistakes that hide a listing",
+        paras: [
+          "These are common and they cost calls:",
+        ],
+        bullets: [
+          "A business name stuffed with keywords, like Joe's Handyman Drywall Fence Repair. Google can suspend the profile for it.",
+          "A home address shown when customers never come there.",
+          "The same phone number or address used on several profiles.",
+          "No services and no photos, so the profile has nothing to match.",
+          "Hours that nobody keeps.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Do it in this order",
+        paras: [
+          "Day one: category, service area, hours, phone and a description that names your five jobs.",
+          "Week one: the services list, ten real photos, and the link to your site on each main service.",
+          "Week two: a review request by text after every visit, and a reply to every old review.",
+          "Month one: one post a week and one new photo set a week.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach sets up and maintains this for handymen and other home service companies: the profile work, the service list, the photos, the review requests, the weekly post and the pages each service points to.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [handyman marketing ideas](/blog/handyman-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the best category for a handyman on Google?",
+        a: "Handyman as the main category, for most small businesses. Add a secondary category only for work you really do, like contractor, painter or deck builder. A category you cannot serve brings calls you must refuse.",
+      },
+      {
+        q: "Can a handyman hide his home address?",
+        a: "Yes. Set the profile as a service-area business and Google hides the street address and shows the areas you cover. Choose towns you will really drive to.",
+      },
+      {
+        q: "Should the business name include my main service?",
+        a: "No. The name must be the name you use in the real world. A name stuffed with keywords like Drywall and Fence Repair can get the profile suspended.",
+      },
+      {
+        q: "How many photos should a handyman profile have?",
+        a: "More than you think, and they must be real. Add a few every week: before, after and one detail. Forty real photos look like a working business. Three stock images do not.",
+      },
+      {
+        q: "How long does a new profile take to show?",
+        a: "Verification can take a few days, and trust builds over weeks and months. Photos, services and reviews speed it up. Nobody can promise a position or a date.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "handyman-marketing-ideas",
+      "google-business-profile-for-contractors",
+      "handyman-website-checklist",
+    ],
+  },
+  {
+    slug: "handyman-website-checklist",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Handyman",
+    tradeHref: "/home-service-business-marketing",
+    title: "What a Handyman Website Must Have",
+    description:
+      "A handyman website checklist: the pages, photos, price note, booking form and phone number that turn a visit into a call, and the parts to leave out.",
+    h1: "What a handyman website must have to get calls",
+    dek: "Ten parts, in the order they earn their place. Leave one out and the visitor leaves too.",
+    takeaways: [
+      "The phone number and the service area belong above the fold, not in the footer.",
+      "Five job pages beat one Services page, because homeowners search the broken thing.",
+      "A booking form that asks for two photos saves a visit and wins the small job.",
+      "Leave out sliders, stock photos, badges you did not earn and long paragraphs about you.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "top",
+        h2: "What goes at the top of every page",
+        paras: [
+          "The first screen has one job: say what you do, where you do it and how to reach you. A homeowner on a phone should see the phone number and the hometown without scrolling.",
+          "So the header needs the business name, a tap-to-call number and nothing else. The first block needs one sentence: handyman repairs in these towns, and the five jobs you want.",
+          "Then a booking button. Not a contact page link, a button that opens a short form with four fields: name, phone, the job and two photos.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages you need",
+        paras: [
+          "A small site with the right pages beats a large site with the wrong ones. Start with these:",
+        ],
+        bullets: [
+          "Home, with the five jobs and the towns.",
+          "One page per job you want, at least three to start.",
+          "A pricing page or price notes on each job page.",
+          "A reviews page with real quotes and the town.",
+          "An about page with your face and your name.",
+          "A contact and booking page with the form and the phone.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Proof, not claims",
+        paras: [
+          "Every handyman site says quality work and fair prices. None of it moves a homeowner, because every competitor says the same thing.",
+          "Proof moves them: photos of your work, a review that names the job, a price you will state, a length of time in business you can show and a face with a name.",
+          "Put one piece of proof next to every call to action. A photo of a finished patch beside the booking button does more than a paragraph about craftsmanship above it.",
+        ],
+      },
+      {
+        id: "form",
+        h2: "The form that saves a visit",
+        paras: [
+          "Ask for four things: name, phone, what is broken and two photos. Each extra field loses people, and each photo saves you a trip to quote a small job.",
+          "Send the form to an inbox you check and to a phone. A form that lands in a mailbox nobody opens is the same as a form that failed.",
+          "Reply within the hour if you can. A handyman who answers an online form in twenty minutes usually gets the job before the others even read theirs.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "Speed on a phone",
+        paras: [
+          "Most of your visitors are on a phone, often on mobile data in a driveway. A site that takes five seconds to show a photo loses half of them.",
+          "Compress the photos before you upload them. Keep one clear photo per job above the text instead of a gallery of ten. Remove the video background and the slider nobody watches.",
+          "Check it on your own phone, on mobile data, with the sound off. If the number is hard to tap or the page jumps while it loads, fix that first.",
+        ],
+      },
+      {
+        id: "local",
+        h2: "Say where you work",
+        paras: [
+          "Name the towns and neighbourhoods you serve, and say where you will not go. A visitor who is outside your area should find out on the first screen, not after a phone call.",
+          "Do not build forty town pages with the same text and a new name. Write one service area page that lists your towns and links to the job pages, and add a real page only where you have done several jobs.",
+          "Link the site to your Google profile and put the same phone number on both. The same number everywhere is how Google connects the two.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to leave out",
+        paras: [
+          "These cost trust or money:",
+        ],
+        bullets: [
+          "A slider that moves before anyone reads it.",
+          "Stock photos of a stranger in a hard hat.",
+          "Badges for awards and associations you do not have.",
+          "Fake or copied reviews, which break Google's rules.",
+          "A chat widget nobody answers.",
+          "A popup that asks for an email before the visitor reads anything.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: the phone number and the first sentence on every page, and the four-field booking form that reaches your phone.",
+          "Week two: three job pages with your own photos.",
+          "Month one: price notes, a reviews page, an about page with your face.",
+          "Month two: compress the images, test on mobile data, and add the next two job pages.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for handymen and other home service companies: the site, one page per job, the booking form, the profile work, review requests, the weekly post and the text back.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [website design page](/website-design-for-contractors) shows what is included. To start with the profile instead, read [handyman Google Business Profile](/blog/handyman-google-business-profile).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many pages does a handyman website need?",
+        a: "Six to start: home, three job pages, reviews and a contact page. Add one page per new job you want. A small site with the right pages beats a large site with one Services page.",
+      },
+      {
+        q: "Should a handyman website show prices?",
+        a: "Show the hourly rate or the minimum visit, and give a range for common jobs. Most people skip a handyman because they fear a small job brings a large bill. A price note removes that fear.",
+      },
+      {
+        q: "What should the contact form ask for?",
+        a: "Four things: name, phone, the job and two photos. Send it to your phone as well as your inbox, and reply the same day.",
+      },
+      {
+        q: "Do I need a separate page for each town?",
+        a: "No. One service area page that lists your towns is enough. Add a page for a town only when you have done several real jobs there and can write something specific.",
+      },
+      {
+        q: "How fast should a handyman site load?",
+        a: "Google's guidance is to keep the main content loading in about 2.5 seconds. Most slow sites are slow because of large photos, so compress them first.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "contractor-website-design-checklist",
+      "handyman-marketing-ideas",
+      "handyman-google-business-profile",
+    ],
+  },
+  {
+    slug: "handyman-marketing-for-one-person-business",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Handyman",
+    tradeHref: "/home-service-business-marketing",
+    title: "Handyman Marketing for One Person",
+    description:
+      "A marketing plan for a one-person handyman business: two hours a week, in the order that pays, without ads or shared leads.",
+    h1: "Handyman marketing for a one-person business",
+    dek: "You have no office, no staff and two hours a week. Spend them where the calls are.",
+    takeaways: [
+      "A one-person business cannot answer every call, so the answer system matters more than the ad budget.",
+      "Two hours a week is enough if you spend them in the right order.",
+      "Small repeat jobs from past customers are the cheapest work you can get.",
+      "Do not buy leads until the free parts are done.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "constraint",
+        h2: "The real constraint is your hands",
+        paras: [
+          "A one-person handyman has one van, one pair of hands and about forty billable hours in a good week. More leads are useless if the calendar is full or if the phone rings while you are on a ladder.",
+          "So the plan is not more traffic. It is better calls, fewer wasted trips and a full week in the weeks you want, which for most handymen means steady small jobs, not one big project.",
+          "That changes the work. You want the two-hour jobs close to home that turn into five more, not the three-day job forty minutes away that blocks the calendar.",
+        ],
+      },
+      {
+        id: "hours",
+        h2: "Where two hours a week goes",
+        paras: [
+          "Split it like this and repeat it every week:",
+        ],
+        bullets: [
+          "Fifteen minutes: three photos from the week's jobs, uploaded to the profile and one job page.",
+          "Twenty minutes: five review requests by text to this week's customers, and a reply to any new review.",
+          "Twenty minutes: one follow-up message to past customers who have an open job you saw.",
+          "Thirty minutes: one short post or one job page improved, not a new one every week.",
+          "Thirty-five minutes: answer the messages the site and the profile brought in.",
+        ],
+      },
+      {
+        id: "answer",
+        h2: "Answer, even with your hands full",
+        paras: [
+          "A solo handyman misses calls all day. That is normal, and it is also where most of the lost work hides: the caller does not leave a message, she calls the next name.",
+          "A text back fixes this without hiring anyone. The missed call gets an automatic text that says when you will call, and the lead waits in one inbox instead of vanishing.",
+          "Then keep one promise: call back the same evening. The whole system fails if the text promises a call and the call never comes.",
+        ],
+      },
+      {
+        id: "past",
+        h2: "The list you already have",
+        paras: [
+          "Write down every customer from the last two years: name, phone, what you did, what you noticed. That list is worth more than any ad, because those people already paid you and already trust you.",
+          "Use it twice a year with one useful message. In spring: outdoor repairs, gates, decks, gutters. In autumn: weather stripping, door adjustments, heat-season fixes.",
+          "Keep it simple: a spreadsheet and your phone. Do not buy software for a list of two hundred names.",
+        ],
+      },
+      {
+        id: "jobs",
+        h2: "Take the jobs that repeat",
+        paras: [
+          "Some jobs pay once and some jobs come back. TV mounting pays once per house. Door and drywall repair, rental turnovers and small commercial maintenance come back every year.",
+          "If you want a steadier week, aim at the repeat work: small landlords, property managers, realtors and one or two shops near you. Five good accounts can fill the quiet weeks.",
+          "Say yes to the one-off job when the week is empty, but put the repeat work on the site. That is what the year is built on.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to spend on yet",
+        paras: [
+          "These are the usual ways a solo handyman loses money:",
+        ],
+        bullets: [
+          "Shared leads for jobs under two hundred dollars.",
+          "A monthly ad budget with nobody to answer the phone.",
+          "A custom logo, a van wrap and a new site before the profile is complete.",
+          "Software with a monthly fee for a list you keep in a spreadsheet.",
+          "A newsletter nobody asked for.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: profile complete, phone tested after 6pm, text back on.",
+          "Week two: three job pages, each with photos and a price note.",
+          "Month one: review request after every visit, and the customer list built.",
+          "Month two: the first message to the list, and one repeat-work account in reach.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach runs the parts a solo handyman has no time for: the profile work, the job pages, the review requests, the weekly post, the text back and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the full idea list, read [handyman marketing ideas](/blog/handyman-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How much should a one-person handyman spend on marketing?",
+        a: "Start near zero. A complete profile, five job pages, a review habit and a text back cost time, not money. Add a monthly service only when those parts are done and the phone is answered.",
+      },
+      {
+        q: "How do I get work when the calendar is empty?",
+        a: "Message the customers you already served, with one specific job you saw at their house. Then post two photos of recent work and ask the last ten customers for a review. Past customers answer first.",
+      },
+      {
+        q: "Should I hire someone before I spend on ads?",
+        a: "Answer the phone first. A text back costs less than a helper and stops the leaks you already have. Hire when the calendar is full for a month, not when it is empty.",
+      },
+      {
+        q: "Are shared leads ever worth it for a handyman?",
+        a: "Rarely for small jobs. You pay for the same lead as several others and quote against them. Keep shared leads for larger jobs with a real chance of a good margin.",
+      },
+      {
+        q: "How do I compete with bigger handyman companies?",
+        a: "With speed and proof. Answer faster, state a price, show your own photos and name the towns you cover. A big company cannot answer a Tuesday evening text faster than you.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Missed call text back", href: "/missed-call-text-back" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "handyman-marketing-ideas",
+      "handyman-website-checklist",
+      "what-a-missed-call-text-back-costs",
+    ],
+  },
+  {
+    slug: "handyman-referrals-and-repeat-work",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Handyman",
+    tradeHref: "/home-service-business-marketing",
+    title: "Handyman Referrals and Repeat Work",
+    description:
+      "How a handyman turns one visit into three jobs: the walk-through, the invoice line, the follow-up and the referrals from realtors and landlords.",
+    h1: "Handyman referrals: turn one visit into three jobs",
+    dek: "The cheapest customer is the one who already paid you.",
+    takeaways: [
+      "Walk the house before you leave and write down what you saw.",
+      "Put two lines on the invoice: what you did and what comes next.",
+      "Follow up once, a month later, with a specific job and a price range.",
+      "Realtors and small landlords refer the same name again if you answer fast.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "walk",
+        h2: "Walk the house before you leave",
+        paras: [
+          "You are already inside the house with your tools. Ten minutes of walking and noting turns one job into a list.",
+          "Look at doors, hinges, caulk, railings, steps, gutters, outlets, cabinet doors and the ceiling under the bathroom. Say what you see out loud, without a sales tone: the gate will sag again in a year, that caulk line is ready to fail.",
+          "Write it on your phone before you drive away. Memory is not a list, and a list is what gets the next job.",
+        ],
+      },
+      {
+        id: "invoice",
+        h2: "Two lines on the invoice",
+        paras: [
+          "The invoice is the most read document you send. Add two lines under the total: the next job you recommend, with a price range, and how to book it.",
+          "Keep it short. Fixed: gate latch and hinge. Suggested next: front step repair, about two hours, materials included. Text this number to book.",
+          "Do not add a discount or an expiry date. A real price on a real problem is enough, and urgency tricks cost trust with the neighbours you want.",
+        ],
+      },
+      {
+        id: "followup",
+        h2: "Follow up once, then stop",
+        paras: [
+          "A month later, send one message to the customers who were happy. Name the job you saw and ask if they want it done this season.",
+          "One message. If there is no answer, note it and move on. Two or three follow-ups turn a helpful message into noise, and the customer remembers the noise.",
+          "Track the answers in the same list as your customers. Over a year, that list tells you which jobs are worth chasing and which ones nobody buys.",
+        ],
+      },
+      {
+        id: "realtors",
+        h2: "Realtors and small landlords",
+        paras: [
+          "Two kinds of customer send repeat work: realtors with a closing date and landlords with a turnover. Both need someone who answers, shows up and sends a photo when the job is done.",
+          "Reach them with one short introduction and one example: here is what I fixed last week, here is what I charge, here is my number. Do not send a brochure. Send proof and a price.",
+          "Then be the one who answers on a Friday afternoon. Most handymen do not, and that is the whole opportunity.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Ask for the review and the neighbour",
+        paras: [
+          "Ask for a review by text the same day, and ask for one specific thing: the job and the town. That is what the next reader needs.",
+          "Then ask one more question, in person: is there a neighbour with the same problem? A handyman who works three houses on one street saves drive time and gets three reviews from people who talk to each other.",
+          "Never offer money for a review or write one for a customer. Both break Google's rules and both are easy to spot.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These cost more than they bring:",
+        ],
+        bullets: [
+          "A referral fee paid in cash with no record.",
+          "A monthly newsletter to a list of twenty people.",
+          "A discount for a review.",
+          "Chasing a customer who said no three times.",
+          "Taking a job you cannot finish on time to keep the relationship.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: start the walk-through and write the notes on your phone.",
+          "Week two: add the two invoice lines and one follow-up message a month later.",
+          "Month one: five realtor or landlord introductions with one photo and one price.",
+          "Month two: review requests on every visit, and the neighbour question at the end of each job.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach runs the follow-up for handymen and other home service companies: the review requests, the reminder to past customers, the weekly post, the text back and one inbox so the next job does not get lost.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the full idea list, read [handyman marketing ideas](/blog/handyman-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get more referrals as a handyman?",
+        a: "Finish the job well, walk the house before you leave and tell the customer what else you saw. Then ask one question: is there a neighbour with the same problem. Add realtors and small landlords, who refer the same name again.",
+      },
+      {
+        q: "Should I pay for referrals?",
+        a: "A small thank-you is normal in some markets, but keep it simple and legal in your state, and never tie it to a review. Most referrals come from good work and a fast answer, not from a fee.",
+      },
+      {
+        q: "How often should I contact past customers?",
+        a: "Twice a year with a useful seasonal message, plus one follow-up a month after a visit with a specific job. More than that feels like noise.",
+      },
+      {
+        q: "How do I get work from realtors?",
+        a: "Answer fast, send a photo when the job is done and give a price in writing. A realtor needs someone reliable before a closing, not the cheapest quote.",
+      },
+      {
+        q: "Is it worth asking for reviews in person?",
+        a: "Yes. Ask in person and send the link by text before you leave. The customer is happiest right then, and the text saves you the awkward reminder.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Google review automation", href: "/google-review-automation" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "handyman-marketing-ideas",
+      "contractor-review-requests-without-fake-reviews",
+      "handyman-marketing-for-one-person-business",
+    ],
+  },
+  {
+    slug: "painting-contractor-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Painting",
+    tradeHref: "/home-service-business-marketing",
+    title: "Painting Contractor Marketing Ideas",
+    description:
+      "Painting contractor marketing ideas that win whole-house jobs: price ranges that stop the tyre kickers, before and after photos, reviews and estimate follow-up.",
+    h1: "Painting contractor marketing ideas: sell the whole house, not one room",
+    dek: "One hallway pays the day. One exterior pays the month.",
+    takeaways: [
+      "The winning job is the whole house or the whole exterior, so market the outcome, not the room.",
+      "Give a price range per square foot or per room, or the cheapest painter gets every call.",
+      "Before and after photos in the same light are the strongest proof you can post.",
+      "Most painting estimates die from silence, not price. Follow up on a set schedule.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is the estimate you did not lose",
+        paras: [
+          "Painting has a long gap between the call and the money. A homeowner gets three estimates, waits for the weather, asks a partner and then books in spring. Most painters lose the job in that gap, not to a better price.",
+          "So marketing starts before the search and ends after the estimate. Before: the photos and reviews that make the shortlist. After: three calm follow-ups and a written scope that makes the choice easy.",
+          "A painter who answers the phone, sends a written scope the same evening and follows up once a week wins more than one who only lowers the price.",
+        ],
+      },
+      {
+        id: "nine-point",
+        h2: "The nine-point list",
+        paras: [
+          "Score your setup against each line.",
+        ],
+        bullets: [
+          "A profile with painter as the main category and the jobs you want in the services list.",
+          "One page per job type: interior painting, exterior painting, cabinet refinishing, deck staining, commercial.",
+          "Before and after photos in the same light, with the town in the caption.",
+          "A price range per room or per square foot, plus what changes it.",
+          "Reviews that name the job and the town, gathered on the day of the last coat.",
+          "A text back for calls that come while you are on a ladder.",
+          "A written estimate you can send the same evening.",
+          "A follow-up sequence: day two, day seven, day twenty-one.",
+          "A winter offer that keeps the crew working.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos win this trade",
+        paras: [
+          "Painting is the one trade where a good photo answers the sales question. A cut line, a straight edge and a smooth wall show skill better than any sentence.",
+          "Shoot before and after from the same spot, at the same time of day, with the lights on. The comparison does the work. Add one close-up of the trim edge on the job page.",
+          "Do not use a filter. Do not photograph a job that is not yours. Ask before posting and keep the house number out of the frame.",
+        ],
+      },
+      {
+        id: "price",
+        h2: "Price ranges that filter the calls",
+        paras: [
+          "The worst call a painter gets is the one for a single room, lowest price, this weekend. A price range on the site filters those and brings the whole-house caller instead.",
+          "Publish a range per room or per square foot and name what moves it: ceilings, repairs, trim, paint quality, height. Then say the estimate is free but the range is real.",
+          "A homeowner who sees a number before calling has already accepted roughly what the job costs. That is the caller you want.",
+        ],
+      },
+      {
+        id: "followup",
+        h2: "Follow up on a schedule",
+        paras: [
+          "Two days after the estimate, one message: do you have questions. Seven days later, one line: the schedule for that month is filling. Twenty-one days later, one last note, then stop.",
+          "Each message should add something, not just ask. A photo of a similar house, a note about the paint you recommend, a real date on the calendar.",
+          "Keep the follow-ups out of your head. Put them on the calendar with the customer's name, or they will not happen in a busy week.",
+        ],
+      },
+      {
+        id: "season",
+        h2: "Winter is where the money hides",
+        paras: [
+          "Exterior work stops. Interior work does not, and neither does commercial work: rentals, offices, stairwells and turnover painting are all winter jobs.",
+          "So sell interior in November and January: one room before the holidays, the basement in February, the trim and doors that nobody wants to do in summer.",
+          "And keep the crew busy with one or two property managers who need turnover work every month. That is the account that pays the winter.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong call:",
+        ],
+        bullets: [
+          "Cheap shared leads for single-room jobs.",
+          "A 20 percent off coupon that teaches every caller to wait for the next one.",
+          "Stock photos of paint cans and rollers.",
+          "A gallery with no before photo, because nobody can judge the work.",
+          "Forty town pages with the same text and a new town name.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, services, photos and hours on the profile. Test your own phone at 6pm.",
+          "Week two: the interior and exterior pages with price ranges and before and after photos.",
+          "Month one: a written estimate template and the three follow-up messages on the calendar.",
+          "Month two: cabinet and deck pages, and one commercial or turnover account in reach.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for painting contractors and other trades: one page per job type, the profile work, review requests, the estimate follow-up, the weekly post and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the follow-up itself, read [painting estimate follow-up](/blog/painting-estimate-follow-up).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do painting contractors get more jobs?",
+        a: "Show before and after photos of your own work, publish a real price range, gather reviews on the day the last coat goes on, and follow up on every estimate three times. Most jobs are lost to silence, not price.",
+      },
+      {
+        q: "Should I publish painting prices?",
+        a: "Publish a range per room or per square foot and say what moves it. The range filters the cheapest callers and brings the whole-house caller who has already accepted the rough cost.",
+      },
+      {
+        q: "How many photos should a painting page have?",
+        a: "One strong before and after pair above the text, plus three close-ups of edges and trim. Same light, same spot, no filters.",
+      },
+      {
+        q: "How do I get work in winter?",
+        a: "Sell interior work: one room before the holidays, basements in February, trim and doors. Add one or two property managers who need turnover painting every month.",
+      },
+      {
+        q: "Are paid painting leads worth it?",
+        a: "Usually not for single rooms. A shared lead is sold to several painters and you quote against them. Own the search, the photos and the follow-up instead.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "painting-google-business-profile",
+      "painting-estimate-follow-up",
+      "how-to-get-more-painting-customers",
+    ],
+  },
+  {
+    slug: "painting-google-business-profile",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Painting",
+    tradeHref: "/home-service-business-marketing",
+    title: "Painting Google Business Profile Guide",
+    description:
+      "A Google Business Profile setup for painting contractors: category, services, service area, photos, reviews and the settings that decide who sees the listing.",
+    h1: "Google Business Profile for painting contractors",
+    dek: "The map decides most painting calls. The profile decides the map.",
+    takeaways: [
+      "Set Painter as the main category and add only the painting services you really sell.",
+      "Service area, not a home address, if customers never come to you.",
+      "Photos of your own walls and trim are the proof that wins here.",
+      "Reviews that name the job and the town carry more weight than a number.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "category",
+        h2: "The category comes first",
+        paras: [
+          "Painter is the category most painting contractors need. It covers interior and exterior work. Add a second category only if you sell something different, like cabinet refinishing or wallpaper, and only if you want those calls.",
+          "Do not add general contractor or handyman to reach more searches. Each extra category brings calls outside your trade, and a declined call teaches the profile the wrong thing.",
+          "Check the category once a year, because Google changes the list.",
+        ],
+      },
+      {
+        id: "area",
+        h2: "Service area and hours",
+        paras: [
+          "If you work from a van or a yard that customers never visit, set the profile as a service-area business. Google hides the street address and shows the towns you cover.",
+          "List the towns you will really paint in. Painting jobs take days, so a wide radius costs more in drive time than most painters plan for.",
+          "Set hours that match your phone, including Saturday if you answer it. Then call your own number on a Saturday and see what a customer gets.",
+        ],
+      },
+      {
+        id: "services",
+        h2: "Services and photos",
+        paras: [
+          "List the jobs you want: interior painting, exterior painting, cabinet painting, deck staining, drywall repair, commercial painting. Add a short description to the main ones.",
+          "Photos are the reason painting profiles win. Upload a few each week: a finished room, an exterior wall, a close-up of a cut line, a before and after pair. Same spot, same light.",
+          "Never use stock photos. Painting buyers look closely, and a stock room tells them nothing about the hand that will do their walls.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews that name the job",
+        paras: [
+          "Ask for the review on the last day, before the crew packs up. Send a link by text and ask for the job and the town in one sentence.",
+          "A review that says they painted our 1920s house and fixed the trim is worth ten that say great job. It matches searches and it answers the real fear: damage and mess.",
+          "Reply to every review. Answer the ones about paint smell, dust and delays calmly and factually. The next reader is deciding whether you will respect the house.",
+        ],
+      },
+      {
+        id: "mistakes",
+        h2: "Mistakes that cost calls",
+        paras: [
+          "These are common in this trade:",
+        ],
+        bullets: [
+          "A name stuffed with keywords, like Citywide Interior Exterior Painting. Google can suspend the profile.",
+          "No photos, so the profile looks new or inactive.",
+          "Hours that nobody keeps in the busy season.",
+          "The same phone number on two profiles.",
+          "Reviews bought or written by the owner.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Do it in this order",
+        paras: [
+          "Day one: category, area, hours, phone and a description with your three main jobs.",
+          "Week one: services, ten photos, and a link to your site on each main service.",
+          "Week two: a review request on the last day of every job.",
+          "Month one: one photo set and one post a week, and a reply to every old review.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach maintains this for painting contractors: the profile, the photos, the review requests, the job pages the services point to, the weekly post and the text back.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [painting contractor marketing ideas](/blog/painting-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What category should a painting contractor use?",
+        a: "Painter as the main category for most contractors. Add a second category only for work you really sell, like cabinet refinishing. Extra categories bring calls you must refuse.",
+      },
+      {
+        q: "Can a painting contractor hide the home address?",
+        a: "Yes. Use a service-area business profile. Google then hides the address and shows the towns you cover. List only the towns you will really drive to.",
+      },
+      {
+        q: "How many photos does a painting profile need?",
+        a: "Keep adding every week. Before and after pairs, finished rooms, exteriors and close-ups of trim work. Real photos only, never stock.",
+      },
+      {
+        q: "Do painting reviews help rankings?",
+        a: "Reviews help the customer decide and give the profile something to match. Reviews that name the job and the town help more than a high count with no detail. Nobody can promise a position.",
+      },
+      {
+        q: "How often should I post on the profile?",
+        a: "Once a week is enough. One photo, two sentences about the job and the town, and a link to the matching page on your site.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Google Business Profile for contractors", href: "/local-seo-services" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "painting-contractor-marketing-ideas",
+      "google-business-profile-for-contractors",
+      "painting-estimate-follow-up",
+    ],
+  },
+  {
+    slug: "how-to-get-more-painting-customers",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Painting",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Get More Painting Customers",
+    description:
+      "How to get more painting customers without shared leads: the profile, the photos, the price range, the estimate and the follow-up that win the job.",
+    h1: "How to get more painting customers",
+    dek: "There are four doors, and most painters knock on only one.",
+    takeaways: [
+      "The four doors are the map, the search, the referral and the past customer. Work them in that order.",
+      "Photos are the deciding factor in this trade, more than price.",
+      "A price range filters the callers who will never book.",
+      "A follow-up on the estimate is free and most painters skip it.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "doors",
+        h2: "The four doors",
+        paras: [
+          "New painting customers come from four places: the map, the search result, a referral from someone they trust, and a customer you already painted for.",
+          "The map brings the fastest calls, because the homeowner is nearby and in a hurry. The search brings the planned job. The referral brings the best margin. The past customer brings the cheapest work of all.",
+          "Most painters only work the referral door and wait. Work all four in order and the quiet weeks fill.",
+        ],
+      },
+      {
+        id: "map",
+        h2: "Door one: the map",
+        paras: [
+          "Set the profile category to Painter, add your service towns and hours, list your services and upload photos every week.",
+          "Then ask every customer for a review on the last day, and ask for the job and town in one sentence.",
+          "Test your phone. A painting call in May often comes at 7pm or on Saturday, and a missed call is a job for the next painter.",
+        ],
+      },
+      {
+        id: "search",
+        h2: "Door two: the search",
+        paras: [
+          "Write one page per job type, in the words the homeowner uses: interior painting, exterior painting, cabinet painting, deck staining, ceiling and trim.",
+          "On each page: what the job includes, what changes the price, a before and after pair, three reviews and a way to book.",
+          "Add the towns you work in on a service area page. Do not build forty near-identical town pages.",
+        ],
+      },
+      {
+        id: "referral",
+        h2: "Door three: the referral",
+        paras: [
+          "Realtors, property managers and interior designers all need a painter they can trust with someone else's house. One introduction with a photo and a price is enough.",
+          "Ask at the end of every good job: is there a neighbour or a friend who needs the same work. Three houses on one street saves drive time and brings three reviews from people who talk.",
+          "Thank the person who referred, in writing. A short note is remembered longer than a discount.",
+        ],
+      },
+      {
+        id: "past",
+        h2: "Door four: the past customer",
+        paras: [
+          "A house you painted three years ago needs the next room, the deck and the trim. Nobody calls unless you do.",
+          "Keep a list: name, address, what you painted, when, and the colours you used. Twice a year, send one useful message. In spring, exteriors and decks. In autumn, interiors before the holidays.",
+          "A list of three hundred past customers is a spring campaign you own, with no cost per lead.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These cost money and do not bring the call you want:",
+        ],
+        bullets: [
+          "Shared leads for single rooms.",
+          "A permanent discount that teaches customers to wait.",
+          "Stock photos and a gallery with no before shots.",
+          "Ads that run while nobody answers the phone.",
+          "A wall of text about quality instead of a photo of your own work.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: profile complete and the phone tested after 6pm.",
+          "Week two: the interior and exterior pages with photos and a price range.",
+          "Month one: a review request on every job and the estimate follow-up on the calendar.",
+          "Month two: five realtor or property manager introductions, and the first past-customer message.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach runs all four doors for painting contractors: the profile, the job pages, the review requests, the estimate follow-up, the past-customer messages and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the full idea list, read [painting contractor marketing ideas](/blog/painting-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do painters get more customers fast?",
+        a: "Message the customers you already painted for and post two photos of your latest job. Then ask the last ten customers for a review. Past customers and the map bring calls before any ad does.",
+      },
+      {
+        q: "Is Facebook good for painting leads?",
+        a: "It can work for exterior and neighbourhood work, but only with photos of your own jobs and a local radius. A page with stock photos and no reviews brings nothing.",
+      },
+      {
+        q: "Should painters offer free estimates?",
+        a: "Most do, because the market expects it. Make it worth the trip: send a written scope the same evening and follow up three times. A free estimate with no follow-up is wasted fuel.",
+      },
+      {
+        q: "How do I win a painting job against a cheaper bid?",
+        a: "Do not fight on the last dollar. Show your own photos, a written scope that names the paint and the number of coats, and a start date you will keep. Cheap bids often exclude prep, and prep is the job.",
+      },
+      {
+        q: "Do painters need a blog?",
+        a: "Less than they need job pages, photos and a complete profile. A short weekly post helps for common questions, like how many coats, how long paint lasts or how to pick a colour.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "painting-contractor-marketing-ideas",
+      "painting-estimate-follow-up",
+      "painting-google-business-profile",
+    ],
+  },
+  {
+    slug: "painting-estimate-follow-up",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Painting",
+    tradeHref: "/home-service-business-marketing",
+    title: "Painting Estimate Follow-Up",
+    description:
+      "A simple follow-up plan for painting estimates: what to send, when to send it and what to say, so a good quote does not die in silence.",
+    h1: "Painting estimate follow-up: what to send and when",
+    dek: "You gave a fair price. Then you waited, and the job went to the painter who did not.",
+    takeaways: [
+      "Send the written estimate the same evening, while your visit is still the last thing they saw.",
+      "Follow up at day two, day seven and day twenty-one, with something useful each time.",
+      "Ask one closing question: is there a date that works for you, or a question I did not answer.",
+      "Stop after three. A fourth message costs you the referral.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "same-day",
+        h2: "The same-evening estimate",
+        paras: [
+          "The estimate should arrive before the homeowner forgets what the walls looked like. Send it the same evening, one page, in plain words.",
+          "On the page: the rooms or the exterior, the prep you will do, the paint you will use, how many coats, how long it takes, the price and what is not included.",
+          "The last line is the one that wins jobs: the range of start dates you can offer. A start date turns a price into a plan.",
+        ],
+      },
+      {
+        id: "sequence",
+        h2: "The four messages",
+        paras: [
+          "Send these from your own phone, in your own words:",
+        ],
+        bullets: [
+          "Day zero: here is the estimate, and here is the date range. One question: does this look like what you had in mind.",
+          "Day two: one useful addition. A photo of a similar room, or a note on the paint you recommend and why.",
+          "Day seven: a calm note that the schedule for that month is filling, with two real dates.",
+          "Day twenty-one: the last one. Say you will close the file, and that they are welcome to call when they are ready.",
+        ],
+      },
+      {
+        id: "words",
+        h2: "Words that do not beg",
+        paras: [
+          "Do not ask if they are still interested. That question is easy to ignore and it puts the decision in their hands with no reason to answer.",
+          "Ask a question that is easy to answer: is the colour picked, is the date the problem, is the price the problem. A specific question gets a reply, and the reply tells you what to fix.",
+          "If the answer is the price, do not drop it by ten percent. Offer a smaller scope: one room first, the trim next spring, the repaired wall excluded.",
+        ],
+      },
+      {
+        id: "track",
+        h2: "Put it on the calendar",
+        paras: [
+          "Follow-up fails in busy weeks, and busy weeks come right after you give the most estimates. Put three dates in the calendar at the time you send the quote.",
+          "Name each one: quote follow-up, Mrs Alvarez, day seven. A reminder with a name gets done. One that says follow up does not.",
+          "At the end of the month, count how many estimates you sent and how many you won. Most painters who start counting find two or three easy jobs a month that were lost to silence.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These turn a warm lead cold:",
+        ],
+        bullets: [
+          "Calling every day. This reads as desperate and it gets blocked.",
+          "A discount in the first follow-up. It tells them the first price was not real.",
+          "A long email that repeats the whole estimate.",
+          "Automatic messages that sound like a machine.",
+          "More than three follow-ups.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach puts the estimate follow-up on a schedule for painting contractors and other trades, and keeps every reply in one inbox with the customer's history.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [painting contractor marketing ideas](/blog/painting-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How soon should I send a painting estimate?",
+        a: "The same evening. The visit is still fresh, and a fast written scope makes you look organised. Include the prep, the paint, the coats, the price and a range of start dates.",
+      },
+      {
+        q: "How many times should I follow up on an estimate?",
+        a: "Three times: day two, day seven and day twenty-one. Then stop and note the file as closed. A fourth message costs you the referral.",
+      },
+      {
+        q: "What should I say in a follow-up?",
+        a: "Add something useful, then ask one specific question: is the colour picked, or is the date the problem. Do not ask if they are still interested.",
+      },
+      {
+        q: "Should I lower my price if they say it is too high?",
+        a: "Not by a flat discount. Offer a smaller scope instead: one room now, trim later. A discount tells the customer your first number was not real.",
+      },
+      {
+        q: "Is a phone call better than a text?",
+        a: "A text is easier to answer and gets read. Use a call for the first follow-up if the customer prefers to talk, and keep the rest short and written.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "All-in-one inbox", href: "/all-in-one-inbox" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "painting-contractor-marketing-ideas",
+      "how-to-get-more-painting-customers",
+      "painting-slow-season-marketing",
+    ],
+  },
+  {
+    slug: "painting-slow-season-marketing",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Painting",
+    tradeHref: "/home-service-business-marketing",
+    title: "Painting Marketing in the Slow Season",
+    description:
+      "How painting contractors keep the crew working in the slow season: interior work, turnover and commercial accounts, past-customer messages and gift-card offers.",
+    h1: "Painting marketing in the slow season",
+    dek: "Winter does not stop the work. It stops the exterior work.",
+    takeaways: [
+      "Switch the message from exterior to interior as soon as the weather turns.",
+      "Reach out to property managers and landlords for turnover work every month.",
+      "One message to past customers, offering a real date, fills quiet weeks.",
+      "Do not discount. Sell the jobs that only happen indoors.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "switch",
+        h2: "Change the page, not the price",
+        paras: [
+          "In November the exterior page stops selling, and the same site keeps showing it. The first slow-season move is to change what the site leads with.",
+          "Put the interior page first. Rename the offer: one room before the holidays, the basement in February, trim, doors and cabinets during the cold months.",
+          "Then update the profile: the weekly post, the main photo and the description. A profile that still shows a deck in January looks like a business that is closed for the season.",
+        ],
+      },
+      {
+        id: "accounts",
+        h2: "The accounts that work all winter",
+        paras: [
+          "Property managers, small landlords and realtors need painting every month: turnovers, rentals, a unit before a showing. That work does not wait for spring.",
+          "Reach them with one short introduction and one example: here is what I painted last week, here is the price and here is my number. Ask for one small job first.",
+          "One good property manager can fill a quiet January. Keep the promise you make on speed and on photos when the unit is done.",
+        ],
+      },
+      {
+        id: "past",
+        h2: "One message to past customers",
+        paras: [
+          "You painted a hallway for someone two years ago. The bedrooms, the trim, the cabinets and the basement are still there.",
+          "Send one short message: we have space in January, here is what an interior room costs this winter, would you like a date. One message, one offer, one real date.",
+          "Do this in early November and again in January. Two messages a year to the right list bring more work than any ad in the slow months.",
+        ],
+      },
+      {
+        id: "offer",
+        h2: "An offer that is not a discount",
+        paras: [
+          "A discount trains the customer to wait for the slow season next year. Offer something else: a bundled date, a free colour consult, or a set price for a room booked in December.",
+          "A gift card for a room repaint is a real product in December, when people look for a present for a parent or a new homeowner. Sell it at a fixed price for a fixed scope.",
+          "Keep the offer simple and dated. One offer, one month, one price.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These lose money in a slow month:",
+        ],
+        bullets: [
+          "A 30 percent off coupon that sets the price for next year too.",
+          "Exterior ads in January.",
+          "Cutting the crew before trying the interior and turnover work.",
+          "A sale post every week, which makes the page look desperate.",
+          "Taking a job at cost just to keep busy.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach runs the slow-season plan for painting contractors: the seasonal page change, the past-customer message, the posts, the review requests and one inbox for the replies.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the full idea list, read [painting contractor marketing ideas](/blog/painting-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do painters get work in the winter?",
+        a: "Sell interior work, reach property managers for turnover painting, and send one message to past customers with a real January date. Keep the profile and the site showing the indoor offer.",
+      },
+      {
+        q: "Should I discount in the slow season?",
+        a: "Usually not. A discount sets the price for next year too. Offer a bundled date, a colour consult or a fixed-price room instead.",
+      },
+      {
+        q: "Where do I find property managers to paint for?",
+        a: "Start with the ones near you, the small offices and the landlords with a few units. Send one short message with a photo, a price and your number, and ask for one small turnover job.",
+      },
+      {
+        q: "Is a gift card a good idea for a painter?",
+        a: "Yes in December, if the scope is fixed and the price is clear. A gift card for one room repaint at a set price is a simple product, and it brings a booked job in January.",
+      },
+      {
+        q: "How early should I plan for the slow season?",
+        a: "In early autumn. Change the site and the profile in October, contact property managers in October, and send the first past-customer message in early November.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: [
+      "painting-contractor-marketing-ideas",
+      "painting-estimate-follow-up",
+      "how-to-get-more-painting-customers",
+    ],
+  },
+  {
+    slug: "cleaning-business-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Cleaning",
+    tradeHref: "/home-service-business-marketing",
+    title: "Cleaning Business Marketing Ideas",
+    description:
+      "Cleaning business marketing ideas that fill a weekly route: recurring plans, a clear price, one neighbourhood at a time, reviews and a team photo.",
+    h1: "Cleaning business marketing ideas: sell the weekly plan, not the one-off",
+    dek: "One deep clean pays a day. One recurring plan pays a year.",
+    takeaways: [
+      "Recurring plans are the business. Market the plan, not the one-time deep clean.",
+      "Pick a neighbourhood and saturate it. Drive time is the biggest cost in cleaning.",
+      "A price you can state, with what is included, removes the main reason people hesitate.",
+      "Trust is the sale: a team photo, a named owner and a clear check-in process.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is the second visit",
+        paras: [
+          "A cleaning business is not built on the first clean. It is built on the second, the fifth and the fortieth. A one-time deep clean is a busy week. A recurring plan is a route you can plan and staff.",
+          "That changes what you market. Instead of the cheapest one-off clean, sell the weekly or every-two-weeks plan, with a price, a checklist and a fixed day.",
+          "It also changes who you target. A homeowner who books a plan is usually busy, has a steady income and lives close to your other customers. That is the lead worth paying attention to.",
+        ],
+      },
+      {
+        id: "nine-point",
+        h2: "The nine-point list",
+        paras: [
+          "Score your setup against each line.",
+        ],
+        bullets: [
+          "A profile with house cleaning as the main category and your towns listed.",
+          "A pricing section with real numbers and what is included in each plan.",
+          "A page for the kinds of cleaning you sell: recurring, deep, move-out, office.",
+          "A team photo and the owner's name, because a stranger enters the house.",
+          "A checklist the customer can read before the first visit.",
+          "A booking form that asks for the size of the home and the frequency.",
+          "A text back for calls that come while you are cleaning.",
+          "A review request after the second clean, not the first.",
+          "A reminder to book the next visit before the crew leaves.",
+        ],
+      },
+      {
+        id: "neighbourhood",
+        h2: "One neighbourhood at a time",
+        paras: [
+          "Cleaning has a tight margin and a high travel cost. Three homes on one street are far better than three spread across a county.",
+          "So pick the area where you already clean, and make it known: one post, one page, one offer for that area. Ask each customer for the neighbour, and give a small thank-you when the referral books.",
+          "In a subdivision, one clean van on the street brings a call within a month. That is the cheapest growth a cleaning business has.",
+        ],
+      },
+      {
+        id: "price",
+        h2: "Say the price and the plan",
+        paras: [
+          "The most common question is how much for my house. Most cleaning sites answer with a form, and the visitor leaves for a site that gives a number.",
+          "Publish a starting range: hourly or per visit, by number of bedrooms and bathrooms, with what is included. Say what changes it: pets, deep clean, inside the fridge, laundry.",
+          "Then explain the plan: weekly, every two weeks or monthly, and what happens if a visit is skipped. A plan customer wants the rules before she wants the discount.",
+        ],
+      },
+      {
+        id: "trust",
+        h2: "Trust is the whole sale",
+        paras: [
+          "You are asking to be alone in someone's home. The customer is deciding whether the crew is insured, vetted and the same people each visit.",
+          "Answer it on the site: who comes, whether it is the same team, how you hire, whether you are insured, and what happens if something breaks. A short paragraph and a team photo do most of the work.",
+          "Reviews do the rest, especially ones that name the plan and the town: they clean our house every two weeks and the same two people come.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong customer:",
+        ],
+        bullets: [
+          "Shared leads sold to several cleaning companies at once.",
+          "A deep discount for a one-time clean that never renews.",
+          "Stock photos of a spotless kitchen nobody has lived in.",
+          "A price list with no detail about what is included.",
+          "Taking every job in a wide radius and losing the day in the car.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, towns, hours and photos on the profile. Test your phone while the crew is out.",
+          "Week two: the pricing page with real numbers, the plan options and a checklist.",
+          "Month one: the team photo, the trust paragraph, and a review request after the second clean.",
+          "Month two: one neighbourhood offer, and the referral question at every visit.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for cleaning companies and other home service businesses: the pricing and plan pages, the profile work, review requests, the weekly post, the text back and one inbox for every booking request.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the first-customer plan, read [how to get cleaning clients](/blog/how-to-get-cleaning-clients).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do cleaning businesses get more customers?",
+        a: "Sell the recurring plan with a real price, saturate one neighbourhood, keep the profile complete, ask for reviews after the second clean and ask every happy customer for the neighbour.",
+      },
+      {
+        q: "Should I post cleaning prices on my website?",
+        a: "Yes, at least a starting range by bedrooms and bathrooms, with what is included. A visitor who sees no price often leaves for a site that shows one.",
+      },
+      {
+        q: "How do I get recurring clients instead of one-off cleans?",
+        a: "Offer the plan on the first visit, at a small discount, and book the next date before the crew leaves. Repeat customers are worth far more than a one-time deep clean.",
+      },
+      {
+        q: "Are paid cleaning leads worth it?",
+        a: "Rarely. A shared lead is sold to several companies and the price is high for a single visit. The map, reviews and one neighbourhood bring cheaper recurring work.",
+      },
+      {
+        q: "What should a cleaning website show first?",
+        a: "The service area, the price range, the plan options and the phone number. Then the team photo and a short note about who comes into the home.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Google review automation", href: "/google-review-automation" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "how-to-get-cleaning-clients",
+      "house-cleaning-google-business-profile",
+      "cleaning-business-website-checklist",
+    ],
+  },
+  {
+    slug: "how-to-get-cleaning-clients",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Cleaning",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Get Cleaning Clients",
+    description:
+      "How to get cleaning clients with no ad budget: the first ten customers, the profile, one neighbourhood, the referral ask and the plan that keeps them.",
+    h1: "How to get cleaning clients: the first ten, then the route",
+    dek: "Ten clients in one area is a route. A hundred spread out is a driving job.",
+    takeaways: [
+      "Start with ten clients in one area, not fifty across a county.",
+      "A neighbour referral beats any ad for a cleaning business.",
+      "The profile and reviews do the trust work before the first call.",
+      "Keep clients by booking the next visit before you leave.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "first-ten",
+        h2: "The first ten clients",
+        paras: [
+          "The first ten clients come from people who already know you: family, neighbours, the parents at school, the people at your last job. That is not a small start, it is a route.",
+          "Ask each of them for one thing: a plan, not a favour. A weekly or every-two-weeks clean at a fair price. Then ask each one for one neighbour.",
+          "Ten clients in one area is a day's work with little driving. Ten spread across a county is the same work with two hours in the car.",
+        ],
+      },
+      {
+        id: "profile",
+        h2: "The profile does the trust work",
+        paras: [
+          "A homeowner will not let a stranger into the house because of a Facebook post. She checks the profile: photos, reviews, hours, the area and whether the business looks real.",
+          "Set house cleaning as the main category, add your towns and hours, and upload photos of real work. Add a short description that says who comes and whether it is the same team.",
+          "Then ask the first ten clients for a review after the second clean, with a link by text. A review that names the plan and the town is worth more than a discount.",
+        ],
+      },
+      {
+        id: "area",
+        h2: "Own one area",
+        paras: [
+          "Pick the area you already serve and say it everywhere: on the site, in the profile, in every post. A cleaning business that says the whole city wins nothing, because it looks like everyone else.",
+          "Add one page for that area with the streets or the subdivision, a price range and two reviews from local clients. Then repeat it in a weekly post with a photo.",
+          "When you have ten clients there, pick the next area the same way. Routes grow in blocks, not rings.",
+        ],
+      },
+      {
+        id: "keep",
+        h2: "Keep the clients you win",
+        paras: [
+          "Winning a client costs more than keeping one. Book the next visit before the crew leaves, on a fixed day, and send a reminder the day before.",
+          "If a visit is skipped, call once and offer the next date. A plan client who misses two visits in a row usually cancels, and a short call often saves the account.",
+          "Ask every three months whether anything should change. One question keeps the plan alive and gives you a review at the right moment.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These waste money at the start:",
+        ],
+        bullets: [
+          "Buying shared leads before you have ten clients.",
+          "A flyer drop across a whole city instead of one subdivision.",
+          "A discount that makes the plan unprofitable at the price you wanted.",
+          "A site with no price and no area.",
+          "Taking a client forty minutes away because the day is empty.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for cleaning companies: the area pages, the pricing page, the profile work, review requests, the weekly post, the text back and one inbox for every booking request.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [cleaning business marketing ideas](/blog/cleaning-business-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get my first cleaning clients?",
+        a: "Start with people who know you, ask for a plan rather than a favour, and ask each client for one neighbour. Ten clients in one area is a working route.",
+      },
+      {
+        q: "How long does it take to build a cleaning business?",
+        a: "It depends on the area and the price. Most small companies reach a full route in a year or two by keeping clients and adding one area at a time. Nobody can promise a date.",
+      },
+      {
+        q: "Is Facebook good for finding cleaning clients?",
+        a: "Local groups can bring first clients, but only with photos, a price and a real area. Do not rely on them alone: the profile and reviews carry the trust.",
+      },
+      {
+        q: "How do I keep cleaning clients from leaving?",
+        a: "Book the next visit before you leave, keep the same team when you can, send a reminder the day before and ask once a quarter if anything should change.",
+      },
+      {
+        q: "Should a cleaning business charge by the hour or by the visit?",
+        a: "By the visit for a recurring plan, priced from the size of the home. It is easier for the client to compare and easier for you to plan the day.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "cleaning-business-marketing-ideas",
+      "house-cleaning-google-business-profile",
+      "how-to-get-commercial-cleaning-contracts",
+    ],
+  },
+  {
+    slug: "house-cleaning-google-business-profile",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Cleaning",
+    tradeHref: "/home-service-business-marketing",
+    title: "Google Business Profile for Cleaners",
+    description:
+      "Set up a house cleaning Google Business Profile: category, service area, hours, photos, reviews and the settings that decide who finds the listing.",
+    h1: "Google Business Profile for a house cleaning business",
+    dek: "The map is where a homeowner finds a cleaner she has never met.",
+    takeaways: [
+      "House cleaning is the main category. Add only categories you really sell.",
+      "Use a service area if the crew never works from a shop.",
+      "Photos of real homes and a team photo build the trust the visit needs.",
+      "Ask for the review after the second clean, when the plan is real.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "category",
+        h2: "Category and service area",
+        paras: [
+          "House cleaning is the main category for most home cleaning businesses. Add office cleaning or carpet cleaning only if you really sell them, because each category brings calls you must answer.",
+          "If customers never come to your address, set the profile as a service-area business. Google then hides the street address and shows the towns you cover.",
+          "List towns where you already have clients. A wide area brings calls you decline, and each declined call weakens the match between the profile and the searches that matter.",
+        ],
+      },
+      {
+        id: "hours",
+        h2: "Hours and answering",
+        paras: [
+          "A crew is in a house from eight to four, so the office phone often rings unanswered. Say the truth on the profile: phone hours are short, and messages get a reply the same day.",
+          "Then keep that promise with a text back. A missed call gets an automatic text with a time you will reply, and the booking ask stays in one inbox.",
+          "Do not post hours you cannot keep. A homeowner who calls twice and hears nothing books with the next cleaner.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos and services",
+        paras: [
+          "Add real photos: a finished kitchen, a made bed, a clean bathroom, the team, the van. Ask the client before you post and keep addresses and family photos out of the frame.",
+          "List the services you sell with short descriptions: recurring cleaning, deep clean, move-out clean, office cleaning. Say what is included rather than using words like sparkle.",
+          "A post once a week keeps the profile active. One photo, two sentences and a link to your pricing page is enough.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "When to ask for the review",
+        paras: [
+          "Ask after the second clean, not the first. By then the client knows the crew, the plan is settled and the review is about a real relationship.",
+          "Send a link by text and ask for the plan and the town in one sentence. That detail is what the next reader wants and what the profile can match.",
+          "Reply to every review. Answer complaints about a missed corner or a changed day calmly, and say what you changed.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "Mistakes to avoid",
+        paras: [
+          "These are common and they cost bookings:",
+        ],
+        bullets: [
+          "A name stuffed with keywords, like Sparkle House Cleaning Deep Clean Move Out. It can be suspended.",
+          "No photos and no services, so the profile has nothing to match.",
+          "An address shown when nobody works there.",
+          "Buying reviews, or asking staff and family to post them.",
+          "The same phone number on several profiles.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach maintains the profile for cleaning companies: the categories, the service area, the photos, the weekly post, the review requests and the pages each service points to.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [local SEO page](/local-seo-services) shows what is included. For the wider plan, read [cleaning business marketing ideas](/blog/cleaning-business-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the best Google category for a cleaning business?",
+        a: "House cleaning for most home cleaning companies. Add office cleaning or carpet cleaning only if you really sell that work, because each category brings calls you must answer.",
+      },
+      {
+        q: "Should a cleaner hide the home address?",
+        a: "Yes, if customers never come there. Use a service-area business profile so Google shows the towns you cover instead of your street address.",
+      },
+      {
+        q: "Should a cleaning profile show prices?",
+        a: "Google's profile has no price list, so put a starting range in the description and link to your pricing page. The profile gets the call, the page answers the price question.",
+      },
+      {
+        q: "How many reviews does a cleaning business need?",
+        a: "There is no number that guarantees anything. Steady reviews that name the plan and the town help more than a burst of short ones. Ask after the second clean.",
+      },
+      {
+        q: "How often should I post on the profile?",
+        a: "Once a week. One photo of a real job, two sentences about the area and a link to your pricing page.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "cleaning-business-marketing-ideas",
+      "google-business-profile-for-contractors",
+      "how-to-get-cleaning-clients",
+    ],
+  },
+  {
+    slug: "cleaning-business-website-checklist",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Cleaning",
+    tradeHref: "/home-service-business-marketing",
+    title: "Cleaning Website Checklist",
+    description:
+      "A cleaning business website checklist: pricing, plan options, area, trust proof, booking form and speed, in the order that wins the booking.",
+    h1: "Cleaning business website: the checklist that wins bookings",
+    dek: "A visitor is deciding whether to let your crew into her home. The site answers that in ten seconds.",
+    takeaways: [
+      "The price range, the area and the phone number belong on the first screen.",
+      "Show the plan options, not only a deep clean.",
+      "Trust proof is the product: who comes, insurance, same team, what breaks.",
+      "One short booking form with the size of the home and the frequency.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "first-screen",
+        h2: "The first screen",
+        paras: [
+          "A homeowner on a phone wants three things: do you clean my area, what does it cost roughly, and how do I book. Put all three above the fold.",
+          "One line for the area, one line for the starting price, one button for the booking form and a tap-to-call number.",
+          "Do not open with a stock photo of a spotless living room and the word Sparkle. Open with the answer.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages you need",
+        paras: [
+          "Six pages are enough to start:",
+        ],
+        bullets: [
+          "Home, with the area, price range and booking button.",
+          "Pricing, with the plans and what is included.",
+          "Recurring cleaning, the plan you want to sell.",
+          "Deep clean and move-out clean, for the one-time work.",
+          "Office cleaning, if you sell it.",
+          "About and contact, with the team, the insurance and the form.",
+        ],
+      },
+      {
+        id: "trust",
+        h2: "Trust proof",
+        paras: [
+          "Write one paragraph that answers the real fear: who is coming into my house.",
+          "Say whether it is the same team each visit, how you hire, whether you are insured, and what happens if something is damaged. Add a team photo and the owner's name.",
+          "Then put three reviews next to the booking form, not on a separate page nobody opens.",
+        ],
+      },
+      {
+        id: "form",
+        h2: "The booking form",
+        paras: [
+          "Ask for five things: name, phone, area, size of the home and how often. That is enough to quote and to plan a route.",
+          "Send it to your phone and reply the same day. A cleaning lead that waits two days has already booked someone else.",
+          "If you can, offer a time to talk instead of promising a quote. A two-minute call books more cleaning plans than an email thread.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "Speed and photos",
+        paras: [
+          "Compress your photos before you upload. One clear photo of each kind of room beats a gallery of twenty.",
+          "Test the site on your phone, on mobile data. If the price range is below three screens or the phone number is hard to tap, fix that before anything else.",
+          "Keep one video at most, and only if it loads fast. A slow hero video loses more bookings than it wins.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs cleaning websites: the pricing page, the plan pages, the trust section, the booking form, the profile work and the weekly post.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [website design page](/website-design-for-contractors) shows what is included. For the wider plan, read [cleaning business marketing ideas](/blog/cleaning-business-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What should a cleaning website include?",
+        a: "The area, a starting price, the plan options, a short trust paragraph about who comes, a team photo, three reviews and a five-field booking form.",
+      },
+      {
+        q: "Should I show cleaning prices on my site?",
+        a: "Show a starting range by bedrooms and bathrooms. It filters the callers who will never book and answers the first question every client has.",
+      },
+      {
+        q: "How do I make my cleaning site look trustworthy?",
+        a: "Use real photos, name the owner, say whether it is the same team, state that you are insured and explain what happens if something is damaged. Stock photos do the opposite.",
+      },
+      {
+        q: "Do I need online booking?",
+        a: "Not at the start. A short form that reaches your phone and gets a same-day reply is enough. Add online booking when the volume makes the phone the bottleneck.",
+      },
+      {
+        q: "How fast should the site load?",
+        a: "Aim for the main content in about 2.5 seconds, which is Google's guidance. Most slow cleaning sites are slow because of large photos.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "cleaning-business-marketing-ideas",
+      "house-cleaning-google-business-profile",
+      "contractor-website-design-checklist",
+    ],
+  },
+  {
+    slug: "how-to-get-commercial-cleaning-contracts",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Cleaning",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Win Commercial Cleaning Contracts",
+    description:
+      "How to get commercial cleaning contracts: who to call, the walk-through, the bid that wins and the routine that keeps an account for years.",
+    h1: "How to get commercial cleaning contracts",
+    dek: "One office account is a month of steady work. Getting it is a process, not a flyer.",
+    takeaways: [
+      "Target small offices and clinics near your current route, not the big contracts first.",
+      "Ask for a walk-through, then bid on the scope you actually saw.",
+      "A written scope and a fixed schedule win more than the lowest price.",
+      "Keep the account with a named contact and a monthly check.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "who",
+        h2: "Who to call first",
+        paras: [
+          "The best first commercial client is a small office, clinic or studio within ten minutes of your houses. It fits the route, it does not need a night crew and one decision maker signs.",
+          "Look for the places you already pass: dental offices, insurance agencies, small law firms, gyms, churches and property managers with a few buildings.",
+          "Skip the large facilities with a bid portal for now. They ask for insurance levels, references and a year of experience that a young company does not have yet.",
+        ],
+      },
+      {
+        id: "approach",
+        h2: "The approach that gets a walk-through",
+        paras: [
+          "Send one short message or walk in with one page: what you clean, your area, your insurance, one reference and your number. Ask for fifteen minutes and a walk-through.",
+          "Do not send a price on that first contact. You have not seen the space, and a number without a scope is a number they will use to beat someone else.",
+          "Follow up once in a week, then once more in a month. Office managers get busy, and the second contact is often the one that books.",
+        ],
+      },
+      {
+        id: "walkthrough",
+        h2: "The walk-through",
+        paras: [
+          "Walk the space and write down the rooms, the floors, the bathrooms, the trash, the kitchen, the hours and the access. Take photos.",
+          "Ask three questions: what does the current cleaner miss, who signs off, and what time can we start. The answers tell you what to promise and what not to.",
+          "Then quote the scope you saw, with the frequency, the tasks and the exclusions. Put the mop bucket and the supply cost in the number, not in a footnote.",
+        ],
+      },
+      {
+        id: "keep",
+        h2: "Keeping the account",
+        paras: [
+          "One lost night can lose an account, so make it easy to raise a problem: one named contact, one number and one monthly check.",
+          "Send a short monthly note with what was done and anything you noticed: a broken lock, a stain that needs a different product. That note is what a client remembers at renewal.",
+          "Train the crew to the written scope. Most complaints come from a task that was never written down, not from laziness.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These lose contracts or money:",
+        ],
+        bullets: [
+          "Bidding low to win, then cutting the tasks to save the margin.",
+          "Taking a night contract when you have no supervisor for it.",
+          "Promising a start date before you have the crew.",
+          "Ignoring insurance limits in the request.",
+          "Chasing every large contract while your route is empty.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds the pages and the follow-up that commercial buyers look for: a commercial cleaning page with your insurance and scope, the profile work, the proposal follow-up and one inbox for every enquiry.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [cleaning business marketing ideas](/blog/cleaning-business-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get my first commercial cleaning contract?",
+        a: "Start with small offices near your route. Send one page with your services, insurance and one reference, and ask for a walk-through. Then bid the scope you saw, not a guess.",
+      },
+      {
+        q: "What should a commercial cleaning bid include?",
+        a: "The frequency, the rooms, the tasks, the hours, the exclusions and the supplies. Add insurance and one reference. A written scope is what separates you from a low bid.",
+      },
+      {
+        q: "How do I price commercial cleaning?",
+        a: "Price the work you saw: hours times a rate you can pay, plus supplies and a margin for the supervisor time. Do not price to match a competitor's number.",
+      },
+      {
+        q: "Is night cleaning worth it?",
+        a: "Only with a supervisor. A night contract without one loses accounts fast, because nobody checks the work and the client complains to you first.",
+      },
+      {
+        q: "How long do commercial accounts last?",
+        a: "Years, when the scope is clear and the contact is named. Keep a monthly note and fix small problems early. Most losses come from silence, not from price.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "cleaning-business-marketing-ideas",
+      "how-to-get-cleaning-clients",
+      "cleaning-business-website-checklist",
+    ],
+  },
+  {
+    slug: "landscaping-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Landscaping",
+    tradeHref: "/home-service-business-marketing",
+    title: "Landscaping Marketing Ideas",
+    description:
+      "Landscaping marketing ideas for a small crew: one page per job, design photos, a maintenance plan, one neighbourhood at a time and reviews that name the town.",
+    h1: "Landscaping marketing ideas: sell the maintenance plan",
+    dek: "One install is a month. One maintenance plan is every month.",
+    takeaways: [
+      "The install pays once. The maintenance plan pays all year, so sell the plan.",
+      "Photos of finished yards beat every sentence on your site.",
+      "Work one neighbourhood at a time. Travel time kills a landscaping margin.",
+      "Offer the plan on the install invoice, when the yard is fresh and the money is spent.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is next spring",
+        paras: [
+          "A landscaping company sells two different things. An install, mulch and stone project is a large one-time payment with a big crew and a tight window. A maintenance plan is a small monthly payment with the same crew and no selling cost.",
+          "The install is what the homeowner searches for. The plan is what pays the winter. So the site should win the install search and turn it into the plan on the invoice.",
+          "Most small crews do neither: they take the install, skip the plan and start each spring from zero, buying leads again.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score the setup against each line.",
+        ],
+        bullets: [
+          "A profile with landscaper as the main category and the jobs you want listed.",
+          "One page per job: landscape design, sod, mulch and bed clean-up, hardscape, irrigation, lawn maintenance.",
+          "Photos of your own finished yards, before and after, with the town.",
+          "A maintenance plan page with a price and what is included each month.",
+          "A review request at the end of the first mow, not the install.",
+          "A text back for calls that come while the crew is on a machine.",
+          "A route map: the neighbourhoods you serve, mixed with places you want.",
+          "A spring reminder to every plan customer a month before the season.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Yards sell yards",
+        paras: [
+          "Landscaping is bought with the eyes. A finished bed with fresh edge and mulch does more than any paragraph about craftsmanship.",
+          "Shoot before and after from the same spot. Add one close-up of an edge, a stone wall or a clean line. Get the light right and shoot in the morning or late afternoon.",
+          "Ask before you post, keep the house number out of the frame and never use a stock yard. A homeowner can tell, and it costs you the call.",
+        ],
+      },
+      {
+        id: "plan",
+        h2: "The plan is the product",
+        paras: [
+          "Offer three plans, not one: mow and edge, mow plus beds, and a full plan with trimming, blowing and a seasonal clean-up. Price them per visit or per month and say what happens in winter.",
+          "Offer the plan on the install invoice. A homeowner who has just spent five thousand dollars on a yard will listen to a monthly number that protects it.",
+          "Then be reliable. In this trade, a crew that comes on the same day every week keeps the account for years, and one that comes whenever it can loses it by July.",
+        ],
+      },
+      {
+        id: "route",
+        h2: "One neighbourhood at a time",
+        paras: [
+          "Travel is the biggest silent cost in landscaping. Three yards on one street are worth more than five across town, even at the same price.",
+          "Pick the neighbourhood where you already work and get known there: a post, a page, a sign in the yard while you work and one neighbour offer.",
+          "Ask for the neighbour at the end of every visit. In a subdivision with one builder, the yards are the same size and the same age, and one good job brings two calls.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong job:",
+        ],
+        bullets: [
+          "Shared leads for small mowing jobs.",
+          "A site with one Services page and no photos.",
+          "Forty town pages with the same text and a new town name.",
+          "Discounting a spring clean-up to win a install quote.",
+          "Stock photos of a yard you never built.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, service area, hours and ten real photos on the profile.",
+          "Week two: the maintenance plan page with prices, and one install page with before and after photos.",
+          "Month one: a review request after the first visit, and the text back.",
+          "Month two: the route page for one neighbourhood, and the plan offer on every invoice.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for landscaping companies: the plan and job pages, the profile work, the review requests, the spring reminder, the weekly post and one inbox for every enquiry.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the profile setup, read [landscaping Google Business Profile](/blog/landscaping-google-business-profile).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do landscaping companies get more customers?",
+        a: "Show real photos of finished yards, sell a maintenance plan with a price, work one neighbourhood at a time, ask for a review after the first visit and offer the plan on every install invoice.",
+      },
+      {
+        q: "Should I sell maintenance plans?",
+        a: "Yes. They smooth the income, fill the crew in quiet weeks and keep the customer away from the next company. Price three levels and say what each one includes.",
+      },
+      {
+        q: "Are shared landscaping leads worth it?",
+        a: "Rarely for mowing. The lead is sold to several companies and the price is high for a small job. Own your route and your reviews instead.",
+      },
+      {
+        q: "How do I win bigger install jobs?",
+        a: "Show before and after photos of similar yards, give a written scope with the plant list and the timeline, and follow up three times. Design buyers compare carefully and most companies go quiet.",
+      },
+      {
+        q: "Do I need a blog for a landscaping business?",
+        a: "Less than you need job pages, photos and a plan page. A weekly post helps for seasonal questions, like when to mulch or how often to water new sod.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "landscaping-google-business-profile",
+      "how-to-get-landscaping-clients",
+      "commercial-landscaping-and-hoa-contracts",
+    ],
+  },
+  {
+    slug: "landscaping-google-business-profile",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Landscaping",
+    tradeHref: "/home-service-business-marketing",
+    title: "Landscaping Google Business Profile",
+    description:
+      "A landscaping Google Business Profile setup: category, service area, photos of real yards, reviews and the hours that match a crew in the field.",
+    h1: "Landscaping Google Business Profile: the local setup",
+    dek: "A homeowner with a dead lawn calls from the map. Your photos decide if she taps your name.",
+    takeaways: [
+      "Landscaper is the main category, with mowing, sod and design listed as services.",
+      "Use a service area and name the towns you really cover.",
+      "Yard photos, not logos, are the proof here. Add them weekly.",
+      "Ask for the review after the first visit, when the change is visible.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "category",
+        h2: "Category, area and hours",
+        paras: [
+          "Landscaper is the main category for most crews. Add lawn care service, sod supplier or irrigation contractor only if you really sell that work.",
+          "Set a service area if the crew does not work from a shop with customers at the gate. Name the towns you will really cover, and keep the radius tight enough for a profitable route.",
+          "Set hours that match the phone. A crew starts at seven, so the phone is often silent until the afternoon. Say so in the description and use a text back.",
+        ],
+      },
+      {
+        id: "services",
+        h2: "Services and photos",
+        paras: [
+          "List the jobs you want in the words a homeowner uses: lawn mowing, mulching, sod installation, landscape design, bed clean-up, irrigation repair, hardscape.",
+          "Photos are the whole decision here. Add a few each week: a finished yard, a fresh bed edge, a before and after pair, a crew photo in front of the job.",
+          "Skip the logo and the stock garden. A profile with forty of your own yards looks like the busiest company in town.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews and the plan",
+        paras: [
+          "Ask after the first visit. That is when the change is visible: the lawn is cut, the beds are cleaned, the yard looks different.",
+          "Ask by text, with a link, and ask for the job and the town. A review that says they cut our lawn in Riverside every week matches what the next person searches.",
+          "Reply to every review, especially the bad ones. A calm answer about a missed week does more than ten perfect ratings.",
+        ],
+      },
+      {
+        id: "posts",
+        h2: "Posts and seasons",
+        paras: [
+          "One post a week is enough. Show a photo of a job with two sentences about the town and the work.",
+          "Use the seasons. Late winter: clean-up and mulch. Spring: sod and design. Summer: irrigation and mowing plans. Autumn: leaves and aeration. A post that matches the week is useful; a post that matches nothing is noise.",
+          "Link every post to the matching page on your site, so the profile sends people to a page that sells that job.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "Mistakes to avoid",
+        paras: [
+          "These cost calls in this trade:",
+        ],
+        bullets: [
+          "A name stuffed with keywords, like Green Lawn Mowing Mulch Sod Design.",
+          "A service area that covers a whole metro and nothing well.",
+          "Stock garden photos and no real jobs.",
+          "No services listed, so the profile matches nothing.",
+          "Reviews from friends who were never customers.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach maintains the profile for landscaping companies: categories, service area, services, weekly photos, review requests and the pages each service points to.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [local SEO page](/local-seo-services) shows what is included. For the wider plan, read [landscaping marketing ideas](/blog/landscaping-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What category should a landscaping business use on Google?",
+        a: "Landscaper for most crews. Add lawn care service or irrigation contractor only if you really sell that work, because each category brings calls you must answer.",
+      },
+      {
+        q: "How do I show a service area with no shop?",
+        a: "Set the profile as a service-area business. Google hides the street address and shows the towns you cover. Keep the list tight enough for a profitable route.",
+      },
+      {
+        q: "How many photos should I add?",
+        a: "A few every week. Finished yards, before and after pairs and one close-up of the work. Real jobs only, and ask the homeowner before you post.",
+      },
+      {
+        q: "When should I ask for a review?",
+        a: "After the first visit, when the yard already looks different. Send a link by text and ask for the job and the town in one sentence.",
+      },
+      {
+        q: "Do profile posts bring landscaping calls?",
+        a: "They help when they match the season and link to a page that sells that job. A post about mulch in March does more than a post about spring in general.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "landscaping-marketing-ideas",
+      "google-business-profile-for-contractors",
+      "how-to-get-landscaping-clients",
+    ],
+  },
+  {
+    slug: "how-to-get-landscaping-clients",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Landscaping",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Get Landscaping Clients",
+    description:
+      "How to get landscaping clients without shared leads: one neighbourhood, real yard photos, the maintenance plan and the review that brings the neighbour.",
+    h1: "How to get landscaping clients close to your route",
+    dek: "A client forty minutes away is not a client. It is a drive.",
+    takeaways: [
+      "Pick the neighbourhood and get known there before you widen the map.",
+      "Yard photos and reviews bring the call; a flyer does not.",
+      "Sell the plan at the first visit, not by email a month later.",
+      "Ask for the neighbour at the end of every job.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "route-first",
+        h2: "Route first, marketing second",
+        paras: [
+          "A landscaping company with a scattered client list spends the day driving. That cost is invisible in the quote and brutal by August.",
+          "So decide where you want to work, then market only there. One subdivision with eight clients is better work than twelve clients spread across a metro.",
+          "Write the list of streets and subdivisions on the site and in the profile, and say no to work outside it, politely. Your route is the product.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Proof in this trade",
+        paras: [
+          "Landscaping is bought with the eyes. Before and after photos are the strongest asset you have, and most crews never post them.",
+          "Shoot from the same spot, same light, and keep the house number out of the frame. Add one close-up of an edge or a stone wall.",
+          "Reviews that name the street or the subdivision matter more here than in any other trade, because the neighbours read them.",
+        ],
+      },
+      {
+        id: "neighbours",
+        h2: "The neighbour is the lead",
+        paras: [
+          "In a subdivision, the yards are the same size and the same age. One good job on a street brings two calls from that street.",
+          "So ask, in person, at the end of the first visit: is there a neighbour who needs the same work. Leave a card with a photo of the finished yard.",
+          "A small sign in the yard while you work is allowed in most places and costs nothing. Check the local rules and the client's preference first.",
+        ],
+      },
+      {
+        id: "plan",
+        h2: "Sell the plan on the first visit",
+        paras: [
+          "A one-time clean-up pays for the day and ends the relationship. A monthly plan keeps the crew working and the client away from the next company.",
+          "Offer it on site, with a price and a fixed day. A homeowner who has just seen the yard change will say yes to a plan far more often than to an email a month later.",
+          "Say what happens in winter: a reduced rate, a pause, or a leaf and aeration visit. That answer decides whether the plan lasts a year.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These waste money and time:",
+        ],
+        bullets: [
+          "Buying shared leads for mowing.",
+          "A flyer drop across the whole city.",
+          "One page called Services with no photos.",
+          "Taking a client far outside the route because the week is empty.",
+          "A discount that makes the first mow unprofitable.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds the pages and the follow-up for landscaping companies: the plan page, the job pages with your photos, the profile work, review requests and one inbox for every enquiry.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [landscaping marketing ideas](/blog/landscaping-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get landscaping clients fast?",
+        a: "Work the neighbourhood where you already are. Post before and after photos, ask every client for one neighbour and offer the maintenance plan on the first visit.",
+      },
+      {
+        q: "Are landscaping lead services worth it?",
+        a: "Rarely for mowing work. The same lead is sold to several crews and the price is high for a small job. A tight route and reviews bring cheaper work.",
+      },
+      {
+        q: "How do I compete with big landscaping companies?",
+        a: "With a small area, real photos and a fast reply. A homeowner who wants the same crew every week often prefers a local company that answers the phone.",
+      },
+      {
+        q: "Should I offer a free estimate?",
+        a: "For design and install work, yes, and send a written scope the same day. For mowing, give a price on the phone from the lot size.",
+      },
+      {
+        q: "How do I price a maintenance plan?",
+        a: "Price per visit from the lot size and the tasks, then show a monthly figure. Include what happens in winter so the client is not surprised in December.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "landscaping-marketing-ideas",
+      "landscaping-google-business-profile",
+      "commercial-landscaping-and-hoa-contracts",
+    ],
+  },
+  {
+    slug: "commercial-landscaping-and-hoa-contracts",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Landscaping",
+    tradeHref: "/home-service-business-marketing",
+    title: "HOA and Commercial Landscaping Contracts",
+    description:
+      "How to win HOA and commercial landscaping contracts: who to call, the walk-through, the bid and the routine that keeps a contract for years.",
+    h1: "How to win HOA and commercial landscaping contracts",
+    dek: "One HOA contract is a crew for a year. The bid is the easy part.",
+    takeaways: [
+      "Target small HOAs and property managers before large commercial portfolios.",
+      "Ask for a walk-through and a copy of the current scope.",
+      "Bid the scope you saw, with a written schedule and exclusions.",
+      "Keep the contract with one named contact and one monthly report.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "who",
+        h2: "Who to call first",
+        paras: [
+          "Start with small HOAs, churches, small office parks and property managers with a few buildings. They need the same weekly service as a house and they sign a seasonal contract.",
+          "Skip the big portfolios for now. They ask for references, insurance levels and a crew you do not have yet.",
+          "Find them by walking your own route. A self-managed HOA usually has a board contact on a sign at the entrance.",
+        ],
+      },
+      {
+        id: "approach",
+        h2: "The first contact",
+        paras: [
+          "Send one page: what you do, your area, your insurance, one reference and your number. Ask for fifteen minutes and a walk-through.",
+          "Ask one question that opens the door: what does the current crew miss. That answer is your whole proposal.",
+          "Follow up once a week later, then once a month. Boards meet on a schedule, so timing matters more than pressure.",
+        ],
+      },
+      {
+        id: "bid",
+        h2: "The bid that wins",
+        paras: [
+          "Write the scope in plain sections: mowing and edging, beds, trees, irrigation checks, seasonal colour, leaf removal and snow if you offer it. Add the frequency and the day.",
+          "Add the exclusions: storm clean-up, new plantings, irrigation repairs over a set amount. A clear exclusion prevents an argument in July.",
+          "Price the work you saw, with the equipment and crew hours in it. A low bid that cuts the beds to save margin is lost at renewal.",
+        ],
+      },
+      {
+        id: "keep",
+        h2: "Keeping the contract",
+        paras: [
+          "Boards change, managers change and one bad month can end a contract. Make the work visible: a monthly photo report with the schedule and anything you noticed.",
+          "Name one contact on your side who answers the phone. A board member who cannot reach anyone complains at the next meeting.",
+          "Fix small things before you are asked. A replaced plant or a repaired head costs little and buys another year.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These lose contracts:",
+        ],
+        bullets: [
+          "Bidding a scope you did not read.",
+          "Promising a crew you have not hired.",
+          "Ignoring the insurance requirement.",
+          "Skipping the monthly report because the work is going well.",
+          "Taking a contract outside your route.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds the commercial page, the proposal follow-up and the month-by-month contact that HOAs and property managers expect, plus the profile work and the weekly post.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [landscaping marketing ideas](/blog/landscaping-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get an HOA landscaping contract?",
+        a: "Start with small, self-managed HOAs on your route. Ask for a walk-through, ask what the current crew misses, then bid a written scope with a schedule and clear exclusions.",
+      },
+      {
+        q: "What should a commercial landscaping bid include?",
+        a: "The tasks, the frequency, the day, the equipment, the exclusions, the insurance and one reference. A clear scope prevents disputes and wins renewals.",
+      },
+      {
+        q: "How long do HOA contracts last?",
+        a: "Often a season, sometimes a year, and they renew when the work is visible. Send a monthly photo report and fix small problems before the board asks.",
+      },
+      {
+        q: "Do I need special insurance for commercial work?",
+        a: "Usually a higher general liability limit than residential work, and some boards ask for a certificate naming them. Check the requirement before you bid.",
+      },
+      {
+        q: "Should I take a contract outside my route?",
+        a: "Only if it fills a gap and pays for the drive. One distant contract can swallow a day of crew time that two nearby clients would use better.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "landscaping-marketing-ideas",
+      "how-to-get-landscaping-clients",
+      "how-to-get-commercial-cleaning-contracts",
+    ],
+  },
+  {
+    slug: "landscaping-slow-season-marketing",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Landscaping",
+    tradeHref: "/home-service-business-marketing",
+    title: "Landscaping Marketing in the Off-Season",
+    description:
+      "How landscaping companies sell in the off-season: leaf and aeration work, snow, next year's design builds and one message to the plan customers.",
+    h1: "Landscaping marketing in the off-season",
+    dek: "The work stops for the mower. It does not stop for the company.",
+    takeaways: [
+      "Sell the autumn work first: leaves, aeration, overseeding, bed clean-up.",
+      "Book next spring's design and install jobs in the winter, when nobody else calls.",
+      "Snow and holiday lighting keep a crew paid in some markets.",
+      "One message to plan customers in late winter fills the first weeks.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "autumn",
+        h2: "Autumn is a selling season",
+        paras: [
+          "Leaf removal, aeration, overseeding and bed clean-up are real services with real demand, and most crews stop selling in September when the mowing slows.",
+          "Put those four on the site as pages with prices and photos. Then offer them to every plan customer by text, with a date.",
+          "Aeration and overseeding in particular sell well to the homeowner who wants a better lawn next year. Sell the result, not the machine.",
+        ],
+      },
+      {
+        id: "design",
+        h2: "Sell spring design in January",
+        paras: [
+          "In January nobody is calling about a patio. That is exactly why it is the cheapest month to sell one.",
+          "Reach the homeowners who asked about design last year and did not book. Send one photo of a finished yard and one line: we are booking spring installs now.",
+          "Offer a winter design visit with a written scope and a start date in April. A homeowner who books in January does not shop in March.",
+        ],
+      },
+      {
+        id: "winter",
+        h2: "Winter work that fits",
+        paras: [
+          "Snow removal, holiday lighting, gutter cleaning and indoor plant care keep a crew working in some markets. Each is a different business with different equipment.",
+          "Pick one and do it well. A snow contract needs a plan for a two-inch night and a number the client can call at four in the morning.",
+          "If you do not want winter work, plan the cash for it: a slower month is cheaper than a contract you cannot service.",
+        ],
+      },
+      {
+        id: "list",
+        h2: "The late-winter message",
+        paras: [
+          "In late February, send one message to every plan customer: the season starts on this date, here is the price, reply to keep your day.",
+          "That message does two jobs. It locks the route before competitors call, and it tells you which clients have gone, so you can fill the gaps in March.",
+          "Keep the message short and dated. One date, one price, one question.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These cost money in the quiet months:",
+        ],
+        bullets: [
+          "Running mowing ads in December.",
+          "Discounting next year's plan to fill this month.",
+          "Dropping the profile and the site until March.",
+          "Buying leads in a month when nobody searches.",
+          "Taking a winter contract outside your equipment.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach runs the off-season plan for landscaping companies: the seasonal pages, the plan-customer messages, the weekly post, the profile work and one inbox for the replies.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [landscaping marketing ideas](/blog/landscaping-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What do landscapers do in the off-season?",
+        a: "Sell leaf removal, aeration and bed clean-up in autumn, book spring design and install jobs in January, and add one winter service like snow or holiday lighting if the market allows.",
+      },
+      {
+        q: "How do I keep plan customers over winter?",
+        a: "Send one message in late February with the start date and the price, and ask them to reply to keep their day. A dated message keeps the route.",
+      },
+      {
+        q: "Is snow removal worth adding?",
+        a: "Only with the right equipment and a clear response promise. One bad night without a plan can cost more than the contract pays.",
+      },
+      {
+        q: "Should I discount to get winter work?",
+        a: "No. Sell the work that exists in that month, like aeration or a design visit, at a fair price. A discount sets the price for next year too.",
+      },
+      {
+        q: "When should I start selling spring installs?",
+        a: "In January. Fewer companies are calling, and a homeowner who books a design visit in winter usually stops shopping by March.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+    ],
+    related: [
+      "landscaping-marketing-ideas",
+      "how-to-get-landscaping-clients",
+      "painting-slow-season-marketing",
+    ],
+  },
+  {
+    slug: "flooring-contractor-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Flooring",
+    tradeHref: "/home-service-business-marketing",
+    title: "Flooring Contractor Marketing Ideas",
+    description:
+      "Flooring contractor marketing ideas: showrooms and jobs in photos, one page per material, a room-size price guide and a follow-up that wins the estimate.",
+    h1: "Flooring contractor marketing ideas: sell the finished room",
+    dek: "A homeowner does not buy planks. She buys a room that looks finished.",
+    takeaways: [
+      "Show finished rooms, not stacks of flooring. The photo is the product.",
+      "One page per material, because homeowners search by material and room.",
+      "Give a price per square foot range, plus what moves it.",
+      "The estimate usually dies from silence, so follow up on a schedule.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is the finished room",
+        paras: [
+          "Flooring is a considered purchase. The homeowner compares materials, waits for samples, asks a partner and then books. That takes weeks, and the money decision is large.",
+          "So the marketing job is not to shout about price. It is to help her see the finished room, understand the material and trust the install.",
+          "Most flooring sites show a catalogue of products with no rooms, no prices and no idea who will install. That is the gap.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score the setup against each line.",
+        ],
+        bullets: [
+          "A profile with flooring contractor as the main category and your materials listed.",
+          "One page per material: luxury vinyl plank, hardwood, laminate, tile, carpet.",
+          "Photos of finished rooms, not product shots.",
+          "A price range per square foot, plus the prep and removal costs.",
+          "A sample request form, so a browser becomes a conversation.",
+          "Reviews that name the room and the town.",
+          "A text back for calls that come while you are on a job.",
+          "Three follow-ups after every estimate.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Rooms, not samples",
+        paras: [
+          "A photo of a finished bedroom with new vinyl plank sells the floor better than any product close-up. It shows the colour in real light and the trim line done properly.",
+          "Shoot the finished room from the doorway, with the furniture back. Take one close-up of a transition and one of a stair nosing, because those are the details that fail.",
+          "Ask before you post and keep family photos out of the frame. Use your own jobs only, never a manufacturer's room.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per material",
+        paras: [
+          "Homeowners search by material and room: luxury vinyl plank cost, hardwood in a bedroom, tile for a bathroom, carpet for stairs.",
+          "Each page should say what the material suits, how long it lasts, what the subfloor needs, how long the install takes and a realistic price per square foot.",
+          "Add one page for removal and disposal, because most jobs need it and most sites never mention the cost.",
+        ],
+      },
+      {
+        id: "followup",
+        h2: "The estimate is a slow sale",
+        paras: [
+          "Flooring estimates are lost in the gap. The homeowner is waiting on samples, a partner or a budget, and silence from you means the next company.",
+          "Send the written quote the same day: material, square footage, prep, removal, trim, timeline and price. Then follow up at day two, day seven and day twenty-one with something useful.",
+          "A sample follow-up is useful: a photo of a similar room in the material she is considering. That message gets a reply, and a reply gets the job.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong job:",
+        ],
+        bullets: [
+          "Shared leads sold to several flooring companies.",
+          "A catalogue site with no prices and no rooms.",
+          "Stock rooms from a manufacturer's brochure.",
+          "A permanent sale price that teaches every customer to wait.",
+          "Ads for installs when the showroom has no one to answer.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, services, hours and ten finished-room photos on the profile.",
+          "Week two: three material pages with price ranges and your own photos.",
+          "Month one: the sample request form and the written quote template.",
+          "Month two: the follow-up sequence and the remaining material pages.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for flooring companies: the material pages, the photo set, the quote follow-up, the profile work, the review requests and one inbox for every enquiry.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the profile setup, read [flooring Google Business Profile](/blog/flooring-google-business-profile).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do flooring companies get more customers?",
+        a: "Show finished rooms with your own photos, give a price range per square foot, add one page per material, ask for reviews after the install and follow up every estimate three times.",
+      },
+      {
+        q: "Should I publish flooring prices?",
+        a: "Publish a range per square foot with removal and prep listed separately. It filters the callers who cannot afford the job and it answers the first question every buyer has.",
+      },
+      {
+        q: "Are shared flooring leads worth it?",
+        a: "Rarely. The same lead goes to several companies and the price is high for a considered purchase. Your own photos, reviews and follow-up bring better jobs.",
+      },
+      {
+        q: "How do I compete with a big box store?",
+        a: "On installation and trust. Show your own finished rooms, name the install crew, explain the subfloor work and give a written timeline. A store sells material, not a finished room.",
+      },
+      {
+        q: "Do I need a showroom to market flooring?",
+        a: "No. Samples brought to the home work well, and a photo gallery does the rest. A showroom helps, but the site and the reviews decide whether anyone visits.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "flooring-google-business-profile",
+      "how-to-get-more-flooring-customers",
+      "flooring-estimate-follow-up",
+    ],
+  },
+  {
+    slug: "flooring-google-business-profile",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Flooring",
+    tradeHref: "/home-service-business-marketing",
+    title: "Flooring Google Business Profile Guide",
+    description:
+      "A flooring Google Business Profile setup: category, showroom or service area, finished-room photos, reviews and the posts that fill the estimate calendar.",
+    h1: "Google Business Profile for flooring contractors",
+    dek: "A buyer who sees a finished room in the map results taps that name first.",
+    takeaways: [
+      "Flooring contractor is the main category. Add retail or store only if you really sell that way.",
+      "Keep the showroom address if customers visit, otherwise use a service area.",
+      "Finished-room photos beat product photos in the profile.",
+      "Ask for the review after the install, when the room is back together.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "category",
+        h2: "Category and address",
+        paras: [
+          "Flooring contractor is the main category for installers. Add flooring store only if homeowners really visit and buy material from you.",
+          "If you have a showroom, show the address and keep the hours exact. A buyer who drives to a closed door does not try again.",
+          "If you install only, use a service-area profile and list the towns you cover.",
+        ],
+      },
+      {
+        id: "services",
+        h2: "Services and photos",
+        paras: [
+          "List the materials and the work: hardwood installation, vinyl plank, laminate, tile, carpet, removal and disposal, subfloor repair.",
+          "Photos should be finished rooms, from the doorway, with the trim complete. Add one close-up of a transition and one of a stair nosing.",
+          "Update them every week. A profile that shows new rooms looks like a company that is working, and that is the whole trust question in flooring.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews after the install",
+        paras: [
+          "Ask when the room is finished and the furniture is back. That is the moment the homeowner is happiest.",
+          "Ask for the material and the room in one sentence. A review that names luxury vinyl plank in a basement matches real searches.",
+          "Reply to every review. Answer complaints about dust, a delay or a creak calmly, and say what you changed.",
+        ],
+      },
+      {
+        id: "posts",
+        h2: "Posts and questions",
+        paras: [
+          "Post once a week: one finished room, two sentences, and a link to the material page.",
+          "Answer the common questions in posts, because buyers ask them before they call: how long does an install take, can you lay over existing tile, what does removal cost.",
+          "Add the sample offer to the profile description. A sample request is the cheapest lead in this trade.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "Mistakes to avoid",
+        paras: [
+          "These cost estimates:",
+        ],
+        bullets: [
+          "A name stuffed with keywords, like City Flooring Hardwood Tile Vinyl.",
+          "Product photos only, with no finished rooms.",
+          "A home address shown when nobody works there.",
+          "No services, so the profile matches nothing.",
+          "Reviews from family who never bought a floor.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach maintains the profile for flooring companies: the categories, the services, weekly finished-room photos, review requests and the material pages they link to.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [local SEO page](/local-seo-services) shows what is included. For the wider plan, read [flooring contractor marketing ideas](/blog/flooring-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What category should a flooring company use?",
+        a: "Flooring contractor for installers. Add flooring store only if homeowners really visit and buy material from you, because each category brings different calls.",
+      },
+      {
+        q: "Should a flooring business show its address?",
+        a: "Yes if you have a showroom that customers visit. If you install only, use a service-area profile and list the towns you cover.",
+      },
+      {
+        q: "What photos work best for flooring?",
+        a: "Finished rooms from the doorway, plus close-ups of transitions and stairs. Product photos tell a buyer little. Your own rooms tell her what her house could look like.",
+      },
+      {
+        q: "When should I ask for a review?",
+        a: "After the install is finished and the furniture is back. That is when the customer is happiest and the room looks best in the photos.",
+      },
+      {
+        q: "Do profile posts help sell flooring?",
+        a: "They help when they answer a real question and link to a material page. One finished room a week is enough.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "flooring-contractor-marketing-ideas",
+      "google-business-profile-for-contractors",
+      "how-to-get-more-flooring-customers",
+    ],
+  },
+  {
+    slug: "how-to-get-more-flooring-customers",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Flooring",
+    tradeHref: "/home-service-business-marketing",
+    title: "How to Get More Flooring Customers",
+    description:
+      "How flooring contractors get more customers: the four sources of work, samples in the home, material pages, reviews and a follow-up that wins the job.",
+    h1: "How to get more flooring customers",
+    dek: "Flooring is a slow sale. The companies that follow up win it.",
+    takeaways: [
+      "Most flooring work comes from four places: the map, the material search, a referral and a past customer.",
+      "A sample in the home turns a browser into a buyer.",
+      "Material pages catch the search; the finished-room photo closes it.",
+      "Follow up three times after every estimate.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "doors",
+        h2: "The four doors",
+        paras: [
+          "Flooring customers arrive from four places: the map, a search for a material, a referral from a neighbour or a designer, and a customer you already installed for.",
+          "The map brings the fastest call. The material search brings the planned job. The referral brings the best margin. The past customer brings the cheapest work, because they already know your install.",
+          "Work the map first, because it is free, then build the material pages, then ask for referrals and past-customer work.",
+        ],
+      },
+      {
+        id: "samples",
+        h2: "The sample is the sale",
+        paras: [
+          "Nobody buys a floor from a screen. She wants to see the colour next to her cabinet and her light.",
+          "So offer a sample visit, not only a free estimate. Bring three samples that fit her budget and her room, leave them for two days and collect them.",
+          "A sample visit is cheap, it puts you in the house before the quote, and it makes the follow-up natural. Most companies skip it.",
+        ],
+      },
+      {
+        id: "search",
+        h2: "Catch the material search",
+        paras: [
+          "Homeowners search the material and the room: vinyl plank for a basement, hardwood for a bedroom, tile for a bathroom, carpet for stairs.",
+          "Write one page per material with the honest answer: what it suits, how long it lasts, what the subfloor needs, what it costs per square foot, and what removal adds.",
+          "Put a finished-room photo at the top and three reviews below it. That combination answers the two questions that decide the job.",
+        ],
+      },
+      {
+        id: "followup",
+        h2: "Follow up, then follow up again",
+        paras: [
+          "A flooring buyer is waiting on samples, a partner or a budget. Silence means the next company.",
+          "Send the quote the same day, then a useful message at day two, day seven and day twenty-one. A photo of a similar room in her material is the best follow-up you can send.",
+          "Stop after three. Note the file, and send one message next season, because many flooring jobs move by months rather than weeks.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These waste money:",
+        ],
+        bullets: [
+          "Buying shared leads for a considered purchase.",
+          "A catalogue site with no rooms and no prices.",
+          "Discounting before the sample is even chosen.",
+          "Ignoring designers and realtors, who send repeat work.",
+          "Promising a start date you cannot keep.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds the pages and the follow-up for flooring companies: the material pages, the sample offer, the profile work, review requests and one inbox for every enquiry.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [flooring contractor marketing ideas](/blog/flooring-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do flooring contractors get more customers?",
+        a: "Work the map profile, write one page per material with real prices, offer a sample visit, ask for reviews after the install and follow up every estimate three times.",
+      },
+      {
+        q: "Do free estimates work for flooring?",
+        a: "They bring the visit but not always the job. Add a sample visit and a written quote the same day, then follow up. The follow-up is what wins the slow sale.",
+      },
+      {
+        q: "How do I get work from designers and realtors?",
+        a: "One short introduction with two finished-room photos, a price range and your number. Then answer fast and send photos when the job is done. They refer the same name again.",
+      },
+      {
+        q: "How long does a flooring job take to sell?",
+        a: "Often weeks, sometimes months. That is why the follow-up and the seasonal message matter. A buyer who is not ready today may book in spring.",
+      },
+      {
+        q: "Should I sell material only or material and install?",
+        a: "Material and install together wins more jobs, because the buyer avoids two vendors and two problems. If you sell material only, name the installers you trust.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "flooring-contractor-marketing-ideas",
+      "flooring-estimate-follow-up",
+      "flooring-google-business-profile",
+    ],
+  },
+  {
+    slug: "flooring-contractor-website-checklist",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Flooring",
+    tradeHref: "/home-service-business-marketing",
+    title: "Flooring Website Checklist",
+    description:
+      "A flooring contractor website checklist: room photos, material pages, price ranges, a sample form and the trust lines that win the estimate.",
+    h1: "Flooring contractor website: the checklist",
+    dek: "A buyer wants to see her room, her price and your install. Most sites show only a catalogue.",
+    takeaways: [
+      "Lead with rooms and prices, not a product catalogue.",
+      "One page per material, each with the honest cost and the subfloor note.",
+      "A sample request form beats a contact form in this trade.",
+      "Show the install: who does it, how long, and what happens to the old floor.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "top",
+        h2: "The first screen",
+        paras: [
+          "One finished room, one sentence about what you install and where, one price range per square foot, and two buttons: request samples and call.",
+          "Do not open with a manufacturer logo wall. Buyers do not care which brand you stock until they know you can install it properly.",
+          "Put the service area on the first screen. A buyer outside it should not waste a call.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "The pages you need",
+        paras: [
+          "Start with these:",
+        ],
+        bullets: [
+          "Home, with the room photo and the price range.",
+          "One page per material: vinyl plank, hardwood, laminate, tile, carpet.",
+          "Removal and disposal, with a price.",
+          "Installation, with who does the work and how long it takes.",
+          "Samples, with a short form and what happens next.",
+          "Reviews and contact, with the phone number.",
+        ],
+      },
+      {
+        id: "price",
+        h2: "Prices that filter",
+        paras: [
+          "Give a range per square foot for each material, and list removal, prep and trim separately. Buyers accept ranges when the extra costs are named.",
+          "Say what moves the number: subfloor repair, stairs, transitions, furniture, old tile removal. That list answers the question that comes after the price.",
+          "A site with no prices gets calls from buyers who cannot afford the job and loses buyers who assume the worst.",
+        ],
+      },
+      {
+        id: "trust",
+        h2: "Trust and the install",
+        paras: [
+          "Name the crew, whether it is yours or a subcontractor, and how long they have worked with you. Flooring buyers ask this directly and most sites avoid it.",
+          "Say what happens to the old floor, how dust is controlled and whether furniture is moved. Dust and mess are the two fears in this trade.",
+          "Put three reviews beside the sample form, and one photo of a finished stair or transition below them.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "Photos and speed",
+        paras: [
+          "Compress every photo. Large galleries slow the site and most of your visitors are on a phone in a store aisle or a kitchen.",
+          "Aim for the main content in about 2.5 seconds, which is Google's guidance. Convert photos to a modern format and keep one hero image, not a slider.",
+          "Test on mobile data. If the sample form takes more than a minute to reach, fix the layout before you add more pages.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs flooring websites: the material pages, the room photos, the sample form, the profile work and the weekly post.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [website design page](/website-design-for-contractors) shows what is included. For the wider plan, read [flooring contractor marketing ideas](/blog/flooring-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What should a flooring website include?",
+        a: "Finished-room photos, one page per material, a price range per square foot, removal and prep costs, a sample request form and a short note about who installs.",
+      },
+      {
+        q: "Should I show prices per square foot?",
+        a: "Yes, as a range, with removal, prep and trim listed separately. It filters the buyers who cannot afford the job and answers the first question every buyer has.",
+      },
+      {
+        q: "Is a sample form better than a contact form?",
+        a: "For flooring, yes. A sample request is a small step the buyer is happy to take, and it puts you in the house before the estimate.",
+      },
+      {
+        q: "How many photos should a material page have?",
+        a: "One strong room photo at the top and three close-ups of the details: a transition, a stair nosing, the trim line. Quality and honesty beat quantity.",
+      },
+      {
+        q: "Do I need an online store?",
+        a: "No, unless you really sell material that way. A sample form and a written quote bring more install jobs than a cart nobody finishes.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "flooring-contractor-marketing-ideas",
+      "contractor-website-design-checklist",
+      "how-to-get-more-flooring-customers",
+    ],
+  },
+  {
+    slug: "flooring-estimate-follow-up",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Flooring",
+    tradeHref: "/home-service-business-marketing",
+    title: "Flooring Estimate Follow-Up",
+    description:
+      "A follow-up plan for flooring estimates: the written quote, three messages with something useful, and the last note that keeps the door open.",
+    h1: "Flooring estimate follow-up: the slow sale",
+    dek: "A flooring quote is not a yes or no. It is a wait, and the wait is where jobs are lost.",
+    takeaways: [
+      "Send the written quote the same day, with removal and prep named.",
+      "Three follow-ups: day two, day seven, day twenty-one.",
+      "Send a photo of a similar room in her material, not a reminder to decide.",
+      "Keep the file open for the next season, because many jobs move by months.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "quote",
+        h2: "The quote that is easy to say yes to",
+        paras: [
+          "The quote must answer the next three questions before they are asked: what is included, what is not, and when can you start.",
+          "List the material, the square footage, the removal, the prep, the trim and the timeline. Then one line of exclusions: furniture moving, subfloor replacement over a set amount, stairs.",
+          "A clear exclusion is not a weakness. It is the reason the job does not turn into an argument in the second week.",
+        ],
+      },
+      {
+        id: "sequence",
+        h2: "The three follow-ups",
+        paras: [
+          "Day two: did the samples arrive, and is there a question about the material. Day seven: one photo of a similar room in the same material, with a real start date. Day twenty-one: the last message, offering to keep the file open for next season.",
+          "Every message adds something. A reminder to decide adds nothing and gets no reply.",
+          "Keep them short and written. A buyer who is comparing quotes wants something to read, not a phone call at dinner.",
+        ],
+      },
+      {
+        id: "price",
+        h2: "When the answer is the price",
+        paras: [
+          "Flooring buyers often say the price is high because they are comparing material only with an installed price. Explain the difference in one line: the other number is the box, this number is the finished room.",
+          "Then offer a choice, not a discount: one room now and the rest in spring, or a different material at the same budget.",
+          "If you drop the price without changing the scope, you teach the buyer the first number was not real and you lose the margin you need for the install.",
+        ],
+      },
+      {
+        id: "later",
+        h2: "The file that comes back",
+        paras: [
+          "Flooring jobs move. A kitchen remodel slips, a closing date changes, a budget moves to next year.",
+          "So keep the file with the material, the square footage and the room. Then send one message next season: we have space in April if the bedroom is still on the list.",
+          "That message costs nothing and brings back jobs nobody else remembers.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What not to do",
+        paras: [
+          "These lose the job:",
+        ],
+        bullets: [
+          "Calling every day.",
+          "A discount in the first follow-up.",
+          "A quote with no timeline.",
+          "Leaving removal and prep out to look cheaper.",
+          "Forgetting the file after three messages.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach puts the estimate follow-up on a schedule for flooring companies, and keeps every reply and quote in one inbox with the customer's history.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For the wider plan, read [flooring contractor marketing ideas](/blog/flooring-contractor-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How soon should I send a flooring quote?",
+        a: "The same day. Include the material, the square footage, removal, prep, trim, the timeline and the exclusions. A fast written quote wins trust in a slow sale.",
+      },
+      {
+        q: "How many times should I follow up?",
+        a: "Three times: day two, day seven and day twenty-one. Then keep the file and send one message next season.",
+      },
+      {
+        q: "What if the customer says it costs too much?",
+        a: "Explain that your number is the finished room and the other is the material only. Then offer a choice: one room now, or a different material at the same budget.",
+      },
+      {
+        q: "Should I discount to win a flooring job?",
+        a: "Not without changing the scope. A discount teaches the buyer the first price was not real, and it removes the margin the install needs.",
+      },
+      {
+        q: "How long do flooring buyers take to decide?",
+        a: "Often weeks, sometimes months. That is why the follow-up and the seasonal message matter more here than in most trades.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "All-in-one inbox", href: "/all-in-one-inbox" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "flooring-contractor-marketing-ideas",
+      "how-to-get-more-flooring-customers",
+      "painting-estimate-follow-up",
+    ],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);
