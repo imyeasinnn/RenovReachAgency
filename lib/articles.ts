@@ -4664,7 +4664,200 @@ export const articles: Article[] = [
       { label: "Contractor SEO", href: "/contractor-seo" },
       { label: "The $297 plan", href: "/pricing" },
     ],
-    related: ["contractor-website-speed-core-web-vitals", "how-to-get-kitchen-remodel-leads"],
+    related: ["contractor-website-speed-core-web-vitals", "how-to-get-kitchen-remodel-leads", "contractor-website-design-checklist"],
+  },
+  {
+    slug: "contractor-website-design-checklist",
+    published: true,
+    market: "All markets",
+    marketHref: "/contractor-seo",
+    trade: "Website",
+    tradeHref: "/website-design-for-contractors",
+    title: "Contractor Website Design Checklist",
+    description:
+      "A contractor website design checklist: the ten things that turn a visitor into a call, the order to fix them in, and the parts you can skip.",
+    h1: "Contractor website design checklist: the ten things that win the call",
+    dek: "A homeowner decides in a few seconds. These ten pieces do the work, and a good design stays out of the way.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    takeaways: [
+      "A tap-to-call number in the header of every page beats any design choice.",
+      "Write each service page the way you explain the job in a driveway: what it includes, how long it takes, what changes the price.",
+      "Photos of your own finished jobs do more than a slider of stock images.",
+      "Test the quote form every week. A form that sends mail nowhere is the most common quiet failure.",
+    ],
+    sections: [
+      {
+        id: "start",
+        h2: "Start with the phone, not the colours",
+        paras: [
+          "A contractor site has one job: turn a search into a call or a quote request. Everything else is decoration. So before you look at templates, look at where a visitor can act. There should be three places on every page: the header, the end of each service section and the bottom of the page.",
+          "Most contractor sites we look at have one. The phone number sits in the footer, inside a picture, or on a contact page two clicks away. The site may look good, but it asks a homeowner who is standing in a leaking kitchen to go looking for the number.",
+          "Fix that placement first. It costs nothing and it changes more than a redesign.",
+        ],
+      },
+      {
+        id: "ten-point",
+        h2: "The ten-point checklist",
+        paras: [
+          "Here is the short version. Check your own site against each line and count the misses.",
+        ],
+        bullets: [
+          "A tap-to-call number in the header of every page, on desktop and on mobile.",
+          "A first screen that names your trade and the towns you cover in plain words.",
+          "A page for each main service, with what the job includes and what it costs to start.",
+          "Photos of your own finished work, one per job, with the town named.",
+          "Your licence, insurance and warranty stated in one line near the top.",
+          "Two or three real Google reviews next to the call button, linked to your profile.",
+          "A quote form with four fields or fewer that reaches an inbox you check daily.",
+          "A page that loads in about three seconds on a phone using mobile data.",
+          "The same business name, phone number and service area as your Google Business Profile.",
+          "One clear next step at the end of every page.",
+        ],
+      },
+      {
+        id: "first-screen",
+        h2: "The first screen names the trade and the towns",
+        paras: [
+          "A visitor works out two things in the first second: do you do my job, and do you work where I live. Write the heading in the words they use. \"Kitchen and bath remodeling in Round Rock and Georgetown\" answers both questions. \"Building dreams, one home at a time\" answers neither.",
+          "Keep the first screen simple: heading, one line of detail, a phone button and one photo. No video, no slideshow that moves, no cookie banner over the number.",
+          "Put the form below the first screen, not on top of it. People who want to call should never have to close something first.",
+        ],
+      },
+      {
+        id: "services",
+        h2: "One page per service, written like a job",
+        paras: [
+          "Each main service needs its own page. On it, answer the questions you already answer on every estimate:",
+        ],
+        bullets: [
+          "What the job includes, step by step.",
+          "How long it usually takes from first visit to finished work.",
+          "What changes the price, such as size, materials or access.",
+          "What you do not do, so the wrong caller filters themselves out.",
+          "Two or three photos from real jobs of that type.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos of your own work",
+        paras: [
+          "A homeowner cannot inspect your last job, so your photos stand in for it. Clear, well-lit phone photos of finished work beat a stock image of a model in a hard hat every time. Before-and-after pairs work even better, because they show the work you did rather than the result alone.",
+          "Name the town on each photo and keep the set current. Ten recent jobs say more than forty photos from 2019.",
+          "Compress the images before you upload them. One sharp photo that loads fast beats five that load slowly.",
+        ],
+      },
+      {
+        id: "proof",
+        h2: "Proof next to the button",
+        paras: [
+          "Trust does not live on a testimonials page nobody visits. Put three real Google reviews where people decide: near the call button, near the form and on the main service page.",
+          "Link the review section to your Google profile. A visitor can then read every review, including the ones that are not perfect, and that honesty helps you. Never write a review yourself and never offer a discount for one.",
+          "Add the credentials a homeowner checks anyway: licence number, insurance, warranty and years in business. One line, near the top, in small type is enough.",
+        ],
+      },
+      {
+        id: "form",
+        h2: "A quote form that reaches you",
+        paras: [
+          "Not everyone wants to call. Some people browse at night and would rather send a short message. Keep the form to four fields: name, phone, the service and a short note about the job.",
+          "Then test it. Send a test enquiry once a week and check the inbox it lands in, including spam. A form that quietly stopped working is the most common failure we find on contractor sites, and nobody notices until a slow month.",
+          "Send leads to an address you read on your phone, and show a clear thank-you message so the visitor knows it worked.",
+        ],
+      },
+      {
+        id: "speed",
+        h2: "It loads on a phone signal",
+        paras: [
+          "Your customer is often on a phone in a driveway with one bar of signal. Google's [Core Web Vitals guide](https://web.dev/articles/vitals) sets the test: the largest image should draw within 2.5 seconds, the page should respond within 200 milliseconds and the layout should not jump while it loads.",
+          "The usual causes are simple: photos uploaded straight from a camera, a hero video, five plugins that each load a script, or cheap hosting. Compress the photos and remove the video and you fix most of it.",
+          "Test with mobile data, not office wifi. Your customer does not have office wifi.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "Some features look useful and quietly cost you calls:",
+        ],
+        bullets: [
+          "A slider on the first screen. It hides the phone number and most visitors never see the second slide.",
+          "Stock photos of models in hard hats. They tell a homeowner nothing about your work.",
+          "A chat bubble nobody answers. It is worse than no chat at all.",
+          "Forty city pages with the same text and a new town name. Google's [Search Essentials](https://developers.google.com/search/docs/essentials) asks for pages made to help people, and these are not.",
+          "A blog with three posts from 2022. Either keep it current or take it down.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "If you have an hour, fix the phone button and the form. Ring the number on the page from a phone that is not yours, then send a test enquiry and confirm it reached you.",
+          "If you have a day, rewrite the first screen and the main service page in the words a customer uses. Add three real reviews and four photos of your own work.",
+          "If you have a month, compress the photos, drop the slider, add a page for each service and bring your Google Business Profile in line with the site. That order puts the cheapest fixes first.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds contractor sites around this checklist: one page per service, your own photos, a tested form, a tap-to-call button on every page and a page that loads on a phone.",
+          "The plan is $297 a month with no setup fee and no long contract. It includes the site, hosting, edits, the text back when you cannot answer the phone, review requests and one inbox for every lead. You keep the domain and the content.",
+          "The [website design for contractors](/website-design-for-contractors) page shows what is included. If the site is fine and the phone is still quiet, start with [contractor website not getting leads](/blog/contractor-website-not-getting-leads).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many pages does a contractor website need?",
+        a: "Most small contractors do well with six to twelve pages: a home page, one page per main service, a project gallery, a short about page, a contact page and a page for each town you really work in. Each page needs a clear job and real content, not a set number.",
+      },
+      {
+        q: "How much does a contractor website cost?",
+        a: "A custom site from a design agency is usually a four-figure project plus hosting and edits after that. Renov Reach charges $297 a month with no setup fee and no long contract, and that covers the site, hosting and edits. Wix or Squarespace is cheaper at the start if you build it yourself.",
+      },
+      {
+        q: "Should I put prices on the site?",
+        a: "Exact prices rarely work for contractors, because most jobs depend on size, materials and access. Instead, explain what changes the price and describe how your quote works. Someone who understands the range is less likely to waste your time.",
+      },
+      {
+        q: "Is a phone number in the header enough?",
+        a: "Not on its own. Add a quote form for people who do not want to call, and repeat the phone number at the end of long sections. Also make sure the number is text, not part of an image, so a phone can tap it and Google can read it.",
+      },
+      {
+        q: "Do I need a blog for my site to rank?",
+        a: "No. Service pages, a complete Google Business Profile and real reviews do more for a contractor. Add posts when you have questions worth answering in detail, such as a storm, a permit change or a new service.",
+      },
+    ],
+    sources: [
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+      {
+        label: "Google Search Essentials: the technical requirements and key best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Forms tutorial: labelling controls so people can complete a form",
+        publisher: "W3C Web Accessibility Initiative",
+        url: "https://www.w3.org/WAI/tutorials/forms/labels/",
+      },
+    ],
+    relatedPages: [
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "contractor-website-not-getting-leads",
+      "contractor-website-speed-core-web-vitals",
+      "contractor-service-area-pages-without-doorway-pages",
+    ],
   },
 ];
 
