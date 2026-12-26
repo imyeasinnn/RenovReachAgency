@@ -5439,6 +5439,725 @@ export const articles: Article[] = [
       "contractor-website-design-checklist",
     ],
   },
+  {
+    slug: "pest-control-google-business-profile",
+    published: true,
+    market: "All markets",
+    marketHref: "/contractor-seo",
+    trade: "Pest Control",
+    tradeHref: "/contractor-seo",
+    title: "Pest Control Google Business Profile",
+    description:
+      "How a pest control company sets up its Google Business Profile: the right category, real services, photos, reviews and the calls the map brings.",
+    h1: "Pest control Google Business Profile: the map calls come first",
+    dek: "A homeowner with ants in the kitchen calls the first pest company that looks real and nearby. That first look is your profile, not your website.",
+    takeaways: [
+      "Set pest control as the main category, then list only the jobs you really do under Services.",
+      "Use the address you actually work from. A rented address or a keyword name can get the profile suspended.",
+      "Ten photos a month of real jobs, with the town in the caption, do more than a slogan in the description.",
+      "Ask for a review after each first treatment, because recurring customers are the ones who leave them.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "map",
+        h2: "The map decides the urgent call",
+        paras: [
+          "A pest problem is urgent in the owner's mind even when it is not dangerous. Wasps under the deck, a mouse in the pantry, ants on the counter before a family party. The person searches on a phone, sees three businesses on a map and calls one.",
+          "That map is built from profiles, not from websites. So for a pest control company the profile earns the first call, and the website earns the second: the homeowner who wants a price or a service list before booking.",
+          "This post is about the profile: what to fill, in what order, and what to leave alone.",
+        ],
+      },
+      {
+        id: "checklist",
+        h2: "The eight-point profile checklist",
+        paras: [
+          "Score your own profile against each line. Most pest companies miss four or five.",
+        ],
+        bullets: [
+          "Pest control as the main category, with the two or three extra categories you truly serve.",
+          "Every service you offer listed under Services, with a short line on each.",
+          "The business name exactly as it appears on your licence and invoices.",
+          "A real address or a verified service area, with the towns you cover named.",
+          "Hours that match the phone. If nobody answers on Sunday, do not claim Sunday.",
+          "Ten or more real photos, refreshed every month.",
+          "A review request after every first treatment, and a reply to every review.",
+          "A message button someone actually watches, plus a text back for missed calls.",
+        ],
+      },
+      {
+        id: "category",
+        h2: "Category, services and the name on the sign",
+        paras: [
+          "The main category does more for the map than any other field. For a general pest company that is pest control. If most of your work is termite, wildlife removal or lawn treatment, say so with a second category, but keep the main one plain.",
+          "Then fill Services. Google shows those as a list inside the profile, and a homeowner looking for rodent control sees the word before they see your website. Write each service in the words a customer uses: ant control, roach treatment, rodent removal, termite inspection, bed bug treatment.",
+          "Use your real name. Adding a town or the word pest to a name you do not trade under breaks Google's [guidelines for representing your business](https://support.google.com/business/answer/3038177), and a suspended profile loses the map entirely.",
+        ],
+      },
+      {
+        id: "area",
+        h2: "Service area instead of a fake office",
+        paras: [
+          "If your technicians start from a unit or a home, use that address, hide it if you serve customers at their homes, and set a service area. A service area is a list of towns or postcodes you drive to, and Google uses it to decide which local searches show you.",
+          "Do not open a second profile for a second town unless you have a staffed location there. Duplicate profiles split reviews, and the weaker one usually gets filtered out.",
+          "If you want a page for a town, build it on your website from real work: photos from that town, the pests that are common there and the drive time from your base. A page with a new town name and the same words is the kind of page Google's [Search Essentials](https://developers.google.com/search/docs/essentials) warn against.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Photos of the work nobody else shows",
+        paras: [
+          "Pest control is unusual: the proof is unpleasant and most competitors will not photograph it. That is your advantage. A tray of rodent bait stations, a termite trench, a wasp nest removed from a soffit, a crawlspace before and after.",
+          "Ten photos a month is enough. Take them on a phone, name the town in the caption, and keep faces and house numbers out. Add a photo of the van and one of the technician in uniform so a homeowner recognises who is coming.",
+          "Google shows recent photos near the map buttons, and a profile with fresh photos reads as a business that is still working.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews from the recurring customer, not the one-off",
+        paras: [
+          "The best moment to ask is after the first treatment, when the problem is gone and the technician is still in the driveway. Send the request by text before he leaves. The second best is after the follow-up visit.",
+          "Recurring customers are worth more than reviews: they also keep the profile active with questions and photos. So ask the same customer once a season, and reply to every review that arrives, good or bad, in a sentence or two.",
+          "Do not buy reviews and do not write them for a customer. Google removes them, and a profile that loses reviews loses the map position with them.",
+        ],
+      },
+      {
+        id: "posts",
+        h2: "Weekly posts in plain words",
+        paras: [
+          "Profile posts are small, but they keep the listing active and they answer seasonal questions before the search happens. A post in March about termite swarms and a post in October about mice moving inside are read by people who have not searched yet.",
+          "One post a week is enough. Write two or three sentences, add a photo from a real job and link to the service page it belongs to. Skip the offers that need a coupon code, because a pest customer wants a straight price.",
+        ],
+      },
+      {
+        id: "calls",
+        h2: "The profile only pays if someone answers",
+        paras: [
+          "A map call that rings out is a wasted map position. When a technician is under a house, the office phone goes unanswered, and the homeowner dials the next business on the list.",
+          "Set a text back so every missed call gets a reply in under a minute, with your name and a link to book a visit. Then check the profile's call history once a month and note which towns call and which never do. That list tells you where the next service page belongs.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These waste time or put the profile at risk:",
+        ],
+        bullets: [
+          "A keyword in the business name, like a town plus pest control.",
+          "A virtual office address in a city you do not drive to.",
+          "Ten profiles for ten towns with the same phone number.",
+          "Stock photos of bugs from a picture site. They are the same photos your competitors use.",
+          "Incentives for reviews, such as a discount for a five-star rating. That breaks Google's rules.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Hour one: category, services, hours, service area and the name. Then call your own number and listen to what a customer hears.",
+          "Week one: ten real photos, the text back, and a review request sent by text after every first treatment.",
+          "Month one: one profile post a week, a reply to every review, and one town page built on real jobs.",
+          "Month two and after: a seasonal post before each pest season, and a short look at the call log to see which towns never call.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach sets up and runs this for pest control and other home service companies: the profile, the service list, photos, review requests, a weekly post and the text back for calls you miss. Then it keeps the website behind the profile current with a weekly post and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "For the wider plan, read [how to get more pest control customers](/blog/how-to-get-more-pest-control-customers) and the [pest control SEO checklist](/blog/pest-control-seo-checklist).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a pest control company need a Google Business Profile?",
+        a: "Yes. Most urgent pest searches are answered from the map, and the map is built from profiles. Without one you are limited to paid ads, word of mouth and whatever your website ranks for on its own.",
+      },
+      {
+        q: "What is the best main category for pest control?",
+        a: "Pest control is the plain answer for a general company. Add a second category only if a large share of your work is in it, such as termite or wildlife removal. The main category carries the most weight in the map.",
+      },
+      {
+        q: "Can I rank in a town where I have no office?",
+        a: "You can appear in a service area you set, but a second profile for a town you do not staff breaks the rules and risks suspension. Build a town page on your website from real local work instead.",
+      },
+      {
+        q: "How many reviews does a pest control profile need?",
+        a: "There is no number that wins the map, but a steady flow matters more than a burst. Ask after every first treatment and reply to each review. A profile gaining a few reviews a month looks alive to both homeowners and Google.",
+      },
+      {
+        q: "Do Google posts help a pest control business?",
+        a: "They keep the profile active and they answer seasonal questions, like termite swarms in spring or mice moving inside in autumn. One short post a week with a real photo is enough. Do not expect posts alone to move the map.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address and category rules, and the reasons a profile is suspended",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Contractor SEO", href: "/contractor-seo" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "how-to-get-more-pest-control-customers",
+      "pest-control-seo-checklist",
+      "google-business-profile-for-contractors",
+    ],
+  },
+  {
+    slug: "lawn-care-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Lawn Care",
+    tradeHref: "/home-service-business-marketing",
+    title: "Lawn Care Marketing Ideas",
+    description:
+      "Lawn care marketing ideas for a small company: route density, one page per service, the map, reviews and the reminders that keep customers for years.",
+    h1: "Lawn care marketing ideas that fill routes, not just one season",
+    dek: "A lawn customer is worth years of small visits, so the work is keeping them. Here is the order that keeps a route full.",
+    takeaways: [
+      "Sell the season, not the single cut. A weekly mowing customer is the cheapest customer you will ever win.",
+      "Route density beats a bigger service area. Two more lawns on a street you already visit are almost pure profit.",
+      "One page for each service you sell, starting with mowing and fertilisation, then aeration and leaf removal.",
+      "The profile and the reviews win the first call. Reminders, not ads, keep the second and third year.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is a full route, not a sale",
+        paras: [
+          "A lawn care owner does not lose sleep over the cost of one ad. He loses sleep over a street where four customers cancelled in April and the truck now drives twenty minutes between jobs.",
+          "So marketing for lawn care is two problems: win customers near the ones you already have, and keep them through the season. A big service area with thin coverage costs more fuel and more hours than a small one with dense coverage.",
+          "Every idea below serves one of those two problems.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score your setup against each line.",
+        ],
+        bullets: [
+          "A profile with lawn care as the main category, your towns named and your hours right.",
+          "One page per service: mowing, fertilisation and weed control, aeration, leaf removal, cleanups.",
+          "Photos of real lawns from the same street, with the town in the caption.",
+          "Reviews asked for in the first month, while the new customer is happiest.",
+          "A price that is easy to understand, so a homeowner can decide without calling twice.",
+          "A text back for calls that arrive while you are on a mower.",
+          "A reminder at the end of every season that offers next year at the same rate.",
+          "One page for commercial work: property managers, small offices, churches.",
+        ],
+      },
+      {
+        id: "season",
+        h2: "Sell the season, not the cut",
+        paras: [
+          "A single cut is a one-off job with a long drive. A season is thirty visits from the same address, and the homeowner stops comparing prices once the schedule is set.",
+          "So price and describe the season. Say how many visits it includes, what happens in the wet weeks and what happens if a visit is skipped for weather. Remove the two questions that stop a homeowner: what will this cost me each month, and can I stop in July.",
+          "Do not promise a flat rate you cannot hold. Give a clear monthly figure, say what changes it (lot size, slope, gates, grass type) and stick to it for the season.",
+        ],
+      },
+      {
+        id: "route",
+        h2: "Build pages and offers around one street at a time",
+        paras: [
+          "Route density is the profit lever nobody markets. If you already cut six lawns on one road, the cheapest new customer in the world is the seventh house on that road.",
+          "Take a photo of a finished lawn, name the street in the caption, and give the neighbour a reason to call: a first-visit price for that street, a door hanger on the two houses next door, or a simple line on your site that you already work there.",
+          "This is also why service area pages only work with real content. A page for a town you mow every week can carry photos, streets and grass notes. A page for a town forty minutes away carries nothing a customer can use, and Google's [Search Essentials](https://developers.google.com/search/docs/essentials) ask for pages made to help people.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per service, in the customer's words",
+        paras: [
+          "Homeowners search for what they see: lawn mowing, weed control, aerating, overseeding, fall cleanup, gutter cleaning. Each one deserves a page that opens with the job and answers the three questions a homeowner has: what happens, how often, what it costs to start.",
+          "Start with the two services that pay the bills. For most companies that is mowing and fertilisation with weed control. Add aeration and leaf removal before the season that needs them, not after.",
+          "Keep one page for commercial work. A property manager who needs eight small offices cut on a schedule will read a page written for them and skip one written for homeowners.",
+        ],
+      },
+      {
+        id: "map",
+        h2: "The map, the reviews and the phone",
+        paras: [
+          "Lawn searches are close to home and mostly not urgent, so the map still decides the first call. Set lawn care as the main category, list every service, name your towns and keep the hours honest.",
+          "Ask for a review in the first month, not at the end of the season. A customer is most willing right after the first cut when the yard looks new. Reply to every review, and never buy one.",
+          "Then watch the phone. A mower is loud and the phone is in the truck. A text back in under a minute keeps the customer who called at 10am on a Tuesday, and that customer is a season, not a job.",
+        ],
+      },
+      {
+        id: "keep",
+        h2: "The reminders that keep a customer for years",
+        paras: [
+          "Most lawn companies lose customers in the gap between seasons, not during them. A homeowner in November does not think about grass, and in March he calls whoever sends the first message.",
+          "Send two messages a year: one in late autumn that offers to hold the same schedule and rate, and one in early spring with the first visit date. Add a third only for a real event, like a drought or a grub outbreak in your area.",
+          "Then keep the customer list in one place. A booking app, a spreadsheet and a notebook in the truck are three different businesses, and the customer who calls twice gets billed twice.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and rarely fill a route:",
+        ],
+        bullets: [
+          "Shared leads from a marketplace that sells the same name to four companies.",
+          "A big ad budget in a town where you have two customers.",
+          "Printing ten thousand flyers before you test two hundred on one street.",
+          "Coupons for a cheap first cut that bring price shoppers who leave in June.",
+          "A blog about grass varieties that no customer will read. Write the service pages first.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, services, towns and hours on the profile, then ten photos from real lawns.",
+          "Week two: the mowing page and the fertilisation page, each with a phone number at the top and a clear monthly figure.",
+          "Month one: the text back, a review request in the first month of every new customer, and the end-of-season reminder drafted.",
+          "Month two: aeration and leaf removal pages, one commercial page, and a simple plan to add the next-door houses on your busiest street.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for lawn care and other home service companies: the service pages, the profile work, photos, review requests, the weekly post, the text back and one inbox for every lead, so no enquiry sits in a text thread.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service business marketing](/home-service-business-marketing) page shows what is included, and [local SEO services](/local-seo-services) covers the map work.",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I get more lawn care customers?",
+        a: "Win the ones next door first. Fill the profile, build a page for each service, ask for a review in the first month and give the houses on your busiest street a reason to call. Then keep them with a reminder at the end of the season.",
+      },
+      {
+        q: "Should a lawn care company charge per visit or per season?",
+        a: "A season price is easier for the homeowner and better for you, because it removes the monthly question and the July cancellation. Give a clear monthly figure, say what changes it, and keep the figure for the season.",
+      },
+      {
+        q: "Is a website worth it for a small lawn care business?",
+        a: "One page per service and a profile are worth it. They answer the price and schedule questions so the phone call is short. A large site is not needed. Four useful pages beat twenty thin ones.",
+      },
+      {
+        q: "How do I stop losing customers between seasons?",
+        a: "Send two messages a year: hold your schedule in late autumn, and your first visit date in early spring. Keep every customer in one list so nobody is billed twice or forgotten.",
+      },
+      {
+        q: "Do lawn care companies need Google Ads?",
+        a: "Fix the profile, the service pages and the reminders first. Then test a small budget in one town where you want more density, and judge it on booked seasons, not clicks. A lead in a town you barely visit rarely pays.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "pest-control-google-business-profile",
+      "contractor-review-requests-without-fake-reviews",
+      "garage-door-repair-marketing-ideas",
+    ],
+  },
+  {
+    slug: "pressure-washing-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Pressure Washing",
+    tradeHref: "/home-service-business-marketing",
+    title: "Pressure Washing Marketing Ideas",
+    description:
+      "Pressure washing marketing ideas that fit a small crew: before and after photos, one page per surface, repeat reminders and the reviews that win the street.",
+    h1: "Pressure washing marketing ideas: sell the photo, then the repeat",
+    dek: "Your work is the most visible in the trades. The marketing job is to show it and to come back next year.",
+    takeaways: [
+      "Before and after photos are the strongest marketing a washing company has. Take them on every job, in the same light.",
+      "Write one page per surface: driveway, siding, deck, roof, fence, commercial.",
+      "One happy customer on a street is worth a hundred flyers on the next one.",
+      "Most work repeats yearly. A reminder twelve months later is the cheapest lead you will get.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 6,
+    sections: [
+      {
+        id: "visible",
+        h2: "The work sells itself, if anyone sees it",
+        paras: [
+          "A washing job has a clean before and after, and no other trade can prove a result in one photo so easily. Yet most washing sites show a stock photo of a spray wand.",
+          "A homeowner looking for a driveway clean wants to see a driveway, in her town, that came out even. That is the whole page. Everything else supports that photo.",
+          "So the first marketing task is not a channel. It is a habit: photograph the surface before you start and after you finish, from the same place, on every job.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score your own setup against each line.",
+        ],
+        bullets: [
+          "A profile with pressure washing as the main category and your towns named.",
+          "Before and after photos on every page, not only in a gallery.",
+          "One page per surface: driveway, siding, deck, fence, roof, commercial.",
+          "A price range per surface, with the things that move it.",
+          "Reviews asked for on the day, with a photo attached when the customer agrees.",
+          "A text back for calls that arrive while the machine is running.",
+          "A reminder twelve months after the job, which is when the surface needs it again.",
+          "One page and one short pitch for commercial work: storefronts, plazas, fleets.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per surface",
+        paras: [
+          "Homeowners search by surface, not by method: driveway cleaning, house washing, deck cleaning, roof soft washing, gutter brightening. Each search has a different worry, so each deserves its own page.",
+          "A driveway page talks about oil stains, rust, age of concrete and why some marks stay faint. A siding page talks about soft washing, plants, windows and pressure. A roof page talks about shingle type and why high pressure ruins a roof.",
+          "Give a range for each. Say what moves it: square footage, access, how long since the last wash, and how bad the growth is. A range with a reason converts better than a hidden price and a phone call.",
+        ],
+      },
+      {
+        id: "street",
+        h2: "Win one street at a time",
+        paras: [
+          "Driveway cleaning is a visible job in a neighbourhood. When you finish, the two neighbours have already seen the difference. That is a lead you paid nothing for, if you make it easy to act.",
+          "Leave a card with a short line: we washed this driveway today, here is a number for the house next door. Then ask the customer to mention it in a review, or to send the link to a neighbour. One job on a street often brings two more.",
+          "This is also the reason to keep the map profile complete. People who saw the work search for the company name or for driveway cleaning near me, and the map shows who is close.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews with the photo attached",
+        paras: [
+          "Ask on the day, while the concrete is still drying. A text with the review link takes twenty seconds and arrives when the customer is looking at the result.",
+          "When a customer writes a review and sends you a photo, ask if you can use it on the site. Their photo of their own driveway does more than your best photo, because it is not your claim.",
+          "Reply to every review. A reply to a fair complaint about a mark that did not come out is worth more than ten five-star lines, because it shows what happens after a problem.",
+        ],
+      },
+      {
+        id: "repeat",
+        h2: "The repeat visit is the business",
+        paras: [
+          "A driveway needs washing again in a year or two. A house needs it again in two or three. So the customer list is an asset, and most small washing companies never touch it.",
+          "Twelve months after a job, send one message: the surface is due again, here is the price and two open dates. That is the cheapest lead in the trade, and it needs nothing but a list and a date.",
+          "Keep the list in one place with the date, the address and the surfaces washed. A note on a phone works until the phone is lost.",
+        ],
+      },
+      {
+        id: "commercial",
+        h2: "Commercial work is steadier than houses",
+        paras: [
+          "Storefronts, plazas, restaurant patios, small fleets and dumpster pads need cleaning on a schedule, not when the owner notices. That is repeat work with a bigger ticket.",
+          "Build one page for it, with the jobs you do, how often, what you need on site (water, power, parking) and who to call. Then ask two local businesses you already serve for a short line you can quote.",
+          "Do not chase national contracts. One plaza and three storefronts on a monthly schedule can carry a slow winter.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong call:",
+        ],
+        bullets: [
+          "Shared leads from a marketplace that sells the same homeowner to four crews.",
+          "A coupon for a ninety-nine dollar whole house wash. The job takes longer than the coupon pays.",
+          "Stock photos of pressure washing. They are the same photos every competitor uses.",
+          "A Facebook page with no photos of local work and a phone number in the bio only.",
+          "Buying reviews, or offering a discount for a five-star rating.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, services, towns and hours on the profile. Then start the before and after habit on every job.",
+          "Week two: the driveway page and the house washing page, each with three real photos and a price range.",
+          "Month one: the text back, a review request on the day and a note of every job in one list with its date.",
+          "Month two: the deck, roof and commercial pages, and the first twelve-month reminder sent to last year's customers.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds this for washing and other home service companies: one page per surface with your own photos, the profile work, review requests, the twelve-month reminder, the text back and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service business marketing](/home-service-business-marketing) page shows what is included. For the photo and page structure, read the [contractor website design checklist](/blog/contractor-website-design-checklist).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do pressure washing companies get more customers?",
+        a: "Show the work and make it easy to act. Photograph every job before and after, put one page per surface on the site with a price range, complete the map profile, and give the neighbours on that street a simple way to call.",
+      },
+      {
+        q: "Should I post before and after photos?",
+        a: "Yes, on every page and in your profile. Take them from the same spot, in the same light, before you start and after you finish. Real local photos beat stock images and build trust faster than any headline.",
+      },
+      {
+        q: "How much should a pressure washing company spend on ads?",
+        a: "Fix the profile, the surface pages, the photos and the reminders first. Then test a small budget in one town where you want more work and judge it on booked jobs, not clicks or leads.",
+      },
+      {
+        q: "Do I need a website if I have a Facebook page?",
+        a: "A page helps, but a homeowner searching for driveway cleaning uses Google, and a Facebook page gives you less control over what shows. One simple site with a page per surface and a phone number at the top does more work.",
+      },
+      {
+        q: "How do I get repeat pressure washing work?",
+        a: "Keep one list of every job with the date, the address and the surfaces. Twelve months later, send one message with a price and two open dates. That reminder brings more work than most ads.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Website design for contractors", href: "/website-design-for-contractors" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "lawn-care-marketing-ideas",
+      "garage-door-repair-marketing-ideas",
+      "contractor-website-design-checklist",
+    ],
+  },
+  {
+    slug: "hvac-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/hvac-marketing",
+    trade: "HVAC",
+    tradeHref: "/hvac-marketing",
+    title: "HVAC Marketing Ideas",
+    description:
+      "HVAC marketing ideas for a small company: two seasons, tune-up reminders, one page per system, reviews and the answer speed that wins the heat wave.",
+    h1: "HVAC marketing ideas: work the two seasons before they start",
+    dek: "Heating and cooling do not ask for the same plan. Both reward being ready a month early.",
+    takeaways: [
+      "HVAC has two seasons, and each needs its own page, its own reminder and its own offer.",
+      "A tune-up reminder list is the most profitable marketing a small HVAC company owns.",
+      "Write one page per system and per symptom: furnace not heating, AC not cooling, heat pump, ductless.",
+      "In a heat wave the first company that answers wins, so fix answer speed before ad spend.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "two-seasons",
+        h2: "Two seasons, two different jobs",
+        paras: [
+          "A heating company in February and a cooling company in July are almost two businesses. The searches differ, the urgency differs and the customer decides differently.",
+          "In a heat wave the homeowner wants cold air today and calls the first company that answers. In autumn the same homeowner is calmer and will compare a tune-up, a maintenance plan and a replacement quote.",
+          "A plan that treats both seasons the same misses one of them every year. So each season needs its own page, its own message and its own start date, about a month before the weather.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score the setup against each line.",
+        ],
+        bullets: [
+          "A profile with HVAC contractor as the main category and both repair and install listed.",
+          "One page per system and per symptom, written in the words a homeowner uses.",
+          "A tune-up page with a price, a checklist and an easy booking form.",
+          "Photos of real installs: furnace, air handler, condenser, ductless head.",
+          "Reviews asked for at the end of every visit, before the van leaves.",
+          "A text back for calls while you are in a crawlspace.",
+          "A maintenance plan offer on every repair invoice.",
+          "A reminder a month before each season, to the whole customer list.",
+        ],
+      },
+      {
+        id: "reminders",
+        h2: "The tune-up list is the asset",
+        paras: [
+          "A tune-up is small money. A list of eight hundred customers who bought a tune-up last year is a business: they already trust you, they have a system you installed or serviced, and they will need the same visit again.",
+          "So collect the list properly: name, address, system type, install year, last service date. Then send two rounds of reminders a season, one a month before the weather turns and one when it turns. The first round fills the calm weeks, which are the weeks you want filled.",
+          "Offer the maintenance plan on the repair invoice, not on the website. A homeowner holding a bill for a failed capacitor is ready to hear about a plan that prevents the next one.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per system and per symptom",
+        paras: [
+          "Homeowners search the symptom: furnace not heating, AC not cooling, unit freezing up, thermostat blank, strange smell from vents. They also search the system: heat pump, mini split, ductless, central air.",
+          "Each page should say what usually causes it, how urgent it is, what a visit includes and what changes the price. A page that opens with a symptom and a phone number beats a page that opens with a paragraph about comfort.",
+          "Add a replacement page and a financing note if you offer one. A homeowner facing a fifteen-year-old unit wants to know the choices and the monthly cost before he calls.",
+        ],
+      },
+      {
+        id: "map",
+        h2: "The heat wave is a map problem",
+        paras: [
+          "On the first hot week of the year the map, not the website, decides who gets the calls. A homeowner with a house at ninety degrees does not read a service page. She taps the nearest name with reviews and calls.",
+          "So in the two weeks before the season, do the profile work: categories, services, hours that match your after-hours answer, photos of real installs and a reply to every review. Then check the phone. A missed call in a heat wave is a job for the next company.",
+          "If you run ads at all, run them on the symptom pages with the phone number at the top, and keep the radius tight. A no-cooling call forty minutes away rarely pays once you count the drive and the callback.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews where the decision happens",
+        paras: [
+          "An HVAC visit is an intrusion: a stranger in the house, a bill that can reach four figures. Reviews carry more weight here than in most trades, and the best time to ask is before the technician leaves the driveway.",
+          "Ask by text, with a direct link. Then put three real reviews next to the call button on the symptom pages and on the replacement page, where the money decision is made.",
+          "Reply to every review. A calm answer to a complaint about a price or a return visit tells the next homeowner more than a wall of perfect ratings.",
+        ],
+      },
+      {
+        id: "repeat",
+        h2: "The second sale is the system, the third is the neighbour",
+        paras: [
+          "A repair keeps the lights on. A replacement pays for the quarter. The moment to talk about it is the repair visit, when the technician is standing in front of a unit he can see is finished.",
+          "Train the technician to leave one line: the unit is working, here is what a replacement would cost when you are ready. Then follow up once, a week later, with a written range.",
+          "And ask every happy customer for the neighbour. In a subdivision the systems were installed in the same year, so they fail in the same year. One install on a street often brings two more.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong call:",
+        ],
+        bullets: [
+          "Shared leads from a marketplace that sells the same homeowner to four companies.",
+          "A spring ad campaign that starts in June, after the first hot week.",
+          "A site full of stock photos and brand logos instead of photos of your own installs.",
+          "Forty town pages with the same text and a new town name.",
+          "Discounting a tune-up below cost to win a replacement quote you may never give.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, services, hours and photos on the profile, then call your own number after 6pm.",
+          "Week two: the two pages that match the next season, each with a phone number at the top and a price note. Start the tune-up list.",
+          "Month one: the text back, a review request on every visit, and the maintenance plan offer on the invoice.",
+          "Month two: the remaining symptom pages, the replacement page, and the seasonal reminder sent a month before the weather turns.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for HVAC and other home service companies: one page per system and symptom, the profile work, the tune-up reminder, review requests, the weekly post, the text back and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [HVAC marketing page](/hvac-marketing) shows what is included. For the calls you miss in a heat wave, read [missed call text back for HVAC](/blog/missed-call-text-back-for-hvac).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do HVAC companies get more leads?",
+        a: "Be ready a month before each season. That means a page for each system and symptom, a complete map profile, a tune-up list you remind twice a season, reviews arriving every week and a text back for calls you miss.",
+      },
+      {
+        q: "Is a maintenance plan worth selling?",
+        a: "Yes, for the list it builds. A plan customer is a scheduled visit, a system you know and a replacement conversation years ahead. Offer it on the repair invoice, where the homeowner has just seen what a breakdown costs.",
+      },
+      {
+        q: "When should HVAC ads start?",
+        a: "Before the weather turns, not after. Heating in early autumn, cooling in late spring. If you wait for the first hot week, the map and the biggest advertisers already have the calls.",
+      },
+      {
+        q: "Should I put prices on HVAC pages?",
+        a: "Put a price for the small, fixed jobs: a tune-up, a diagnostic visit. For repairs and replacements, give a range and say what moves it, then promise an exact number on site.",
+      },
+      {
+        q: "Do HVAC companies need a blog?",
+        a: "Less than they need symptom pages, a complete profile and a tune-up list. A weekly post helps for seasonal questions, like why a unit freezes or how long a system lasts. Six useful posts beat forty news posts.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "HVAC marketing", href: "/hvac-marketing" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "missed-call-text-back-for-hvac",
+      "lawn-care-marketing-ideas",
+      "contractor-review-requests-without-fake-reviews",
+    ],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);

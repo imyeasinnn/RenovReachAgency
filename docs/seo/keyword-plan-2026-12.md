@@ -85,17 +85,37 @@ hold page 1, and it is why they hold it:
 | /blog/how-to-get-more-pest-control-customers | how to get more pest control customers | 26 Dec 2026 |
 | /blog/pest-control-seo-checklist | pest control seo checklist | 26 Dec 2026 |
 | /blog/garage-door-repair-marketing-ideas | garage door repair marketing ideas | 26 Dec 2026 |
+| /blog/pest-control-google-business-profile | pest control google business profile | 26 Dec 2026 |
+| /blog/lawn-care-marketing-ideas | lawn care marketing ideas | 26 Dec 2026 |
+| /blog/pressure-washing-marketing-ideas | pressure washing marketing ideas | 26 Dec 2026 |
+| /blog/hvac-marketing-ideas | hvac marketing ideas | 26 Dec 2026 |
+
+### Second round of checks, 26 Dec 2026
+
+- **pest control google business profile** — a Facebook answer, PushLeads,
+  theStacc, ShiftFlow, maps-agent, pestcontrolseoservice. No AI overview. Winnable.
+- **lawn care marketing ideas** — Reddit and Facebook threads, Smartpress,
+  PostcardMania, GorillaDesk, Yelp, Landscape Leadership. No AI overview.
+  Forums and small blogs only. Winnable.
+- **pressure washing marketing ideas** — ShareEcard, Mighty Sites, King of
+  Pressure Washing, WolfPack, ClickCallSell. No AI overview. Weak pages.
+  Winnable.
+- **hvac marketing ideas** — DemandHub, LettrLabs, Finturf, Reputigo, Ontevo,
+  Hatch, Local Legends. No AI overview. Many pages but none dominant. Medium.
+- **electrician marketing ideas** — Invoice Fly, LettrLabs, Empacer, FieldEdge,
+  service.works, Scorpion. No AI overview. Medium. Next post.
+- **skip: garage door spring repair leads** — an AI Mode answer sits on top and
+  answers the question. Do not write it until that changes.
 
 ## Next posts, in order
 
-1. **garage door spring repair leads** — symptom-level for the owner, not the
-   homeowner. Only if the garage door post gets impressions.
-2. **pest control google business profile** — narrow, map-first. The map decides
-   the urgent calls, and the checklist post leaves room for a deep-dive.
-3. **termite season marketing** — seasonal, written in February, before the
-   swarm. Same for **rodent season marketing** in September.
-4. **hvac marketing ideas** — page 1 is mixed; check again first.
-5. **contractor marketing budget** — check again first, it moved last month.
+1. **electrician marketing ideas** — checked, winnable, not written yet.
+2. **pest control spring pests** and **termite season marketing** — seasonal,
+   written in February, before the swarm. Same for **rodent season marketing**
+   in September.
+3. **contractor marketing budget** — check again first, it moved last month.
+4. **garage door spring repair leads** — do not write while the AI Mode answer
+   holds the top. Check again in a month.
 
 ## What not to do
 
