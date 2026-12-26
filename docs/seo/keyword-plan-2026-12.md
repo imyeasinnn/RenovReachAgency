@@ -89,6 +89,7 @@ hold page 1, and it is why they hold it:
 | /blog/lawn-care-marketing-ideas | lawn care marketing ideas | 26 Dec 2026 |
 | /blog/pressure-washing-marketing-ideas | pressure washing marketing ideas | 26 Dec 2026 |
 | /blog/hvac-marketing-ideas | hvac marketing ideas | 26 Dec 2026 |
+| /blog/electrician-marketing-ideas | electrician marketing ideas | 26 Dec 2026 |
 
 ### Second round of checks, 26 Dec 2026
 
@@ -103,14 +104,13 @@ hold page 1, and it is why they hold it:
 - **hvac marketing ideas** — DemandHub, LettrLabs, Finturf, Reputigo, Ontevo,
   Hatch, Local Legends. No AI overview. Many pages but none dominant. Medium.
 - **electrician marketing ideas** — Invoice Fly, LettrLabs, Empacer, FieldEdge,
-  service.works, Scorpion. No AI overview. Medium. Next post.
+  service.works, Scorpion. No AI overview. Medium. Written on 26 Dec 2026.
 - **skip: garage door spring repair leads** — an AI Mode answer sits on top and
   answers the question. Do not write it until that changes.
 
 ## Next posts, in order
 
-1. **electrician marketing ideas** — checked, winnable, not written yet.
-2. **pest control spring pests** and **termite season marketing** — seasonal,
+1. **pest control spring pests** and **termite season marketing** — seasonal,
    written in February, before the swarm. Same for **rodent season marketing**
    in September.
 3. **contractor marketing budget** — check again first, it moved last month.

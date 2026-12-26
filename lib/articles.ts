@@ -6158,6 +6158,185 @@ export const articles: Article[] = [
       "contractor-review-requests-without-fake-reviews",
     ],
   },
+  {
+    slug: "electrician-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/electrician-marketing",
+    trade: "Electrical",
+    tradeHref: "/electrician-marketing",
+    title: "Electrician Marketing Ideas",
+    description:
+      "Electrician marketing ideas for a small shop: one page per job, panel and EV work, licence proof, reviews and a fast answer for emergency calls.",
+    h1: "Electrician marketing ideas: sell the planned work, not only the emergencies",
+    dek: "Emergency calls keep the lights on. Planned work pays the bills.",
+    takeaways: [
+      "Most electricians market one job, the emergency, and leave the planned work to whoever gets found first.",
+      "Write one page per job you want: panel upgrade, EV charger, generator, outlet and lighting installs.",
+      "Show the licence number, the insurance and your face. Electrical work is a trust purchase.",
+      "Ask for the review on the day of the visit, and answer the phone after 5pm.",
+    ],
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is the work you do not get called for",
+        paras: [
+          "An electrician's phone rings in two ways. One is a dead circuit, a burning smell or a breaker that will not stay on, and the caller wants someone today. The other is a panel that is full, a garage that needs a charger, a house that needs a generator, or a kitchen that needs six new outlets.",
+          "The first call is a race and it pays for the week. The second call is a quote, and it pays for the month: it is planned, it is priced, and the homeowner is comparing three companies over a few days.",
+          "Almost every small electrical shop markets only the first one. The website talks about emergencies and safety, and the planned jobs go to whoever shows up in the search with a page about that exact job.",
+        ],
+      },
+      {
+        id: "nine-point",
+        h2: "The nine-point list",
+        paras: [
+          "Score your setup against each line and count what you cannot tick.",
+        ],
+        bullets: [
+          "A profile with electrician as the main category and your licence number where it belongs.",
+          "One page per planned job: panel upgrade, EV charger, generator, outlet install, lighting, ceiling fan, whole-home rewire.",
+          "Photos of your own work: a finished panel with a clean label, a charger on a garage wall, a trench before it is backfilled.",
+          "The licence number, insurance and service area stated in plain words on the site.",
+          "A phone number at the top of every page, not only in the footer.",
+          "A text back for calls that come while you are in a crawlspace or on a ladder.",
+          "A review request by text on the day of the visit.",
+          "A note on every invoice that names the next planned job you do.",
+          "A short reply to every review, good or bad.",
+        ],
+      },
+      {
+        id: "pages",
+        h2: "One page per planned job",
+        paras: [
+          "Homeowners search the job and the object: electrical panel upgrade cost, EV charger installation, whole house generator install, add an outlet, recessed lighting cost, 220 outlet for a dryer.",
+          "Each page should say what the job includes, what usually makes it more expensive, what the permit step looks like, roughly how long it takes and what the homeowner should have ready. Then a short quote form and a phone number.",
+          "The panel page is the most valuable one you can write. It is searched all year, the ticket is large, and it often turns into more work once the panel is open. Put a real photo of a finished panel on it, not a stock image.",
+        ],
+      },
+      {
+        id: "trust",
+        h2: "Electrical work is a trust purchase",
+        paras: [
+          "Nobody lets a stranger open the panel without a reason to believe him. The reasons are simple and cheap to show: a licence number, insurance, a real photo of the person who will arrive, and a plain answer about what the visit costs.",
+          "Put the licence and insurance in the footer of every page and in the profile description. Add one paragraph about who does the work: you, your apprentice, a crew. Homeowners ask this and most sites never answer it.",
+          "Then be specific about price. Say the diagnostic fee, say whether it comes off the repair, and give ranges on the planned pages. The company that names a number first usually gets the call, because the other two look like they are hiding something.",
+        ],
+      },
+      {
+        id: "emergency",
+        h2: "Win the emergency without buying shared leads",
+        paras: [
+          "For the today call, the map decides, not the website. A homeowner with a burning smell taps the nearest name with reviews and calls. So the profile needs the right category, correct hours, your service area and photos of real work.",
+          "Then check what happens when nobody answers. Call your own number at 7pm and at noon on Saturday. If it rings out, the job went to the next name on the map, and no ad budget fixes that.",
+          "A text back answers the missed call in under a minute, says when you will call, and keeps the lead in one inbox. That is cheaper than a marketplace lead that is sold to three other electricians at the same time.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews: when to ask and what to ask for",
+        paras: [
+          "Ask on the day of the visit, by text, before the next job pulls you away. A day later the ask feels like a favour; an hour later it feels like part of the service.",
+          "Do not write the review for the customer, and do not offer anything for it. Ask for one sentence about the job and the town, because those two details help the next person decide and help the profile match local searches.",
+          "Put three real reviews next to the quote form on the panel and charger pages. That is where the money decision happens, and that is where a review does the most work.",
+        ],
+      },
+      {
+        id: "repeat",
+        h2: "The second customer is already on your list",
+        paras: [
+          "Every customer you have served owns a house full of electrical work you have not done yet. A panel from 1978, a garage with no outlet, a bathroom with no fan, a kitchen that needs more circuits.",
+          "So keep a simple list: name, address, what you did, what you saw and the year of the panel. Then use it twice a year with one useful message, not a discount blast. In autumn, a generator and heating check. In spring, outdoor lighting, fans and EV chargers.",
+          "The same list works with realtors and property managers, who need a licensed electrician on short notice and refer the same name again once they trust it.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong call:",
+        ],
+        bullets: [
+          "Leads sold to several electricians at once, where you pay to quote against three others.",
+          "A site that leads with a wall of safety warnings and no page about the job the homeowner wants.",
+          "Forty town pages with the same text and a new town name.",
+          "Ads for emergency work with no one to answer the phone at night.",
+          "Discounting a panel upgrade to win the job, then finding the extra work that makes it lose money.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, hours, service area, licence line and photos on the profile. Call your own number at 7pm.",
+          "Week two: the panel page and one more planned page, each with a price range, a photo of your work and a quote form.",
+          "Month one: the text back, a review request on every visit, and three reviews beside the quote form.",
+          "Month two: the remaining job pages, the customer list and the first seasonal message to it.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for electricians and other home service companies: one page per planned job, the profile work, review requests, the weekly post, the text back and one inbox for every lead.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [electrician marketing page](/electrician-marketing) shows what is included. If your site gets visits but no calls, read [why your contractor website is not getting leads](/blog/contractor-website-not-getting-leads).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do electricians get more calls?",
+        a: "Show the jobs you want on their own pages, keep the map profile complete, put your licence and a price range where people can see them, ask for a review on the day of the visit, and make sure the phone is answered after 5pm or gets a text back.",
+      },
+      {
+        q: "Which page should an electrician write first?",
+        a: "The panel upgrade page. It is searched all year, the ticket is large, and a finished panel photo proves skill better than any paragraph. Add the EV charger page next if your area has many garages.",
+      },
+      {
+        q: "Should I show my licence number on my website?",
+        a: "Yes. Electrical work is a trust purchase and the number costs you nothing to show. Put it in the footer and in the profile description, and say whether you or a crew does the work.",
+      },
+      {
+        q: "Are paid lead services worth it for electricians?",
+        a: "Usually not for a small shop. A shared lead is sold to several companies, so you pay to quote against competitors you cannot see. A complete profile, job pages and a fast answer bring calls you own.",
+      },
+      {
+        q: "Do electricians need a blog?",
+        a: "Less than they need job pages, a complete profile and a review habit. A short weekly post helps for common questions, like what a panel upgrade involves or why a breaker keeps tripping. Six useful posts beat forty news posts.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Electrician marketing", href: "/electrician-marketing" },
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "contractor-website-not-getting-leads",
+      "contractor-review-requests-without-fake-reviews",
+      "indianapolis-electrician-panel-upgrades",
+    ],
+  },
 ];
 
 export const publishedArticles = articles.filter((a) => a.published);
