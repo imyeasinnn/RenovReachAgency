@@ -235,13 +235,71 @@ yet in the top 30: description rewritten to start with the target phrase, and on
 FAQ question rewritten to carry the target words. Titles stay 46 characters or
 fewer and descriptions 160 or fewer. H1s unchanged.
 
+## Ranking check and candidate phrases, 30 Dec 2026 (later)
+
+Tracked phrases, page 1 only, keyword-only searches after the second deploy:
+
+| Phrase | Position |
+| --- | --- |
+| contractor website speed | #2 |
+| contractor website design checklist | #7 |
+| painting marketing slow season | #8 |
+
+All other tracked trade and general phrases were not on page 1 (handyman
+marketing ideas, handyman one person and handyman website were on pages 2-3 in
+the check before; page 2-3 not re-checked this time).
+
+### New candidate phrases, checked on page 1 (Startpage / Google results)
+
+Google's own page blocked this server, so an AI Overview could not be checked
+from here. Each candidate below had no Google property, no big vendor and no
+marketplace on page 1; page 1 is forums and small agency or trade blogs.
+
+| Phrase | Page 1 holders | Note |
+| --- | --- | --- |
+| fence company marketing ideas | deckfencemarketers, cleverfox, gorizen, fencemarketingpros, pipelineon, fence.cloud, Facebook, YouTube, Quora | Small sites and forums only. Best pick. |
+| deck builder marketing ideas | deckbuildermarketers, tableturnerr, reaixo, deckfencemarketers, hardscapemarketingcrew, slamdot, Reddit, YouTube | Small sites and forums. |
+| landscaping website checklist | bleyl, sideways8, lobsterferret, builtrightdigital, scriptmarketingco, zorixdesigns, kinexisdigital, skillmammoth, sapphireseosolutions, UF extension | Small web shops only; one university page. |
+| lawn care website checklist | skillmammoth, jeremymcgilvrey, reactiveweb, valawnmaintenance, webtricity, scdigital, landscapeleadership, YouTube, Reddit | Small sites and forums; one AU site. |
+| contractor marketing budget | abmarketinggroup, djcontractormarketing, minyona, adaptdigitalsolutions, signaturemedia, capstone.marketing, Reddit | Small agencies and one Reddit thread. Re-check AI Overview on Google before writing. |
+
+Rejected in the same check: termite season, rodent season, carpet cleaning,
+tree service, junk removal, roof cleaning, chimney sweep, pest control website
+checklist, roofing website checklist, pressure washing GBP (Orkin, EPA, GAF,
+FieldRoutes, Jobber, ServiceTitan, Yelp or Google pages on page 1). Painting
+website checklist has art-search intent, not contractor intent.
+
+## Fence post, 30 Dec 2026
+
+| Trade | Post | Target query |
+| --- | --- | --- |
+| Fencing | /blog/fence-company-marketing-ideas | fence company marketing ideas |
+
+Written in `lib/articles.ts`, not deployed yet. Title, description and one FAQ
+question carry the target words. H1: "Fence company marketing ideas: sell the
+repair, not just the fence". Nine sections, five FAQs, three sources, one CTA.
+Trade chip and market link point at `/home-service-business-marketing` because
+no fencing landing page exists yet.
+
+Inbound links added from three posts (as a fourth related item):
+`landscaping-marketing-ideas`, `pressure-washing-marketing-ideas`,
+`handyman-marketing-ideas`.
+
+Remaining candidates from the 30 Dec check, not written yet:
+**deck builder marketing ideas**, **landscaping website checklist**, **lawn care
+website checklist**, **contractor marketing budget**.
+
 ## Next posts, in order
 
-1. **Termite season marketing** and **pest control spring pests** and **termite season marketing** — seasonal,
+1. **deck builder marketing ideas** — next candidate. Check for an AI Overview
+   on Google before writing.
+2. **landscaping website checklist** and **lawn care website checklist** — small
+   web shops only on page 1.
+3. **contractor marketing budget** — check again first, it moved last month.
+4. **Termite season marketing** and **pest control spring pests** — seasonal,
    written in February, before the swarm. Same for **rodent season marketing**
    in September.
-3. **contractor marketing budget** — check again first, it moved last month.
-4. **garage door spring repair leads** — do not write while the AI Mode answer
+5. **garage door spring repair leads** — do not write while the AI Mode answer
    holds the top. Check again in a month.
 
 ## What not to do

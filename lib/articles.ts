@@ -5978,6 +5978,7 @@ export const articles: Article[] = [
       "lawn-care-marketing-ideas",
       "garage-door-repair-marketing-ideas",
       "contractor-website-design-checklist",
+      "fence-company-marketing-ideas",
     ],
   },
   {
@@ -6504,6 +6505,7 @@ export const articles: Article[] = [
       "handyman-google-business-profile",
       "handyman-website-checklist",
       "contractor-website-not-getting-leads",
+      "fence-company-marketing-ideas",
     ],
   },
   {
@@ -8731,6 +8733,7 @@ export const articles: Article[] = [
       "landscaping-google-business-profile",
       "how-to-get-landscaping-clients",
       "commercial-landscaping-and-hoa-contracts",
+      "fence-company-marketing-ideas",
     ],
   },
   {
@@ -9956,6 +9959,181 @@ export const articles: Article[] = [
       "flooring-contractor-marketing-ideas",
       "how-to-get-more-flooring-customers",
       "painting-estimate-follow-up",
+    ],
+  },
+  {
+    slug: "fence-company-marketing-ideas",
+    published: true,
+    market: "All markets",
+    marketHref: "/home-service-business-marketing",
+    trade: "Fencing",
+    tradeHref: "/home-service-business-marketing",
+    title: "Fence Company Marketing Ideas",
+    description:
+      "Fence company marketing ideas: one page per fence type, real job photos, a repair plan, one street at a time, and reviews that name the town.",
+    h1: "Fence company marketing ideas: sell the repair, not just the fence",
+    dek: "One install is a one-day sale. A repair, a gate and a stain every spring keep the customer for years.",
+    takeaways: [
+      "An install is won once. Repair, gate and stain work bring the same customer back.",
+      "Photos of your own fence lines win more calls than any paragraph on your site.",
+      "Price the repair call and the small gate job. Most fence searches are small jobs.",
+      "Ask for the review at the end of the install, when the line is straight and the yard is clean.",
+    ],
+    datePublished: "2026-12-30",
+    dateModified: "2026-12-30",
+    readMinutes: 7,
+    sections: [
+      {
+        id: "real-job",
+        h2: "The real job is the repair",
+        paras: [
+          "A fence company sells two kinds of work. An install is a big one-time payment with a crew, a material order and a date that depends on weather. A repair is a small job: a leaning post, a sagging gate, a split board, a broken hinge.",
+          "The install is what most owners advertise. The repair is what most homeowners search for, because a fence fails a few boards at a time and nobody replaces a whole line for one broken panel.",
+          "So the site should win both searches and turn the install into years of small work. A homeowner who trusts you with a gate hinge calls you first when the line finally falls.",
+          "The season runs the other way too. Installs cluster in spring and early summer, when the ground is soft and the weather is warm. Repairs come all year: a freeze lifts a post, a wind storm drops a panel, a dog pushes through a gate, a car backs into a corner. A company that only sells installs sits empty in the slow months and buys shared leads to fill them.",
+          "Read the calls you already get. If three of ten calls are about one sagging gate or two broken boards, that is your market speaking, and a page for that job is worth more than a new slogan.",
+        ],
+      },
+      {
+        id: "eight-point",
+        h2: "The eight-point list",
+        paras: [
+          "Score the setup against each line.",
+        ],
+        bullets: [
+          "A profile with fence contractor as the main category and the fence types you install listed.",
+          "One page per job: wood fence, vinyl fence, chain link, aluminum, gate repair, fence repair, staining and sealing.",
+          "Photos of your own fence lines, with the town in the caption.",
+          "A repair page with a short price guide and what the call includes.",
+          "A review request at the end of the install, not the first estimate.",
+          "A text back for calls that come while the crew is digging or setting posts.",
+          "A route map: the neighbourhoods you serve, mixed with places you want.",
+          "A written quote that lists posts, rails, pickets, gates and removal, so the price is easy to compare.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Fence lines sell fence lines",
+        paras: [
+          "A fence is bought with the eyes. Homeowners want to see a straight top line, even post spacing, a gate that closes flush and a clean cut at the ground.",
+          "Shoot one wide photo along the full line, one close-up of a post and rail joint, and one of the gate latch side. For repairs, shoot the fence before the fix and the same spot after.",
+          "Shoot in morning or late afternoon light. Ask the homeowner before you post, keep the house number out of the frame and never use a stock fence photo. A homeowner can tell a stock photo from a real yard, and it costs you the call.",
+          "Do this on every job, not once a year. Take the photos before the crew packs up, label them with the fence type and the town, and add the best three to the matching job page. Over a season you will have a gallery no competitor can copy.",
+        ],
+      },
+      {
+        id: "repair",
+        h2: "Repair and gates pay the month",
+        paras: [
+          "A repair is a small job with no big material order and, in most towns, no permit. A gate that no longer shuts is a fast sale if the owner can find your page and book it.",
+          "Give the repair its own page and a short price guide: a service call, a post replacement, a gate hinge or latch, a board or panel swap. The exact numbers depend on the town and the fence type, so say what the price depends on and invite a call for a firm quote.",
+          "Then offer the small extra on the invoice: a stain or seal next spring, a post cap, a dog gate for the side yard. These add money to work you could not sell on install day.",
+          "Gate work deserves its own page for the same reason. A gate is the part of the fence a homeowner touches every day, so it is the part that wears out first. List the jobs you do: hinge replacement, latch alignment, sag repair, frame rebuild, opener and keypad work if you do it. A short video of a gate closing flush tells the whole story.",
+          "Send the repair quote the same day, with one photo of the problem marked up. A written quote that names the parts and the visit time wins against a company that says it will call back.",
+        ],
+      },
+      {
+        id: "street",
+        h2: "One street at a time",
+        paras: [
+          "Fences run along property lines. That makes one job a sign in the open: two or three neighbours see a clean crew and a straight line while you work.",
+          "Put a small yard sign on the fence side while the crew is on site, with the owner's permission. Then knock on each side neighbour when the install is done and ask if they want a quote for the same line. The yards are the same size and age, and one job brings two calls.",
+          "Commercial and multi-unit work is repeat work too. Apartment complexes, HOAs, pool enclosures and clubhouse fences all need repairs every year, and one good contact can bring a yearly service list. Keep a separate page or a section for that work and ask for the property manager's number.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews that name the town and the fence",
+        paras: [
+          "Ask for the review at the end of the install, in person, while the owner is walking the line with you. That is the moment the work looks best and the card is still in hand. A text with a direct link the same evening works for the owners who want time to think.",
+          "Ask for one detail in the review: the fence type or the job, such as a vinyl privacy fence or a gate repair. A review that says \"fixed our leaning gate in one morning\" helps the next homeowner decide and tells Google what you do.",
+          "Reply to every review, the good and the short ones. A calm reply to a complaint shows the next reader how you handle a problem. Never write a review for a customer or pay for one. Google can remove them and the trust you bought is gone.",
+        ],
+      },
+      {
+        id: "skip",
+        h2: "What to skip",
+        paras: [
+          "These cost money and bring the wrong job:",
+        ],
+        bullets: [
+          "Shared leads for small repairs.",
+          "A site with one Services page and no fence-type pages.",
+          "Forty town pages with the same text and a new town name.",
+          "Discounting the install to win a quote.",
+          "Stock photos of a fence you never built.",
+        ],
+      },
+      {
+        id: "order",
+        h2: "Fix it in this order",
+        paras: [
+          "Week one: category, service area, hours and ten real photos on the profile.",
+          "Week two: the repair and gate pages with photos and a short price guide, plus one install page per fence type you want.",
+          "Month one: a review request at the end of each install, and the text back.",
+          "Month two: one neighbourhood page, the yard sign, and the stain offer on every invoice.",
+          "Month three: read the quote requests and calls for the month and add one page for the job that came up most.",
+        ],
+      },
+      {
+        id: "renov-reach",
+        h2: "How Renov Reach helps",
+        paras: [
+          "Renov Reach builds and runs this for fence companies: the fence-type and repair pages, the profile work, the review requests, the stain reminder, the weekly post and one inbox for every enquiry.",
+          "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
+          "The [home service marketing page](/home-service-business-marketing) shows what is included. For a neighbour trade with the same seasonal pattern, read [pressure washing marketing ideas](/blog/pressure-washing-marketing-ideas).",
+          "[Book a Free 15-Minute Call](/contact).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What are the best fence company marketing ideas?",
+        a: "One page per fence type and per repair job, real photos of your own fence lines, a repair page with a price guide, a review request at the end of each install and one neighbourhood at a time.",
+      },
+      {
+        q: "Should a fence company offer repair work?",
+        a: "Yes. Most fence searches are small jobs: a leaning post, a sagging gate, a split board. A repair is quick work, and a satisfied repair customer calls you first for the next install.",
+      },
+      {
+        q: "How do I win bigger fence install jobs?",
+        a: "Show photos of similar lines, give a written quote that lists posts, rails, pickets, gates and removal, and follow up three times. Fence buyers compare carefully and most companies go quiet.",
+      },
+      {
+        q: "Are shared fence leads worth the price?",
+        a: "Rarely for small repairs. The lead is sold to several companies and the price is high for a small job. Own your street, your photos and your reviews instead.",
+      },
+      {
+        q: "Do I need a blog for a fence company?",
+        a: "Less than you need fence-type and repair pages with photos. A weekly post helps for seasonal questions, like when to stain a fence or how deep posts should sit above the frost line.",
+      },
+    ],
+    sources: [
+      {
+        label: "Guidelines for representing your business on Google: name, address, hours and category rules",
+        publisher: "Google Business Profile Help",
+        url: "https://support.google.com/business/answer/3038177",
+      },
+      {
+        label: "Google Search Essentials: the requirements and best practices for pages made to help people",
+        publisher: "Google Search Central",
+        url: "https://developers.google.com/search/docs/essentials",
+      },
+      {
+        label: "Core Web Vitals: largest contentful paint 2.5 seconds, interaction to next paint 200 milliseconds, cumulative layout shift 0.1",
+        publisher: "web.dev, Google",
+        url: "https://web.dev/articles/vitals",
+      },
+    ],
+    relatedPages: [
+      { label: "Home service business marketing", href: "/home-service-business-marketing" },
+      { label: "Local SEO services", href: "/local-seo-services" },
+      { label: "The $297 plan", href: "/pricing" },
+    ],
+    related: [
+      "pressure-washing-marketing-ideas",
+      "landscaping-marketing-ideas",
+      "garage-door-repair-marketing-ideas",
     ],
   },
 ];
