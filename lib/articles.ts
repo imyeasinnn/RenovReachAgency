@@ -2080,7 +2080,7 @@ export const articles: Article[] = [
     tradeHref: "/contractor-seo",
     title: "Contractor Service Page SEO Checklist",
     description:
-      "The contractor SEO checklist: one job per page, the words customers type, real proof, a working form and crawlable links. Fix these before you buy ads.",
+      "Contractor service page SEO checklist: one job per page, the words customers type, real proof, a working form and crawlable links. Fix these before you buy ads.",
     h1: "The contractor SEO checklist: what one service page needs",
     dek: "Most contractor pages fail on the same five points. None of them needs a bigger budget to fix.",
     datePublished: "2026-12-23",
@@ -2150,8 +2150,8 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "How many service pages does a contractor need?",
-        a: "Start with one page for each service you sell often, plus a contact page. Four to six is a good start for most trades. Add pages when you have real work and real questions to answer, not to reach a number.",
+        q: "What should a contractor service page SEO checklist cover?",
+        a: "One page per service, the words customers use in the title and heading, real photos and proof, a working form and links to related pages. Four to six service pages is a good start for most trades.",
       },
       {
         q: "Should the city name be in every heading?",
@@ -7323,7 +7323,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "Painting Business Google Business Profile",
     description:
-      "A Google Business Profile setup for painting contractors: category, services, service area, photos, reviews and the settings that decide who sees the listing.",
+      "Painting business Google Business Profile setup: category, services, service area, photos, reviews and the settings that decide who sees the listing.",
     h1: "Google Business Profile for painting contractors",
     dek: "The map decides most painting calls. The profile decides the map.",
     takeaways: [
@@ -7409,7 +7409,7 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "What category should a painting contractor use?",
+        q: "What Google Business Profile category should a painting business use?",
         a: "Painter as the main category for most contractors. Add a second category only for work you really sell, like cabinet refinishing. Extra categories bring calls you must refuse.",
       },
       {
@@ -8258,7 +8258,7 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "What is the best Google category for a cleaning business?",
+        q: "What is the best Google Business Profile category for house cleaning?",
         a: "House cleaning for most home cleaning companies. Add office cleaning or carpet cleaning only if you really sell that work, because each category brings calls you must answer.",
       },
       {
@@ -8392,7 +8392,7 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "What should a cleaning website include?",
+        q: "What should a cleaning business website checklist include?",
         a: "The area, a starting price, the plan options, a short trust paragraph about who comes, a team photo, three reviews and a five-field booking form.",
       },
       {
@@ -8525,7 +8525,7 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "How do I get my first commercial cleaning contract?",
+        q: "How do I get commercial cleaning contracts as a small company?",
         a: "Start with small offices near your route. Send one page with your services, insurance and one reference, and ask for a walk-through. Then bid the scope you saw, not a guess.",
       },
       {
@@ -9141,7 +9141,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "Landscaping Off-Season Marketing",
     description:
-      "How landscaping companies sell in the off-season: leaf and aeration work, snow, next year's design builds and one message to the plan customers.",
+      "Landscaping off-season marketing: sell leaf and aeration work, snow, next year's design builds and one message to the plan customers.",
     h1: "Landscaping marketing in the off-season",
     dek: "The work stops for the mower. It does not stop for the company.",
     takeaways: [
@@ -9217,7 +9217,7 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "What do landscapers do in the off-season?",
+        q: "How do I plan landscaping off-season marketing?",
         a: "Sell leaf removal, aeration and bed clean-up in autumn, book spring design and install jobs in January, and add one winter service like snow or holiday lighting if the market allows.",
       },
       {
@@ -9777,7 +9777,7 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "What should a flooring website include?",
+        q: "What should a flooring contractor website include?",
         a: "Finished-room photos, one page per material, a price range per square foot, removal and prep costs, a sample request form and a short note about who installs.",
       },
       {

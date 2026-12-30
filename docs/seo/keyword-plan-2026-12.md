@@ -212,6 +212,29 @@ searches that a remote blog cannot win.
 3. No URL, H1 or offer changed. Titles stay 46 characters or fewer and descriptions
    160 or fewer.
 
+### Second ranking check and fixes, later on 30 Dec 2026
+
+After the deploy, keyword-only checks on pages 1 to 3 showed seven posts in the
+results: design checklist (#4), website speed (#9), painting slow season (#9),
+handyman marketing ideas (#12), handyman one person (#13), pest SEO checklist
+(#18) and handyman website (#22, page 3).
+
+What the ranked posts have in common, and the posts that do not rank often lack:
+
+1. Target words in the title tag, the H1, the description and one FAQ question.
+2. A query that small agencies or forums hold. Queries held by Google's own help
+   pages, marketplaces or YouTube (GBP phrases, missed-call text-back, flooring
+   contractor website, commercial cleaning contracts) will not move soon.
+3. Enough depth: the ranked posts average 1,300 words and 8 sections. The short
+   cleaning, flooring, landscaping and painting posts are 800 to 930 words.
+4. Internal links (fixed above) and a site older than a few weeks with backlinks
+   (not fixed: needs time and outreach).
+
+Fixes made later on 30 Dec 2026 (not deployed yet) for the 7 retitled posts not
+yet in the top 30: description rewritten to start with the target phrase, and one
+FAQ question rewritten to carry the target words. Titles stay 46 characters or
+fewer and descriptions 160 or fewer. H1s unchanged.
+
 ## Next posts, in order
 
 1. **Termite season marketing** and **pest control spring pests** and **termite season marketing** — seasonal,
