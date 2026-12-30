@@ -5080,7 +5080,7 @@ export const articles: Article[] = [
     h1: "Pest control SEO checklist: what moves the map and the calls",
     dek: "Pest control SEO is not a list of tricks. It is a profile, a set of pest pages and a review habit, done in the right order.",
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 8,
     takeaways: [
       "Most pest searches are answered with the map pack. The profile is the first thing to fix and the cheapest.",
@@ -5204,6 +5204,10 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        q: "How do I use this pest control SEO checklist?",
+        a: "Score the ten lines and fix the misses in order: the profile first, then the pest pages, then the town pages. Do one item a week so each change is live before you start the next.",
+      },
+      {
         q: "How long does pest control SEO take to work?",
         a: "Profile fixes, especially reviews and photos, can move the map in a few weeks. A new pest page usually takes two to four months to earn steady visits. Big metro terms take longer, and no honest company can name a date.",
       },
@@ -5214,10 +5218,6 @@ export const articles: Article[] = [
       {
         q: "Is a Google Business Profile enough on its own?",
         a: "It wins most of the urgent calls, but it is a rented asset: a suspension or a competitor edit can take it away. The site pages are yours. Run both, and make sure the name, phone and service area match on each.",
-      },
-      {
-        q: "Should pest control companies pay for Local Services Ads?",
-        a: "It can be a fast way to get calls, because you pay per lead and the badge needs a licence and insurance check. But it is ad spend, and the cost per booked job is set by your market, not by you. Fix the free map and pages first, then test ads with a small budget.",
       },
       {
         q: "How many town pages should a pest control site have?",
@@ -6357,7 +6357,7 @@ export const articles: Article[] = [
       "The same house has more work in it. Ask for it on the invoice, not in a newsletter.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 7,
     sections: [
       {
@@ -6423,6 +6423,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "reviews",
+        h2: "Reviews that name the job and the town",
+        paras: [
+          "A review that says \"fixed the drywall in our hallway in two hours\" does two jobs. It tells the next homeowner what you do, and it puts the job name and the town into the words Google reads on your profile.",
+          "Ask by text before you leave the driveway, with a link straight to the review form. Say one sentence about what you would like mentioned: the job and the town. Do not write the review for them and do not offer a discount for it. Google removes reviews that are bought or written by the owner.",
+          "Reply to every review, the short ones as well. A two-line reply that thanks the customer and names the job adds another mention of the work in plain words. A calm reply to a one-star review does more for the next reader than twenty perfect ratings with no answer.",
+        ],
+      },
+      {
+        id: "season",
+        h2: "Sell the season before it starts",
+        paras: [
+          "Handyman work follows the house, and the house follows the calendar. Late autumn is the best time for gutters, door adjustments, weather stripping and storm windows. Early spring is gates, decks, screens and exterior prep. June is the time everyone asks for a shelf, a fence board and a screen door.",
+          "Write one short list on your site two or three weeks before each of those periods: what you do, what it costs and how to book. Then send the same list to your past customers. A homeowner who just felt the first cold morning is ready to book the jobs she put off in summer.",
+          "Keep the list to five jobs. A short list reads like a plan. A long list reads like a brochure.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What to skip",
         paras: [
@@ -6459,12 +6477,12 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
-        q: "How do handymen get more customers?",
-        a: "Name the jobs you want, give each one a page with real photos and a price note, keep the map profile complete, ask for a review the same day and follow up with the customers you already served.",
+        q: "What are the best handyman marketing ideas for a small town?",
+        a: "Own five jobs with one page each, put real photos of local work on the profile, ask for a review on the day of the visit and message past customers twice a year. In a small town, referrals and repeat work do more than ads.",
       },
       {
-        q: "Should a handyman show prices?",
-        a: "Show the hourly rate or the minimum visit at least. The most common reason a homeowner skips a handyman is the fear that a small job brings a large bill. One line about the minimum removes that fear.",
+        q: "How do handymen get more customers?",
+        a: "Name the jobs you want, give each one a page with real photos and a price note, keep the map profile complete, ask for a review the same day and follow up with the customers you already served.",
       },
       {
         q: "Is it better to be general or to specialize?",
@@ -6678,7 +6696,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "What Should a Handyman Website Include?",
     description:
-      "A handyman website checklist: the pages, photos, price note, booking form and phone number that turn a visit into a call, and the parts to leave out.",
+      "What should a handyman website include? The pages, photos, price note, booking form and phone number that turn a visit into a call, and what to leave out.",
     h1: "What a handyman website must have to get calls",
     dek: "Ten parts, in the order they earn their place. Leave one out and the visitor leaves too.",
     takeaways: [
@@ -6688,7 +6706,7 @@ export const articles: Article[] = [
       "Leave out sliders, stock photos, badges you did not earn and long paragraphs about you.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -6752,6 +6770,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "photos",
+        h2: "Photos and captions that win the job",
+        paras: [
+          "A handyman site lives or dies on its photos. Shoot three on every job: the problem, the finished work and one close-up that shows the detail. Take the after photo from the same spot as the before photo so the change is easy to see.",
+          "Write a caption under each photo with the job and the town: \"Drywall patch on a garage ceiling, two hours, two towns over from here.\" The caption tells a visitor that you have done this before, and it tells Google what the page is about in words a person actually writes.",
+          "Ask before you post. Keep faces, family photos and house numbers out of the frame. Clean the tools and the drop cloth out of the shot. A tidy photo of a small job sells better than a wide photo of a messy room.",
+        ],
+      },
+      {
+        id: "words",
+        h2: "The words on the page",
+        paras: [
+          "Write headings the way a homeowner speaks: \"Door will not close straight\", not \"Carpentry services\". Under each heading, answer three things in a few lines: what the job includes, how long it takes and what it costs.",
+          "Keep paragraphs short. Most visitors read on a phone with one thumb, so two or three sentences per paragraph is enough. Put the price or the minimum visit in bold so it is the first thing a scanner sees.",
+          "Name your towns in the first screen. A homeowner who reads \"serving these five towns and the roads between them\" knows in two seconds whether to keep reading.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What to leave out",
         paras: [
@@ -6789,6 +6825,10 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        q: "What should a handyman website include to show up on Google?",
+        a: "One page per job you want, each with a clear heading, real photos, a price note and the towns you serve. Add a complete Google Business Profile with the same phone number. Nobody can promise a position, but these are the parts Google needs to match the page to a search.",
+      },
+      {
         q: "How many pages does a handyman website need?",
         a: "Six to start: home, three job pages, reviews and a contact page. Add one page per new job you want. A small site with the right pages beats a large site with one Services page.",
       },
@@ -6803,10 +6843,6 @@ export const articles: Article[] = [
       {
         q: "Do I need a separate page for each town?",
         a: "No. One service area page that lists your towns is enough. Add a page for a town only when you have done several real jobs there and can write something specific.",
-      },
-      {
-        q: "How fast should a handyman site load?",
-        a: "Google's guidance is to keep the main content loading in about 2.5 seconds. Most slow sites are slow because of large photos, so compress them first.",
       },
     ],
     sources: [
@@ -6846,7 +6882,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "Handyman Marketing Plan for One Person",
     description:
-      "A marketing plan for a one-person handyman business: two hours a week, in the order that pays, without ads or shared leads.",
+      "A handyman marketing plan for one person: two hours a week, in the order that pays, without ads or shared leads. Price, profile, pages and repeat work.",
     h1: "Handyman marketing for a one-person business",
     dek: "You have no office, no staff and two hours a week. Spend them where the calls are.",
     takeaways: [
@@ -6856,7 +6892,7 @@ export const articles: Article[] = [
       "Do not buy leads until the free parts are done.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -6910,6 +6946,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "pricing",
+        h2: "Price so you do not work for free",
+        paras: [
+          "A one-person business loses money in small ways: the half-hour drive for a twenty-minute job, the second trip for a part, the quote given on the phone that turns into an hour of free advice. A simple price list stops most of that.",
+          "Set an hourly rate, a minimum visit and a trip fee outside your main towns. Then give a flat range for the five jobs you want most. Write it down once and put it on the site and in your phone notes, so every caller hears the same number.",
+          "Raise the rate when the calendar is full two weeks out. A solo handyman who is booked solid and still charging last year's rate is leaving money on the table and working harder for it.",
+        ],
+      },
+      {
+        id: "one-page",
+        h2: "The one-page plan",
+        paras: [
+          "Write the plan on one page and tape it inside the van door. Top of the page: the five jobs you want and the towns you serve. Below that: the weekly two-hour routine, the review request and the text back you use for missed calls.",
+          "Then add one line for the month: the job page you will add, the property manager you will call, or the past-customer message you will send. One line a month is twelve improvements a year, which is more than most companies with a marketing budget make.",
+          "Review the page on the first Monday of each month. Cross out what you did, keep what worked and change one thing. A plan that fits on one page gets used. A plan in a binder does not.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What not to spend on yet",
         paras: [
@@ -6946,6 +7000,10 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        q: "What should a handyman marketing plan for one person include?",
+        a: "A complete Google Business Profile, three to five job pages with photos and prices, a review request after every visit, a text back for missed calls, and two messages a year to past customers. Run it in two hours a week before you spend money on ads.",
+      },
+      {
         q: "How much should a one-person handyman spend on marketing?",
         a: "Start near zero. A complete profile, five job pages, a review habit and a text back cost time, not money. Add a monthly service only when those parts are done and the phone is answered.",
       },
@@ -6956,10 +7014,6 @@ export const articles: Article[] = [
       {
         q: "Should I hire someone before I spend on ads?",
         a: "Answer the phone first. A text back costs less than a helper and stops the leaks you already have. Hire when the calendar is full for a month, not when it is empty.",
-      },
-      {
-        q: "Are shared leads ever worth it for a handyman?",
-        a: "Rarely for small jobs. You pay for the same lead as several others and quote against them. Keep shared leads for larger jobs with a real chance of a good margin.",
       },
       {
         q: "How do I compete with bigger handyman companies?",
@@ -7165,7 +7219,7 @@ export const articles: Article[] = [
       "Most painting estimates die from silence, not price. Follow up on a set schedule.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 7,
     sections: [
       {
@@ -7232,6 +7286,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "reviews",
+        h2: "Reviews that name the room and the town",
+        paras: [
+          "Painting reviews all sound the same: great job, very professional, would recommend. A review that says \"repainted our kitchen cabinets and the trim in two days\" tells the next homeowner what you can do, and it puts the job words into your profile.",
+          "Ask on the last day, before the crew packs up, with a text link to the review form. You can suggest what to mention: the rooms, the colour change and the town. Never write the words for them and never pay for a review.",
+          "Reply to every review with the job named: thank you for trusting us with the exterior of that ranch house in your town. Short, calm and specific replies read like a company that pays attention.",
+        ],
+      },
+      {
+        id: "whole-house",
+        h2: "Find the whole-house callers",
+        paras: [
+          "The homeowner who calls for one accent wall rarely becomes a whole-house job. The whole-house caller usually comes from three places: a realtor, a property manager or a neighbour who just had the exterior painted.",
+          "Realtors and property managers need a painter who shows up on the date and sends photos when the unit is done. Send five of them one short email with two before and after photos and a price range, and ask for one small job to prove the speed.",
+          "For neighbours, leave one simple door hanger on the four houses beside every exterior job you finish. The hanger should show the before and after photo, the street name and your number. One exterior job can become two more on the same street that season.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What to skip",
         paras: [
@@ -7268,6 +7340,10 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        q: "What are the best painting contractor marketing ideas for a small crew?",
+        a: "Before and after photos in the same light, a real price range per room, reviews that name the job and the town, and a three-step follow-up on every estimate. Then ask the neighbours and property managers around each finished job.",
+      },
+      {
         q: "How do painting contractors get more jobs?",
         a: "Show before and after photos of your own work, publish a real price range, gather reviews on the day the last coat goes on, and follow up on every estimate three times. Most jobs are lost to silence, not price.",
       },
@@ -7282,10 +7358,6 @@ export const articles: Article[] = [
       {
         q: "How do I get work in winter?",
         a: "Sell interior work: one room before the holidays, basements in February, trim and doors. Add one or two property managers who need turnover painting every month.",
-      },
-      {
-        q: "Are paid painting leads worth it?",
-        a: "Usually not for single rooms. A shared lead is sold to several painters and you quote against them. Own the search, the photos and the follow-up instead.",
       },
     ],
     sources: [
@@ -7620,7 +7692,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "Painting Estimate Follow-Up",
     description:
-      "A simple follow-up plan for painting estimates: what to send, when to send it and what to say, so a good quote does not die in silence.",
+      "Painting estimate follow-up: what to send, when to send it and what to say, so a good quote does not die in silence.",
     h1: "Painting estimate follow-up: what to send and when",
     dek: "You gave a fair price. Then you waited, and the job went to the painter who did not.",
     takeaways: [
@@ -7630,7 +7702,7 @@ export const articles: Article[] = [
       "Stop after three. A fourth message costs you the referral.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -7674,6 +7746,36 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "quiet",
+        h2: "When the customer goes quiet",
+        paras: [
+          "Silence after an estimate usually means one of four things: they are waiting on a partner, they are comparing three prices, the price is higher than they expected, or life got busy. Your follow-up is how you find out which one.",
+          "Do not guess. Ask a question that is easy to answer by text: is the colour picked, is the date the problem, or is the price the problem? Most people answer one of the three, and the answer tells you exactly what to offer next.",
+          "If the date is the problem, give two options and hold one for a week. If the colour is the problem, offer to bring a sample board on a second visit. If the price is the problem, offer a smaller scope, not a discount.",
+        ],
+      },
+      {
+        id: "scope",
+        h2: "The written scope that wins the job",
+        paras: [
+          "A one-line quote invites a one-line comparison. A written scope shows the homeowner what they are paying for and why the cheaper bid is not the same job.",
+          "Use the same five sections on every estimate: the rooms or walls, the prep and repairs, the paint and number of coats, the start date and the price with what is not included. One page, plain words, sent the same evening.",
+          "The prep line is your best sales line. Washing, sanding, caulking, patching and masking are the difference between a paint job that lasts and one that peels in two years. Write them down so the homeowner can compare them with the next bid.",
+        ],
+      },
+      {
+        id: "sample",
+        h2: "Three follow-up messages you can copy",
+        paras: [
+          "Keep the messages short and write them the way you talk. Change the job details and send them from your own phone:",
+        ],
+        bullets: [
+          "Day two: \"Hi, it is the painter from yesterday. I attached a photo of a similar room we finished last month so you can see the trim edge. Is the colour picked yet, or would a sample board help?\"",
+          "Day seven: \"Hello again. I am setting the schedule for the first two weeks of next month and have a Tuesday and a Thursday open. Would either work for your exterior, or is another week better?\"",
+          "Day twenty-one: \"I will close your file for now so I am not a nuisance. If you decide to go ahead this season, reply to this message and I will hold a date for you. Thanks for having me out.\"",
+        ],
+      },
+      {
         id: "skip",
         h2: "What not to do",
         paras: [
@@ -7700,6 +7802,10 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        q: "How long should painting estimate follow-up take?",
+        a: "Send the estimate the same evening, then follow up on day two, day seven and day twenty-one. Each message should add something useful and ask one easy question. Stop after the third message.",
+      },
+      {
         q: "How soon should I send a painting estimate?",
         a: "The same evening. The visit is still fresh, and a fast written scope makes you look organised. Include the prep, the paint, the coats, the price and a range of start dates.",
       },
@@ -7714,10 +7820,6 @@ export const articles: Article[] = [
       {
         q: "Should I lower my price if they say it is too high?",
         a: "Not by a flat discount. Offer a smaller scope instead: one room now, trim later. A discount tells the customer your first number was not real.",
-      },
-      {
-        q: "Is a phone call better than a text?",
-        a: "A text is easier to answer and gets read. Use a call for the first follow-up if the customer prefers to talk, and keep the rest short and written.",
       },
     ],
     sources: [
@@ -7767,7 +7869,7 @@ export const articles: Article[] = [
       "Do not discount. Sell the jobs that only happen indoors.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -7807,6 +7909,38 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "calendar",
+        h2: "The winter offer calendar",
+        paras: [
+          "Map the indoor work to the calendar so the site and the posts always show the right job:",
+        ],
+        bullets: [
+          "October: exterior work wraps up, so collect before and after photos of the summer's best jobs and ask for reviews while the work is fresh.",
+          "November: one room before the holidays, plus gift cards at a fixed price for a room repaint.",
+          "January: interior painting for the new year, and property managers with January turnovers.",
+          "February: basements, garages, trim, doors and cabinet painting, which all happen indoors.",
+          "March: exterior quotes for spring, collected now so the calendar fills before April.",
+        ],
+      },
+      {
+        id: "spring",
+        h2: "Book spring exterior work in February",
+        paras: [
+          "The best exterior job is the one booked before the first warm Saturday. In February, reach out to the homeowners whose exteriors you painted three or four years ago, and to the ones who asked for a quote last spring and did not book.",
+          "Offer an early booking date and a firm start week. Do not offer a discount. The promise of the first slot is worth more to a homeowner who wants the deck painted before a family party than ten percent off in May.",
+          "Collect the exterior quotes in February and March, and the crew starts the season with a full calendar instead of waiting for the phone to ring in April.",
+        ],
+      },
+      {
+        id: "posts",
+        h2: "What to post in the quiet months",
+        paras: [
+          "A profile with no new photos since September looks closed. Post one indoor job a week from December to March: a finished bedroom, a cabinet before and after, a stair rail with fresh paint on the trim. One photo and two sentences about the job and the town is enough.",
+          "On the site, publish one short page or post a week that answers a winter question: how long interior paint needs to dry in cold weather, which finish works in a bathroom, how to paint cabinets without emptying the kitchen for a week. These are the questions homeowners type before they call a painter.",
+          "Link each post to the interior page and to the estimate follow-up. A reader who arrives in January and reads two useful pages is far more likely to ask for a quote than one who sees a discount banner.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What not to do",
         paras: [
@@ -7833,6 +7967,10 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        q: "What is the best painting marketing in the slow season?",
+        a: "Switch the site, profile and messages to indoor work. Contact property managers for turnover painting, send past customers one message with a real date, and book exterior work for spring in February.",
+      },
+      {
         q: "How do painters get work in the winter?",
         a: "Sell interior work, reach property managers for turnover painting, and send one message to past customers with a real January date. Keep the profile and the site showing the indoor offer.",
       },
@@ -7843,10 +7981,6 @@ export const articles: Article[] = [
       {
         q: "Where do I find property managers to paint for?",
         a: "Start with the ones near you, the small offices and the landlords with a few units. Send one short message with a photo, a price and your number, and ask for one small turnover job.",
-      },
-      {
-        q: "Is a gift card a good idea for a painter?",
-        a: "Yes in December, if the scope is fixed and the price is clear. A gift card for one room repaint at a set price is a simple product, and it brings a booked job in January.",
       },
       {
         q: "How early should I plan for the slow season?",
@@ -7879,6 +8013,7 @@ export const articles: Article[] = [
       "painting-contractor-marketing-ideas",
       "painting-estimate-follow-up",
       "how-to-get-more-painting-customers",
+      "landscaping-slow-season-marketing",
     ],
   },
   {

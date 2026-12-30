@@ -289,6 +289,90 @@ Remaining candidates from the 30 Dec check, not written yet:
 **deck builder marketing ideas**, **landscaping website checklist**, **lawn care
 website checklist**, **contractor marketing budget**.
 
+## Ranking check and fixes, 30 Dec 2026 (after fence deploy)
+
+Keyword-only searches, no brand name. Startpage (Google results) blocked nothing this
+time. Google's own page still blocks this server, so AI Overviews could not be
+checked.
+
+Pages 1 and 2 were checked for every non-city post's target query.
+
+### In the results
+
+| Post | Target query | Position |
+| --- | --- | --- |
+| /blog/flooring-estimate-follow-up | flooring estimate follow up | #8, page 1 |
+| /blog/painting-slow-season-marketing | painting marketing slow season | #9, page 1 |
+| /blog/contractor-website-design-checklist | contractor website design checklist | #9, page 1 |
+| /blog/painting-estimate-follow-up | painting estimate follow up | #12, page 2 |
+| /blog/painting-contractor-marketing-ideas | painting contractor marketing ideas | #13, page 2 |
+| /blog/pest-control-seo-checklist | pest control seo checklist | #18, page 2 |
+| /blog/handyman-marketing-ideas | handyman marketing ideas | #20, page 2 |
+| /blog/handyman-website-checklist | what should a handyman website include | #21, page 2 |
+
+`contractor website speed` was #2 in the earlier check on the same day and was not
+on pages 1 or 2 in this check. Results move; check again before changing that post.
+
+### Not on pages 1 or 2 (35 posts)
+
+All other trade-level and general posts, including the new fence post (live since
+the morning, likely not indexed yet). The 30 city posts were not checked.
+
+### Why the ranked posts rank
+
+1. The query is held by small sites and forums, not by Google help pages, big
+   brands or marketplaces. `flooring estimate follow up` page 1 is two Facebook
+   and forum posts, two small estimator blogs and a magazine blog.
+2. The phrase, or a close form of it, is in the H1 and the title. The two page-2
+   painting posts carry "painting" and the job word in both.
+3. The page answers the exact question in its first section, before any pitch,
+   and ends with the offer and one CTA.
+
+### Root causes on the posts that do not rank
+
+1. **Thin copy.** The two painting posts that rank have less copy than older
+   posts, but the queries are weak. Where the query is medium (trade "marketing
+   ideas" phrases), pages with 400 to 900 words do not compete. The 25 posts for
+   handyman, painting, cleaning, landscaping and flooring were written short.
+2. **Target words missing from the title, description, H1 or an FAQ.** Several
+   one-person, website and slow-season posts lacked the phrase in the meta
+   fields, so the search result did not show the words the owner typed.
+3. **SERP holders we cannot beat soon.** Google help pages and the GBP product
+   page hold the Google Business Profile queries. YouTube, Reddit, TaskRabbit,
+   Angi and lead sellers hold referrals, flooring customers, kitchen remodel
+   leads and missed-call text-back. Editing will not move those yet.
+4. **New domain, no backlinks.** No post is older than a week of live traffic,
+   and the site has no links from other sites. Time and outreach move these.
+5. **Low internal links.** Two trade posts had one inbound link each; fixed
+   where a natural link existed.
+
+### Fixes made on 30 Dec 2026 (not deployed yet)
+
+Expanded seven near-ranking posts so they match the depth of the pages that rank.
+New sections keep the same shape: practical sections, then what to skip, then
+fix-it order, then the offer and one CTA. H1s, URLs and the offer did not change.
+
+| Post | Before (words, sections) | After (words, sections) | Also changed |
+| --- | --- | --- | --- |
+| /blog/painting-slow-season-marketing | 690, 6 | 1,060, 9 | added 4th related link; winter calendar; spring booking section; FAQ with phrase |
+| /blog/painting-estimate-follow-up | 700, 6 | 1,106, 9 | description starts with phrase; FAQ with phrase; sample follow-up messages; written scope; quiet customer |
+| /blog/painting-contractor-marketing-ideas | 990, 9 | 1,273, 11 | reviews section, whole-house callers section, FAQ with phrase |
+| /blog/handyman-marketing-ideas | 1,100, 9 | 1,401, 11 | reviews section, seasonal list section, FAQ with phrase |
+| /blog/handyman-website-checklist | 975, 9 | 1,260, 11 | description starts with "What should a handyman website include?"; photos and words sections; FAQ with phrase |
+| /blog/handyman-marketing-for-one-person-business | 905, 8 | 1,191, 10 | description carries the phrase; pricing and one-page plan sections; FAQ with phrase |
+| /blog/pest-control-seo-checklist | 1,430, 10 | 1,409, 10 | FAQ with phrase (one low-value FAQ swapped out) |
+
+`dateModified` set to 2026-12-30 on those seven posts. All keep 5 FAQs, 3 sources,
+one offer and the CTA "Book a Free 15-Minute Call".
+
+### Not fixed yet
+
+- Cleaning, landscaping and flooring posts are still 400 to 750 words. Expand them
+  next, starting with the trade "marketing ideas" posts.
+- `hvac-marketing-ideas` and `electrician-marketing-ideas` still have one inbound
+  link each.
+- GBP, referrals, missed-call text-back and lead-generation queries stay parked.
+
 ## Next posts, in order
 
 1. **deck builder marketing ideas** — next candidate. Check for an AI Overview
