@@ -157,6 +157,61 @@ small company publishes. Landscaping and flooring follow.
   trade chip at `/home-service-business-marketing`. A dedicated page per trade
   is the next structural job if these posts get traction.
 
+## Ranking check, 30 Dec 2026
+
+Read on 30 Dec 2026 from the US Google results that Startpage shows (Google's own
+page blocked this server). Target query checked for each trade-level and general
+post; page 1 only, unless noted.
+
+| Post | Target query | Result |
+| --- | --- | --- |
+| /blog/contractor-website-design-checklist | contractor website design checklist | #8, page 1 |
+| /blog/contractor-website-speed-core-web-vitals | contractor website speed | #9, page 1 |
+| /blog/painting-slow-season-marketing | painting marketing slow season | #9, page 1 |
+| /blog/handyman-marketing-ideas | handyman marketing ideas | #12, page 2 |
+| /blog/pest-control-seo-checklist | pest control seo checklist | #18, page 2 |
+
+All other trade-level and general posts checked were not on page 1: missed-call
+text-back (4), kitchen remodel and dead-website (2), pest customers, garage door,
+pest and lawn care GBP, lawn care, pressure washing, HVAC, electrician, handyman
+(4 of 5), painting (4 of 5), cleaning (5), landscaping (5), flooring (5), and the
+general SEO posts (5). The 30 city posts were not checked; they target homeowner
+searches that a remote blog cannot win.
+
+### Why the five rank
+
+1. The title tag has the target words in the order the owner types them. All five
+   match or nearly match the query; the other trade posts often did not.
+2. The phrase is one small agencies or forums hold, not Google's own pages or a
+   vendor with a bigger site.
+3. Each has 2 to 7 internal links from other posts; 11 posts had none.
+
+### Root causes on the posts that do not rank
+
+1. Title did not match the query: for example "What a Handyman Website Must Have"
+   for `what should a handyman website include`, "Cleaning Website Checklist" for
+   `cleaning business website checklist`, "Google Business Profile for Cleaners"
+   for `house cleaning google business profile`, and "Contractor SEO Checklist for
+   a Service Page" for `contractor service page seo checklist`.
+2. No internal links into 11 posts, so Google and readers reached them only through
+   the blog index.
+3. Some queries are held by Google's own help pages, YouTube or Reddit (GBP
+   queries, missed-call text-back, handyman referrals). A new site will not win
+   those soon; leave them and expect little.
+4. The domain is about a week old with no backlinks. Time and links, not edits,
+   move the rest.
+
+### Fixes made on 30 Dec 2026 (not deployed yet)
+
+1. Retitled 9 posts so the title tag carries the target words: contractor service
+   page SEO checklist, handyman website, handyman one-person, cleaning website
+   checklist, flooring website checklist, house cleaning GBP, commercial cleaning
+   contracts, painting business GBP, landscaping off season. H1s were not changed.
+2. Added or swapped related links so every post now has at least one link from
+   another post, and none has zero (was 11 with zero).
+3. No URL, H1 or offer changed. Titles stay 46 characters or fewer and descriptions
+   160 or fewer.
+
 ## Next posts, in order
 
 1. **Termite season marketing** and **pest control spring pests** and **termite season marketing** — seasonal,

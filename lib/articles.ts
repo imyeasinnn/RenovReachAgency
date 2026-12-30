@@ -1535,7 +1535,7 @@ export const articles: Article[] = [
       { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
       { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
     ],
-    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-plumbing-hard-water-and-sewer"],
+    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-plumbing-hard-water-and-sewer", "corpus-christi-electrician-generator-installation"],
   },
   {
     slug: "corpus-christi-plumbing-hard-water-and-sewer",
@@ -1667,7 +1667,7 @@ export const articles: Article[] = [
       { label: "Corpus Christi contractor SEO", href: "/seo-for-contractors-corpus-christi" },
       { label: "Review request automation", href: "/services#google-review-automation" },
     ],
-    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-ac-humidity-and-hurricane-prep"],
+    related: ["corpus-christi-roofing-salt-air-wind", "corpus-christi-ac-humidity-and-hurricane-prep", "corpus-christi-remodeler-storm-resistant-upgrades"],
   },
   {
     slug: "enid-roofing-hail-wind-and-registration",
@@ -1940,7 +1940,7 @@ export const articles: Article[] = [
       { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
       { label: "Missed-call text-back", href: "/services#missed-call-text-back" },
     ],
-    related: ["enid-roofing-hail-wind-and-registration", "enid-plumbing-groundwater-lead-and-freezes"],
+    related: ["enid-roofing-hail-wind-and-registration", "enid-plumbing-groundwater-lead-and-freezes", "enid-electrician-small-business-website"],
   },
   {
     slug: "enid-plumbing-groundwater-lead-and-freezes",
@@ -2069,7 +2069,7 @@ export const articles: Article[] = [
       { label: "Enid contractor SEO", href: "/seo-for-contractors-enid" },
       { label: "Review request automation", href: "/services#google-review-automation" },
     ],
-    related: ["enid-roofing-hail-wind-and-registration", "enid-hvac-heat-freeze-and-permits"],
+    related: ["enid-roofing-hail-wind-and-registration", "enid-hvac-heat-freeze-and-permits", "enid-remodeler-referrals-online"],
   },
   {
     slug: "contractor-service-page-seo-checklist",
@@ -2078,7 +2078,7 @@ export const articles: Article[] = [
     marketHref: "/contractor-seo",
     trade: "SEO",
     tradeHref: "/contractor-seo",
-    title: "Contractor SEO Checklist for a Service Page",
+    title: "Contractor Service Page SEO Checklist",
     description:
       "The contractor SEO checklist: one job per page, the words customers type, real proof, a working form and crawlable links. Fix these before you buy ads.",
     h1: "The contractor SEO checklist: what one service page needs",
@@ -3285,7 +3285,7 @@ export const articles: Article[] = [
       { label: "El Paso contractor SEO", href: "/seo-for-contractors-el-paso" },
       { label: "Local SEO services", href: "/local-seo-services" },
     ],
-    related: ["el-paso-ac-and-swamp-cooler-pages", "el-paso-plumbing-slab-leaks"],
+    related: ["el-paso-ac-and-swamp-cooler-pages", "el-paso-plumbing-slab-leaks", "el-paso-remodeler-service-area-pages"],
   },
   {
     slug: "el-paso-remodeler-service-area-pages",
@@ -4048,7 +4048,7 @@ export const articles: Article[] = [
       { label: "Missed-call text automation", href: "/services#missed-call-text-back" },
       { label: "The $297 plan", href: "/pricing" },
     ],
-    related: ["what-a-missed-call-text-back-costs", "contractor-review-requests-without-fake-reviews"],
+    related: ["what-a-missed-call-text-back-costs", "missed-call-text-back-for-roofers"],
   },
   {
     slug: "missed-call-text-back-for-hvac",
@@ -4179,7 +4179,7 @@ export const articles: Article[] = [
       { label: "Missed-call text automation", href: "/services#missed-call-text-back" },
       { label: "The $297 plan", href: "/pricing" },
     ],
-    related: ["missed-call-text-back-for-plumbers", "missed-call-text-back-for-roofers"],
+    related: ["missed-call-text-back-for-plumbers", "missed-call-text-back-for-roofers", "hvac-marketing-ideas"],
   },
   {
     slug: "missed-call-text-back-for-roofers",
@@ -4664,7 +4664,7 @@ export const articles: Article[] = [
       { label: "Contractor SEO", href: "/contractor-seo" },
       { label: "The $297 plan", href: "/pricing" },
     ],
-    related: ["contractor-website-speed-core-web-vitals", "how-to-get-kitchen-remodel-leads", "contractor-website-design-checklist"],
+    related: ["contractor-website-speed-core-web-vitals", "how-to-get-kitchen-remodel-leads", "electrician-marketing-ideas"],
   },
   {
     slug: "contractor-website-design-checklist",
@@ -4856,7 +4856,7 @@ export const articles: Article[] = [
     related: [
       "contractor-website-not-getting-leads",
       "contractor-website-speed-core-web-vitals",
-      "contractor-service-area-pages-without-doorway-pages",
+      "how-to-get-kitchen-remodel-leads",
     ],
   },
   {
@@ -5249,7 +5249,7 @@ export const articles: Article[] = [
     related: [
       "how-to-get-more-pest-control-customers",
       "garage-door-repair-marketing-ideas",
-      "contractor-service-page-seo-checklist",
+      "pest-control-google-business-profile",
     ],
   },
   {
@@ -5799,7 +5799,7 @@ export const articles: Article[] = [
     related: [
       "pest-control-google-business-profile",
       "contractor-review-requests-without-fake-reviews",
-      "garage-door-repair-marketing-ideas",
+      "pressure-washing-marketing-ideas",
     ],
   },
   {
@@ -6674,7 +6674,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Handyman",
     tradeHref: "/home-service-business-marketing",
-    title: "What a Handyman Website Must Have",
+    title: "What Should a Handyman Website Include?",
     description:
       "A handyman website checklist: the pages, photos, price note, booking form and phone number that turn a visit into a call, and the parts to leave out.",
     h1: "What a handyman website must have to get calls",
@@ -6830,7 +6830,7 @@ export const articles: Article[] = [
       { label: "The $297 plan", href: "/pricing" },
     ],
     related: [
-      "contractor-website-design-checklist",
+      "handyman-marketing-for-one-person-business",
       "handyman-marketing-ideas",
       "handyman-google-business-profile",
     ],
@@ -6842,7 +6842,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Handyman",
     tradeHref: "/home-service-business-marketing",
-    title: "Handyman Marketing for One Person",
+    title: "Handyman Marketing Plan for One Person",
     description:
       "A marketing plan for a one-person handyman business: two hours a week, in the order that pays, without ads or shared leads.",
     h1: "Handyman marketing for a one-person business",
@@ -6989,7 +6989,7 @@ export const articles: Article[] = [
     related: [
       "handyman-marketing-ideas",
       "handyman-website-checklist",
-      "what-a-missed-call-text-back-costs",
+      "handyman-referrals-and-repeat-work",
     ],
   },
   {
@@ -7321,7 +7321,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Painting",
     tradeHref: "/home-service-business-marketing",
-    title: "Painting Google Business Profile Guide",
+    title: "Painting Business Google Business Profile",
     description:
       "A Google Business Profile setup for painting contractors: category, services, service area, photos, reviews and the settings that decide who sees the listing.",
     h1: "Google Business Profile for painting contractors",
@@ -8180,7 +8180,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Cleaning",
     tradeHref: "/home-service-business-marketing",
-    title: "Google Business Profile for Cleaners",
+    title: "House Cleaning Google Business Profile",
     description:
       "Set up a house cleaning Google Business Profile: category, service area, hours, photos, reviews and the settings that decide who finds the listing.",
     h1: "Google Business Profile for a house cleaning business",
@@ -8313,7 +8313,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Cleaning",
     tradeHref: "/home-service-business-marketing",
-    title: "Cleaning Website Checklist",
+    title: "Cleaning Business Website Checklist",
     description:
       "A cleaning business website checklist: pricing, plan options, area, trust proof, booking form and speed, in the order that wins the booking.",
     h1: "Cleaning business website: the checklist that wins bookings",
@@ -8447,7 +8447,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Cleaning",
     tradeHref: "/home-service-business-marketing",
-    title: "How to Win Commercial Cleaning Contracts",
+    title: "How to Get Commercial Cleaning Contracts",
     description:
       "How to get commercial cleaning contracts: who to call, the walk-through, the bid that wins and the routine that keeps an account for years.",
     h1: "How to get commercial cleaning contracts",
@@ -8862,7 +8862,7 @@ export const articles: Article[] = [
     ],
     related: [
       "landscaping-marketing-ideas",
-      "google-business-profile-for-contractors",
+      "landscaping-slow-season-marketing",
       "how-to-get-landscaping-clients",
     ],
   },
@@ -9139,7 +9139,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Landscaping",
     tradeHref: "/home-service-business-marketing",
-    title: "Landscaping Marketing in the Off-Season",
+    title: "Landscaping Off-Season Marketing",
     description:
       "How landscaping companies sell in the off-season: leaf and aeration work, snow, next year's design builds and one message to the plan customers.",
     h1: "Landscaping marketing in the off-season",
@@ -9421,7 +9421,7 @@ export const articles: Article[] = [
     ],
     related: [
       "flooring-google-business-profile",
-      "how-to-get-more-flooring-customers",
+      "flooring-contractor-website-checklist",
       "flooring-estimate-follow-up",
     ],
   },
@@ -9698,7 +9698,7 @@ export const articles: Article[] = [
     marketHref: "/home-service-business-marketing",
     trade: "Flooring",
     tradeHref: "/home-service-business-marketing",
-    title: "Flooring Website Checklist",
+    title: "Flooring Contractor Website Checklist",
     description:
       "A flooring contractor website checklist: room photos, material pages, price ranges, a sample form and the trust lines that win the estimate.",
     h1: "Flooring contractor website: the checklist",
