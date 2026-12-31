@@ -4719,8 +4719,8 @@ export const articles: Article[] = [
     h1: "Contractor website design checklist: the ten things that win the call",
     dek: "A homeowner decides in a few seconds. These ten pieces do the work, and a good design stays out of the way.",
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
-    readMinutes: 7,
+    dateModified: "2026-12-31",
+    readMinutes: 8,
     takeaways: [
       "A tap-to-call number in the header of every page beats any design choice.",
       "Write each service page the way you explain the job in a driveway: what it includes, how long it takes, what changes the price.",
@@ -4732,7 +4732,7 @@ export const articles: Article[] = [
         id: "start",
         h2: "Start with the phone, not the colours",
         paras: [
-          "A contractor site has one job: turn a search into a call or a quote request. Everything else is decoration. So before you look at templates, look at where a visitor can act. There should be three places on every page: the header, the end of each service section and the bottom of the page.",
+          "A contractor site has one job: turn a search into a call or a quote request. Everything else is decoration. So before you look at templates, look at where a visitor can act. There should be three places on every page: the header, the end of each service section and the bottom of the page. This contractor website design checklist starts there, with the call button, before it touches colour or layout.",
           "Most contractor sites we look at have one. The phone number sits in the footer, inside a picture, or on a contact page two clicks away. The site may look good, but it asks a homeowner who is standing in a leaking kitchen to go looking for the number.",
           "Fix that placement first. It costs nothing and it changes more than a redesign.",
         ],
@@ -4741,7 +4741,7 @@ export const articles: Article[] = [
         id: "ten-point",
         h2: "The ten-point checklist",
         paras: [
-          "Here is the short version. Check your own site against each line and count the misses.",
+          "Here is the short version of the contractor website design checklist. Check your own site against each line and count the misses.",
         ],
         bullets: [
           "A tap-to-call number in the header of every page, on desktop and on mobile.",
@@ -4839,6 +4839,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "before-ads",
+        h2: "Run this contractor website design checklist before you pay for ads",
+        paras: [
+          "A new site does not fix a quiet phone on its own. Run this contractor website design checklist on the pages you already have, then decide what to rebuild. Most owners find that two or three fixes carry most of the gain: a tap-to-call button at the top, a form that really delivers, and photos of their own jobs.",
+          "Start with one service page, not the home page. Open it on a phone, time how long it takes to show your phone number, and send a test enquiry from the form. If the number is hard to find or the form does not arrive, no amount of new design will help yet. The [contractor service page SEO checklist](/blog/contractor-service-page-seo-checklist) goes deeper on that page.",
+          "Then check the speed. A page that looks clean on office wifi can still fail on one bar of signal. The [contractor website speed guide](/blog/contractor-website-speed-core-web-vitals) shows what to remove first. Compress photos, drop the hero video and take out any plugin you do not use.",
+          "Last, line the site up with your Google Business Profile. Same business name, same phone number, same towns. If a homeowner calls the number on the map and reaches a different site, they hesitate. That match is part of the checklist too, and it costs nothing to fix.",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -4897,6 +4907,8 @@ export const articles: Article[] = [
       "contractor-website-not-getting-leads",
       "contractor-website-speed-core-web-vitals",
       "how-to-get-kitchen-remodel-leads",
+      "contractor-service-page-seo-checklist",
+      "google-business-profile-for-contractors",
     ],
   },
   {

@@ -694,3 +694,28 @@ links out; 0 body links in from other posts; 4 FAQs; `dateModified` 2026-12-23.
 After: 1,708 words, 9 sections, 5 FAQs, 3 sources, phrase 7 times (1 H2, 2 body
 blocks), 4 related links in, 1 body link in, 5 related links out. tsc and build pass.
 Position not checked after deploy yet.
+
+## Fix /blog/contractor-website-design-checklist, 31 Dec 2026
+
+This post was on page 1 before the fix round and dropped outside positions 1-40
+in the 31 Dec check.
+
+Leak found: the exact phrase "contractor website design checklist" was only in
+the title and description. It appeared 0 times in the body and 0 times in any H2.
+Depth and links were fine: 1,574 words, 11 sections, 5 FAQs, 5 related links in,
+2 body links in, 3 related links out. So the gap was not length.
+
+### Changes made (31 Dec 2026)
+
+- New section before the closing offer: "Run this contractor website design
+  checklist before you pay for ads" (4 paragraphs, phrase in the H2 and text,
+  links to contractor-service-page-seo-checklist and
+  contractor-website-speed-core-web-vitals).
+- Added the phrase to the opening section and to the ten-point list intro.
+- Related links out: 3 to 5 (added contractor-service-page-seo-checklist,
+  google-business-profile-for-contractors).
+- `dateModified` 2026-12-31. H1, title, description and 5 FAQs kept.
+
+After: 1,819 words, 12 sections, 5 FAQs, 3 sources, phrase 4 times in body
+(1 H2), 5 related links out, 1 offer, 1 CTA, no broken links. tsc and build pass.
+Position not checked after deploy yet.
