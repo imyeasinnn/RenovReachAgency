@@ -658,3 +658,39 @@ Related links out were 3 against 5 on slow-season.
 Result: 1,561 words, 12 sections, 5 FAQs, 3 safe sources, 5 related links out,
 4 in, title 35 chars, description 160 chars. Phrase now appears 4 times in the
 body. tsc and build pass. Position not checked after deploy yet.
+
+## Fix /blog/contractor-service-page-seo-checklist, 31 Dec 2026
+
+Checked live on 31 Dec: `contractor service page seo checklist` not in positions 1-40.
+The keyword plan has no earlier check where this post ranked for the phrase. It was
+retitled on 30 Dec ("Contractor SEO Checklist for a Service Page" to "Contractor
+Service Page SEO Checklist") but `dateModified` was left at 2026-12-23.
+
+Live general-post check on 31 Dec (Startpage / Google results, keyword only):
+
+| Keyword | Position |
+| --- | --- |
+| contractor website speed | #8, page 1 |
+| contractor service page seo checklist | not in 1-40 |
+| google business profile for contractors | not in 1-40 |
+| pest control seo checklist | #19, page 2 |
+
+Leaks found on the post: the exact phrase was only in the title, the description
+and one FAQ (0 times in the body, 0 H2 headings); 6 sections, 1,068 words; 2 related
+links out; 0 body links in from other posts; 4 FAQs; `dateModified` 2026-12-23.
+
+### Changes made (31 Dec 2026)
+
+- 3 new sections before the closing offer: "Run this contractor service page SEO
+  checklist on one page" (the phrase in the H2 and twice in the text),
+  "Write the service page copy in one hour", "Service page SEO mistakes that lose
+  calls". The phrase also added to the opening section.
+- 5th FAQ: "How long does a contractor service page SEO checklist take to work?"
+- Related links out: 2 to 5 (added contractor-website-speed-core-web-vitals,
+  contractor-website-design-checklist, contractor-website-not-getting-leads).
+- Body link in from /blog/contractor-website-speed-core-web-vitals (#8 page 1).
+- `dateModified` 2026-12-31. H1, title and description kept.
+
+After: 1,708 words, 9 sections, 5 FAQs, 3 sources, phrase 7 times (1 H2, 2 body
+blocks), 4 related links in, 1 body link in, 5 related links out. tsc and build pass.
+Position not checked after deploy yet.

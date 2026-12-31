@@ -2084,7 +2084,7 @@ export const articles: Article[] = [
     h1: "The contractor SEO checklist: what one service page needs",
     dek: "Most contractor pages fail on the same five points. None of them needs a bigger budget to fix.",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     takeaways: [
       "Give each service its own page. A page called Services cannot match the phrase a homeowner typed at 9pm.",
@@ -2099,7 +2099,7 @@ export const articles: Article[] = [
         paras: [
           "A homeowner does not search for a company. They search for a problem: a furnace that blows cold air, a roof that leaked in the night, a water heater that will not light. A page titled \"Services\" answers none of those, because it is about you, not about the problem.",
           "Give each service its own page, and give the page the words the customer uses. \"Furnace repair\" is a page. \"Heating\" is a heading inside it. If you work in more than one city, the city belongs in the heading too, but the page still has to be about the work.",
-          "This is the first item on the checklist because it is the one most contractor sites get wrong, and the one that takes the longest to fix later.",
+          "This is the first item on the checklist because it is the one most contractor sites get wrong, and the one that takes the longest to fix later. A contractor service page SEO checklist always starts here, before titles, links or markup.",
         ],
       },
       {
@@ -2139,6 +2139,36 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "run-the-checklist",
+        h2: "Run this contractor service page SEO checklist on one page",
+        paras: [
+          "Pick the service page that gets the most calls and score it against this contractor service page SEO checklist. Do this on a phone, because that is where most callers will read it. Give the page one point for each line it passes.",
+          "The page is about one service and one town, and the title says it in the words a customer types. The main heading names the same service. The first screen shows the phone number, the town and what the visit includes. Real photos of the work sit above the first form. The licence and insurance are easy to find. One short form asks for a name, a number and the problem. The page links to two related pages with real words, not \"click here\".",
+          "Most pages score four or five out of eight on the first read. The missed points are usually the same: no town in the heading, stock photos instead of job photos, and a phone number that scrolls out of view.",
+          "Fix the lowest two lines first, then wait two weeks before you change anything else. A page needs one clear version for Google to read. If the page is slow as well as thin, fix the speed first: the [contractor website speed](/blog/contractor-website-speed-core-web-vitals) guide covers the three numbers and how to check them.",
+        ],
+      },
+      {
+        id: "write-in-one-hour",
+        h2: "Write the service page copy in one hour",
+        paras: [
+          "Open a blank page and answer six questions in order. What is the job? Which town? What does the price include? What happens on the visit? Who did this work and where are the photos? How do I book? Each answer is one short block of text.",
+          "Do not copy the same text onto five service pages and swap the service name. Google's guidance asks for helpful, original content, and a caller can tell. A furnace repair page should talk about a furnace that blows cold air. A water heater page should talk about a tank that leaks or gives no hot water.",
+          "Read the page out loud. Every sentence should sound like something you would say on the phone. Delete words like \"solutions\" and \"state-of-the-art\". They fill space and say nothing.",
+          "Then add two links: one to [the design checklist](/blog/contractor-website-design-checklist) if the page needs a rebuild, and one to the next service a caller usually needs.",
+        ],
+      },
+      {
+        id: "mistakes",
+        h2: "Service page SEO mistakes that lose calls",
+        paras: [
+          "A thin page loses to a fuller one. If a service page has one paragraph and a phone number, it gives Google little to match and the caller little to trust. Aim to answer the questions a caller asks on the phone, in the order they ask them.",
+          "Hiding the phone number loses more calls than any ranking factor. If a visitor has to scroll to the footer or open a menu to find it, some of them leave. Put the number in the header and keep a tap-to-call button on the screen.",
+          "The same goes for a form that only asks for an email address. Most homeowners will not wait for a reply when they can call the next company. Ask for a phone number and the problem.",
+          "Finally, check the page on a phone after every change. If a new section pushed the form below three screens, shorten the text. The [contractor website leads guide](/blog/contractor-website-not-getting-leads) lists the other common leaks, and the [Google Business Profile guide](/blog/google-business-profile-for-contractors) covers the profile side.",
+        ],
+      },
+      {
         id: "order",
         h2: "Fix these five things first",
         paras: [
@@ -2165,6 +2195,10 @@ export const articles: Article[] = [
         q: "Does Renov Reach work in my state?",
         a: "Yes. Renov Reach works remotely with contractors across the United States. We do not claim a local office in your market.",
       },
+      {
+        q: "How long does a contractor service page SEO checklist take to work?",
+        a: "Google needs days to weeks to crawl a changed page and test it again. Results move, and no one can promise a position. Watch the page in Search Console for impressions, and watch the call log for jobs from that service.",
+      },
     ],
     sources: [
       {
@@ -2188,7 +2222,13 @@ export const articles: Article[] = [
       { label: "Website design for contractors", href: "/website-design-for-contractors" },
       { label: "The $297 plan", href: "/pricing" },
     ],
-    related: ["contractor-service-area-pages-without-doorway-pages", "google-business-profile-for-contractors"],
+    related: [
+      "contractor-service-area-pages-without-doorway-pages",
+      "google-business-profile-for-contractors",
+      "contractor-website-speed-core-web-vitals",
+      "contractor-website-design-checklist",
+      "contractor-website-not-getting-leads",
+    ],
   },
   {
     slug: "google-business-profile-for-contractors",
@@ -2512,7 +2552,7 @@ export const articles: Article[] = [
         h2: "Never trade the phone for a score",
         paras: [
           "Speed is a means, not the goal. A page that loads in one second but hides the phone number has failed. A page that loads in three seconds with a tap-to-call button above it still gets the job.",
-          "Keep the phone number visible, keep the form short, and keep the booking tool. Then make it fast. In that order.",
+          "Keep the phone number visible, keep the form short, and keep the booking tool. Then make it fast. In that order. A fast page still needs the right words and real proof, and the [contractor service page SEO checklist](/blog/contractor-service-page-seo-checklist) shows what one service page needs.",
           "The [website design](/website-design-for-contractors) page covers the build and hosting that come with the plan. To look at your own site, [book a 15-minute call](/contact). $297 a month, $0 setup fee, month to month.",
         ],
       },
