@@ -162,9 +162,8 @@ export function SiteFooter() {
       <div className="border-t border-line/70">
         <div className="wrap flex flex-col gap-2 pb-6 pt-6 text-[0.78rem] text-muted sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {site.name}. All rights reserved.
+            © 2027 {site.name}. All rights reserved.
           </p>
-          <p>Remote service provider for businesses across the United States.</p>
         </div>
       </div>
     </footer>
