@@ -6545,7 +6545,7 @@ export const articles: Article[] = [
       "Photos and reviews are the two parts most handymen leave empty.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 7,
     sections: [
       {
@@ -6617,6 +6617,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "contact",
+        h2: "Messages, calls and the booking link",
+        paras: [
+          "Most handyman calls start on a phone, and many come while you are holding a drill. Turn on messages in the profile so a homeowner can text you without leaving the search page. Then answer in the same place, not from a new number the customer does not know.",
+          "Add the link to your booking form as the website link, and as the appointment link if you have one. A profile that says call for a quote and nothing else loses the homeowner who prefers to type.",
+          "Put your real service towns in the description in one sentence. A visitor reads the first two lines before deciding to tap, so name the jobs and the area there, not your life story.",
+        ],
+      },
+      {
+        id: "posts",
+        h2: "Posts and the weekly photo",
+        paras: [
+          "A post once a week keeps the profile active and gives Google fresh words to match. Use one photo of the week's job, two sentences about the work and the town, and a link to the matching job page.",
+          "Posts work best when they show the job, not an ad. A patched ceiling and a line saying what it took beats a graphic that says we are the best. Save the offers for the start of a season, when the homeowner is already thinking about the work.",
+          "Do not post the same photo five times. A short set of real jobs through the year shows a working business and gives the next customer a reason to call.",
+        ],
+      },
+      {
         id: "order",
         h2: "Do it in this order",
         paras: [
@@ -6655,8 +6673,8 @@ export const articles: Article[] = [
         a: "More than you think, and they must be real. Add a few every week: before, after and one detail. Forty real photos look like a working business. Three stock images do not.",
       },
       {
-        q: "How long does a new profile take to show?",
-        a: "Verification can take a few days, and trust builds over weeks and months. Photos, services and reviews speed it up. Nobody can promise a position or a date.",
+        q: "What should a handyman Google Business Profile include?",
+        a: "Start with your real business name and handyman as the main category. Add the service area you really cover, real hours, a phone number that answers and a short description of the jobs you do. Then list your services, add real photos and ask for a review after every visit. Verification can take a few days, and trust builds over weeks.",
       },
     ],
     sources: [
@@ -6685,6 +6703,7 @@ export const articles: Article[] = [
       "handyman-marketing-ideas",
       "google-business-profile-for-contractors",
       "handyman-website-checklist",
+      "handyman-referrals-and-repeat-work",
     ],
   },
   {
@@ -7057,7 +7076,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "Handyman Referrals and Repeat Work",
     description:
-      "How a handyman turns one visit into three jobs: the walk-through, the invoice line, the follow-up and the referrals from realtors and landlords.",
+      "Handyman referrals and repeat work: how one visit turns into three jobs through the walk-through, the invoice line, the follow-up and the referral ask.",
     h1: "Handyman referrals: turn one visit into three jobs",
     dek: "The cheapest customer is the one who already paid you.",
     takeaways: [
@@ -7067,7 +7086,7 @@ export const articles: Article[] = [
       "Realtors and small landlords refer the same name again if you answer fast.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -7113,6 +7132,27 @@ export const articles: Article[] = [
           "Ask for a review by text the same day, and ask for one specific thing: the job and the town. That is what the next reader needs.",
           "Then ask one more question, in person: is there a neighbour with the same problem? A handyman who works three houses on one street saves drive time and gets three reviews from people who talk to each other.",
           "Never offer money for a review or write one for a customer. Both break Google's rules and both are easy to spot.",
+        ],
+      },
+      {
+        id: "repeat-types",
+        h2: "Three kinds of repeat work",
+        paras: [
+          "Not every repeat job is the same, and each one needs its own reminder:",
+        ],
+        bullets: [
+          "The seasonal list: gutters in autumn, weather stripping before winter, screens and gates in spring. Send one message when the season turns.",
+          "The landlord turnover: a new tenant every year or two, with the same list of small repairs. Ask for a standing day each month.",
+          "The yearly touch-up: the shelf you hung, the deck you stained, the caulk line you fixed. A short note a year later, naming the job, brings the next one.",
+        ],
+      },
+      {
+        id: "list",
+        h2: "Keep a simple customer list",
+        paras: [
+          "You do not need software for this. A spreadsheet with five columns is enough: name, phone, address, what you did and the date. Add the next job you noticed in a notes column while the visit is fresh.",
+          "Once a month, open the list and pick five customers you have not spoken to since the job. Send one short text that names the work you did and asks about the next job you saw. Five messages take ten minutes and often bring one booking.",
+          "Ask before you add someone to the list, and never share it. A short message from the same number that fixed their door is welcome. A monthly newsletter is not.",
         ],
       },
       {
@@ -7168,8 +7208,8 @@ export const articles: Article[] = [
         a: "Answer fast, send a photo when the job is done and give a price in writing. A realtor needs someone reliable before a closing, not the cheapest quote.",
       },
       {
-        q: "Is it worth asking for reviews in person?",
-        a: "Yes. Ask in person and send the link by text before you leave. The customer is happiest right then, and the text saves you the awkward reminder.",
+        q: "How do I turn one handyman job into three?",
+        a: "Walk the house before you leave and point out two more jobs you saw. Put the next job on the invoice, follow up a month later, and ask in person if a neighbor has the same problem. One good visit can bring a referral and two repeat jobs.",
       },
     ],
     sources: [
@@ -7335,6 +7375,7 @@ export const articles: Article[] = [
           "The plan is $297 a month with no setup fee and no long contract. We do not sell ad spend or shared leads, and we do not promise a ranking.",
           "The [home service marketing page](/home-service-business-marketing) shows what is included. For the follow-up itself, read [painting estimate follow-up](/blog/painting-estimate-follow-up).",
           "[Book a Free 15-Minute Call](/contact).",
+          "The same plan works for other trades. Read [HVAC marketing ideas](/blog/hvac-marketing-ideas) and [electrician marketing ideas](/blog/electrician-marketing-ideas) for the version for those crews.",
         ],
       },
     ],
@@ -7407,7 +7448,7 @@ export const articles: Article[] = [
       "Reviews that name the job and the town carry more weight than a number.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -7461,6 +7502,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "description",
+        h2: "The description, the attributes and the booking link",
+        paras: [
+          "The description is your one short pitch: what you paint, the towns you cover and how to reach you. Write it in plain sentences, not a list of keywords. The first two lines show under the name in the search result.",
+          "Fill the attributes Google asks for: free estimates, on-site services, appointment required, and any payment or licence details you can prove. These lines answer questions before the call.",
+          "Add the link to your quote form or booking page. A homeowner who is ready to book will often do it at 10pm. Give her a way to do it without waiting for the phone.",
+        ],
+      },
+      {
+        id: "unfair",
+        h2: "When a review is unfair",
+        paras: [
+          "You will get a review that is wrong, or one from someone who was never a customer. Do not answer in anger, and do not buy a set of good reviews to bury it.",
+          "Reply once, in two or three calm sentences: say what you understood the problem to be and what you offered to fix. The reply is for the next reader, not for the writer.",
+          "If the review breaks Google's rules, report it through the profile and wait. Most reviews stay up, and a calm reply beside one bad review usually does more good than ten vague five-star ones.",
+        ],
+      },
+      {
         id: "order",
         h2: "Do it in this order",
         paras: [
@@ -7499,8 +7558,8 @@ export const articles: Article[] = [
         a: "Reviews help the customer decide and give the profile something to match. Reviews that name the job and the town help more than a high count with no detail. Nobody can promise a position.",
       },
       {
-        q: "How often should I post on the profile?",
-        a: "Once a week is enough. One photo, two sentences about the job and the town, and a link to the matching page on your site.",
+        q: "What should I write in my painting business Google Business Profile description?",
+        a: "Two or three plain sentences: what you paint, the towns you cover and how to book. Name your main jobs, like interior and exterior painting or cabinet refinishing. Skip the long list of city names. The first two lines show under your name in the search result.",
       },
     ],
     sources: [
@@ -7550,7 +7609,7 @@ export const articles: Article[] = [
       "A follow-up on the estimate is free and most painters skip it.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -7596,6 +7655,23 @@ export const articles: Article[] = [
           "A house you painted three years ago needs the next room, the deck and the trim. Nobody calls unless you do.",
           "Keep a list: name, address, what you painted, when, and the colours you used. Twice a year, send one useful message. In spring, exteriors and decks. In autumn, interiors before the holidays.",
           "A list of three hundred past customers is a spring campaign you own, with no cost per lead.",
+        ],
+      },
+      {
+        id: "estimate",
+        h2: "The follow-up that decides the job",
+        paras: [
+          "The call is only half the work. A painting estimate sits with the homeowner for days while she compares prices and waits for a partner to agree. Painters who stay in touch in that gap win more of the jobs they quoted.",
+          "Send the written estimate the same evening, with the rooms, the prep, the paint, the coats, the price and a range of start dates. Then send three short follow-ups: day two, day seven and day twenty-one.",
+          "Ask a question that is easy to answer, like whether the colour is picked or the date is the problem. A specific question gets a reply, and a reply tells you what to offer next. The full sequence is in [painting estimate follow-up](/blog/painting-estimate-follow-up).",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "The review habit that brings the next call",
+        paras: [
+          "Ask for a review on the last day, before the crew packs up. Send a link by text and ask the customer to name the job and the town in one sentence.",
+          "Then show the reviews where they count: on the job pages, in the profile and beside the next estimate. A quote with three real reviews beside it wins against a cheaper quote with none.",
         ],
       },
       {
@@ -7651,8 +7727,8 @@ export const articles: Article[] = [
         a: "Do not fight on the last dollar. Show your own photos, a written scope that names the paint and the number of coats, and a start date you will keep. Cheap bids often exclude prep, and prep is the job.",
       },
       {
-        q: "Do painters need a blog?",
-        a: "Less than they need job pages, photos and a complete profile. A short weekly post helps for common questions, like how many coats, how long paint lasts or how to pick a colour.",
+        q: "How do I get more painting customers in the slow months?",
+        a: "Promote indoor work: one room before the holidays, basements and trim in February. Update your site, your profile and your messages to match. Text past customers with a real date, and ask property managers about turnover painting.",
       },
     ],
     sources: [
@@ -8035,7 +8111,7 @@ export const articles: Article[] = [
       "Trust is the sale: a team photo, a named owner and a clear check-in process.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 7,
     sections: [
       {
@@ -8093,6 +8169,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "reviews",
+        h2: "Reviews that name the plan and the town",
+        paras: [
+          "A review that says they clean our house every two weeks and the same two people come answers the two biggest worries at once: is this a real business, and who will be in my house.",
+          "Ask after the second visit, not the first. By then the plan is real and the customer knows the crew. Send a text with a link to the review form and ask for the plan and the town in one sentence.",
+          "Reply to every review, the short ones as well. Never write a review for a customer or offer a discount for one. Google removes them, and a profile with removed reviews loses trust it took years to build.",
+        ],
+      },
+      {
+        id: "season",
+        h2: "The seasonal list that fills the quiet weeks",
+        paras: [
+          "House cleaning has two slow seasons and they come every year: late summer, when families are away, and the weeks after New Year, when the holiday spend catches up. Plan for both.",
+          "Write one short message for each slow month with a real job and a fixed price: a deep clean before a guest visit, a move-out clean, a fridge and oven inside clean before the holidays. Send it to the customers you already have and to one neighbourhood at a time.",
+          "Then ask the plan customers if they know a neighbour. A cleaning plan that stays in one subdivision fills a day with three houses on two streets.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What to skip",
         paras: [
@@ -8145,8 +8239,8 @@ export const articles: Article[] = [
         a: "Rarely. A shared lead is sold to several companies and the price is high for a single visit. The map, reviews and one neighbourhood bring cheaper recurring work.",
       },
       {
-        q: "What should a cleaning website show first?",
-        a: "The service area, the price range, the plan options and the phone number. Then the team photo and a short note about who comes into the home.",
+        q: "What cleaning business marketing ideas work best for a small team?",
+        a: "Start with recurring plans, not one-off cleans. Pick one neighborhood, show a real price range, and add a team photo and a checklist of what you clean. Ask for a review after the second visit, then text past customers before each slow month.",
       },
     ],
     sources: [
@@ -8196,7 +8290,7 @@ export const articles: Article[] = [
       "Keep clients by booking the next visit before you leave.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -8236,6 +8330,28 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "pricing",
+        h2: "The price that keeps a client",
+        paras: [
+          "Cleaning prices are easy to get wrong in the first month. Quote too low and the plan is not worth the drive. Quote too high with no trust, and the caller goes to the next name.",
+          "Price by the visit, not by the hour, for recurring work. Time the first clean of a home, then set a flat price from what an average visit takes. Hourly pricing punishes the fast crew and rewards the slow one.",
+          "Give a range on the site by bedrooms and bathrooms, and say what changes it: pets, inside the fridge or oven, laundry, and the first deep clean. Then keep that price for a year and raise it once, with notice, for the following year.",
+        ],
+      },
+      {
+        id: "where",
+        h2: "Where to find clients without ads",
+        paras: [
+          "The next ten clients after the first ten come from the same streets, plus a few places where trusted people talk:",
+        ],
+        bullets: [
+          "Realtors and property managers: one message with a price and a start date. They need move-out and turnover cleans every month.",
+          "Neighbourhood and parents groups: answer when someone asks for a cleaner, and say your area and price in one line.",
+          "Local businesses with a small office or a salon: one short visit with your insurance and a price.",
+          "The houses beside every job you finish: one card with the plan price and your number.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What not to do",
         paras: [
@@ -8266,8 +8382,8 @@ export const articles: Article[] = [
         a: "Start with people who know you, ask for a plan rather than a favour, and ask each client for one neighbour. Ten clients in one area is a working route.",
       },
       {
-        q: "How long does it take to build a cleaning business?",
-        a: "It depends on the area and the price. Most small companies reach a full route in a year or two by keeping clients and adding one area at a time. Nobody can promise a date.",
+        q: "How do I get cleaning clients from my first ten jobs?",
+        a: "Do a great job, book the next visit before the crew leaves, and ask for one review and one neighbor's name. Then contact realtors, small offices and landlords in the same area. Ten happy clients on three streets bring the next ten.",
       },
       {
         q: "Is Facebook good for finding cleaning clients?",
@@ -8329,7 +8445,7 @@ export const articles: Article[] = [
       "Ask for the review after the second clean, when the plan is real.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -8369,6 +8485,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "services",
+        h2: "Services, the price note and the area you cover",
+        paras: [
+          "List the cleaning you sell in the words a homeowner uses: house cleaning, recurring house cleaning, deep clean, move-out cleaning, office cleaning. Add a short description to the ones you want most.",
+          "You do not have to publish full prices. A starting price or a range in the description, such as recurring cleans from about this much by home size, answers the first question and filters callers who want a one-off at a very low price.",
+          "Set the service area to the towns and ZIP codes you really drive to. A wide area brings calls you decline, and declined calls teach Google the wrong thing about who you serve.",
+        ],
+      },
+      {
+        id: "posts",
+        h2: "Posts and photos that fill the booking calendar",
+        paras: [
+          "Post one photo a week of the work: a finished kitchen, a clean bathroom, the team on the way to a job. Two sentences about the plan and the town are enough, with a link to the pricing page.",
+          "Use the calendar. Add spring deep cleans in March, move-out cleans around the ends of school years and leases, and holiday prep in November. A post that matches what people are already thinking about gets read.",
+          "Add photos of the team and the van to the profile. A stranger is coming to the house, and a face lowers that worry more than any sentence about quality.",
+        ],
+      },
+      {
         id: "skip",
         h2: "Mistakes to avoid",
         paras: [
@@ -8403,8 +8537,8 @@ export const articles: Article[] = [
         a: "Yes, if customers never come there. Use a service-area business profile so Google shows the towns you cover instead of your street address.",
       },
       {
-        q: "Should a cleaning profile show prices?",
-        a: "Google's profile has no price list, so put a starting range in the description and link to your pricing page. The profile gets the call, the page answers the price question.",
+        q: "What should my house cleaning Google Business Profile include?",
+        a: "Start with house cleaning as the main category and the service area you really cover. Add real hours, a phone number that answers or texts back, and the services you sell. Then add real photos of finished rooms and your team, and ask for reviews that name the plan and the town.",
       },
       {
         q: "How many reviews does a cleaning business need?",
@@ -8462,7 +8596,7 @@ export const articles: Article[] = [
       "One short booking form with the size of the home and the frequency.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -8514,6 +8648,44 @@ export const articles: Article[] = [
           "Compress your photos before you upload. One clear photo of each kind of room beats a gallery of twenty.",
           "Test the site on your phone, on mobile data. If the price range is below three screens or the phone number is hard to tap, fix that before anything else.",
           "Keep one video at most, and only if it loads fast. A slow hero video loses more bookings than it wins.",
+        ],
+      },
+      {
+        id: "plan-page",
+        h2: "The plan page that sells the recurring clean",
+        paras: [
+          "The most valuable page on a cleaning site is the plan page. It turns a one-time visitor into a fixed day on your route.",
+          "Give three plans and a price for each: weekly, every two weeks and monthly. Say what is included, what costs extra and what happens if a visit is skipped or moved. A plan customer wants the rules before she wants the discount.",
+          "End the page with one button: book this plan. When the visitor has to choose between five buttons, she chooses none.",
+        ],
+      },
+      {
+        id: "leave-out",
+        h2: "What to leave off the site",
+        paras: [
+          "These slow the site or lower trust:",
+        ],
+        bullets: [
+          "A long slideshow of stock kitchens and empty living rooms.",
+          "A popup asking for an email address before the visitor has read anything.",
+          "A chat widget that nobody answers.",
+          "Fake or copied reviews. They break Google's rules.",
+          "A long page about how many years you have cleaned. Two lines and a team photo do more.",
+        ],
+      },
+      {
+        id: "launch",
+        h2: "A checklist before you launch",
+        paras: [
+          "Read the site on a phone, on mobile data, with the sound off. Check these before you share the link:",
+        ],
+        bullets: [
+          "The area and the starting price are readable without scrolling sideways.",
+          "The phone number is a button, not an image.",
+          "The plan page shows a price and one booking button.",
+          "The form reaches your phone and your inbox, and you answered a test message within an hour.",
+          "Every photo is your own work, compressed, and under two seconds to load.",
+          "The same business name, phone and area appear on the site and the Google profile.",
         ],
       },
       {
@@ -8596,7 +8768,7 @@ export const articles: Article[] = [
       "Keep the account with a named contact and a monthly check.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -8633,6 +8805,29 @@ export const articles: Article[] = [
           "One lost night can lose an account, so make it easy to raise a problem: one named contact, one number and one monthly check.",
           "Send a short monthly note with what was done and anything you noticed: a broken lock, a stain that needs a different product. That note is what a client remembers at renewal.",
           "Train the crew to the written scope. Most complaints come from a task that was never written down, not from laziness.",
+        ],
+      },
+      {
+        id: "price",
+        h2: "Price the bid so you keep the margin",
+        paras: [
+          "Most small cleaning companies lose money on their first commercial contract because they bid the visible work and forget the rest. Build the price from the hours, not from the other company's number.",
+          "List the real costs: labour hours per visit, supplies, equipment wear, drive time, insurance, a share for the supervisor and a margin. Then check the hours against a timed walk-through. If the office wants three visits a week, the hours multiply.",
+          "Put a line in the bid for what is not included: deep carpet cleaning, windows above reach, restroom supplies, snow or after-hours calls. Surprises cost more on a contract than on a house.",
+        ],
+      },
+      {
+        id: "bid",
+        h2: "A sample bid that wins the job",
+        paras: [
+          "Keep the bid to one or two pages:",
+        ],
+        bullets: [
+          "The scope, room by room: offices, restrooms, kitchen, trash, floors and dusting.",
+          "The schedule: days, start time, and who signs the work off.",
+          "The price per visit and per month, with the first payment date.",
+          "Your insurance, one reference and one named contact who answers the phone.",
+          "The start date, and the one thing you need from them before day one.",
         ],
       },
       {
@@ -8729,7 +8924,7 @@ export const articles: Article[] = [
       "Offer the plan on the install invoice, when the yard is fresh and the money is spent.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 7,
     sections: [
       {
@@ -8786,6 +8981,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "reviews",
+        h2: "Reviews that name the yard and the town",
+        paras: [
+          "A landscaping review that says they cut and edged our lawn every Thursday tells the next homeowner what the plan includes. One that says they rebuilt our beds and planted sod in two days sells an install.",
+          "Ask after the first cut or the day the install finishes, by text, with a link. Suggest what to mention: the job and the town. Do not write it for them and do not pay for it.",
+          "Read the plan reviews out loud at the start of each season. They show the next customer what a plan looks like in real life.",
+        ],
+      },
+      {
+        id: "spring",
+        h2: "The spring message that books the season",
+        paras: [
+          "Landscaping money is decided in spring. The first warm week, homeowners search for mowing and clean-ups, and the crews already booked get the work.",
+          "Send the plan customers a message in late February, before the first cut: the start date, the price and one reply to keep the day. One message fills the route and saves you from calling every customer in April.",
+          "Then send an install offer to the homeowners who asked for a design or a clean-up last year and did not book. One photo of a finished yard, one price range and one date. February is the cheapest month to win a spring job.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What to skip",
         paras: [
@@ -8838,8 +9051,8 @@ export const articles: Article[] = [
         a: "Show before and after photos of similar yards, give a written scope with the plant list and the timeline, and follow up three times. Design buyers compare carefully and most companies go quiet.",
       },
       {
-        q: "Do I need a blog for a landscaping business?",
-        a: "Less than you need job pages, photos and a plan page. A weekly post helps for seasonal questions, like when to mulch or how often to water new sod.",
+        q: "Which landscaping marketing ideas work best for a small crew?",
+        a: "Sell a maintenance plan, pick one neighborhood, and post before and after photos of your own work. Ask for a review that names the town. Then text past customers in late February, and offer an install quote to anyone who asked last year.",
       },
     ],
     sources: [
@@ -8890,7 +9103,7 @@ export const articles: Article[] = [
       "Ask for the review after the first visit, when the change is visible.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -8930,6 +9143,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "hours",
+        h2: "Hours, the phone and the spring rush",
+        paras: [
+          "Landscaping phones ring hardest in the first warm week of spring, and the crew is in a truck. If the profile says open from eight and nobody answers, the homeowner tries the next name.",
+          "Set hours you can keep, and use the text back so a missed call still gets an answer the same day. If the phone is answered by a partner or an office, put the number that actually gets picked up.",
+          "Add your service area to the description and name the towns you cover. A homeowner who reads two town names she knows will call. A profile that says the whole metro tells her nothing.",
+        ],
+      },
+      {
+        id: "qa",
+        h2: "Answer the questions in the Q and A and the posts",
+        paras: [
+          "The questions section on the profile lets anyone ask, and anyone answer. Ask your own common questions and answer them: do you offer a spring clean-up, do you take one-time jobs, what does a plan cost, are you taking new customers this month.",
+          "Then use one post a week through the season: clean-up and mulch in late winter, sod and design in spring, mowing plans in early summer, leaf removal and aeration in autumn. One photo, two sentences and a link to the matching page.",
+          "Review the answers every month. A good Q and A saves a phone call, and the profile keeps working while the crew is busy.",
+        ],
+      },
+      {
         id: "skip",
         h2: "Mistakes to avoid",
         paras: [
@@ -8964,8 +9195,8 @@ export const articles: Article[] = [
         a: "Set the profile as a service-area business. Google hides the street address and shows the towns you cover. Keep the list tight enough for a profitable route.",
       },
       {
-        q: "How many photos should I add?",
-        a: "A few every week. Finished yards, before and after pairs and one close-up of the work. Real jobs only, and ask the homeowner before you post.",
+        q: "How do I set up a landscaping Google Business Profile when work is seasonal?",
+        a: "Start with landscaper as the main category and the towns you really cover. Set real hours, add a phone number that answers or texts back, and list the services you sell with photos. Post once a week that matches the season, and ask for a review after the first visit or when an install finishes.",
       },
       {
         q: "When should I ask for a review?",
@@ -9023,7 +9254,7 @@ export const articles: Article[] = [
       "Ask for the neighbour at the end of every job.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -9060,6 +9291,27 @@ export const articles: Article[] = [
           "A one-time clean-up pays for the day and ends the relationship. A monthly plan keeps the crew working and the client away from the next company.",
           "Offer it on site, with a price and a fixed day. A homeowner who has just seen the yard change will say yes to a plan far more often than to an email a month later.",
           "Say what happens in winter: a reduced rate, a pause, or a leaf and aeration visit. That answer decides whether the plan lasts a year.",
+        ],
+      },
+      {
+        id: "first-ten",
+        h2: "The first ten clients on one route",
+        paras: [
+          "The first clients decide the shape of the summer. Ten yards spread across the county cost more in fuel and hours than twenty on four streets. So start where you live or where you already work.",
+          "Ask the people nearest you first: family, neighbours, the parents at school, the store that already knows your work. Ask for a plan, not a one-off clean-up.",
+          "Then pick one subdivision and stay in it. One good job, one sign in the yard and one ask to the neighbour does more than a hundred flyers across town.",
+        ],
+      },
+      {
+        id: "script",
+        h2: "What to say at the door and on the phone",
+        paras: [
+          "Keep the first conversation short and useful:",
+        ],
+        bullets: [
+          "At the door: we look after four yards on this street. May I leave a price for a mow and edge, and a card for your neighbour?",
+          "On the phone: ask the yard size, the last cut and what the caller dislikes about the last company. Then give a price range and two days.",
+          "After the work: is there a neighbour who needs the same? That is the best question in this trade.",
         ],
       },
       {
@@ -9101,8 +9353,8 @@ export const articles: Article[] = [
         a: "With a small area, real photos and a fast reply. A homeowner who wants the same crew every week often prefers a local company that answers the phone.",
       },
       {
-        q: "Should I offer a free estimate?",
-        a: "For design and install work, yes, and send a written scope the same day. For mowing, give a price on the phone from the lot size.",
+        q: "How do I get landscaping clients in a new neighborhood?",
+        a: "Pick one street or subdivision and get known there. Do a good job, put a sign in the yard, ask the neighbor in person and ask for a review that names the town. Four clients on one street keep your drive time short.",
       },
       {
         q: "How do I price a maintenance plan?",
@@ -9156,7 +9408,7 @@ export const articles: Article[] = [
       "Keep the contract with one named contact and one monthly report.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -9196,6 +9448,28 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "find",
+        h2: "Where to find the HOA boards and property managers",
+        paras: [
+          "Small boards and property managers are easier to reach than the big management companies. Start with the ones within your route:",
+        ],
+        bullets: [
+          "Small HOAs with a volunteer board: the treasurer or the president handles the contract.",
+          "Churches, clinics and small office parks with their own maintenance person.",
+          "Property managers with a few buildings: they want one number that answers and a report every month.",
+          "The current crew's customers: if the mowing looks late or the beds are bare, the board is already unhappy.",
+        ],
+      },
+      {
+        id: "walk",
+        h2: "The walk-through that wins the bid",
+        paras: [
+          "Walk the property with the decision maker and take notes out loud. Ask what the current crew misses, how the board decides and when the contract starts. Those three answers shape the bid.",
+          "Photograph every bed, tree and problem spot. Write the scope in plain sections: mowing and edging, beds, trees, irrigation checks, seasonal colour and leaf removal. Add the frequency and the day.",
+          "Give the price per month for the season and say what is not included: storm clean-up, new plantings, extra watering. A bid that names the exclusions protects the margin when June is dry.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What not to do",
         paras: [
@@ -9207,6 +9481,15 @@ export const articles: Article[] = [
           "Ignoring the insurance requirement.",
           "Skipping the monthly report because the work is going well.",
           "Taking a contract outside your route.",
+        ],
+      },
+      {
+        id: "ninety",
+        h2: "The first ninety days on a new contract",
+        paras: [
+          "The first month decides whether the board keeps you. Over-service a little and document everything. Arrive on the first day on time, walk the property with the contact and send the photo report at the end of week one.",
+          "Fix the small things before the board asks: a crooked edge, a missed corner, a broken sprinkler head. Each one is a reason to complain at the next meeting if you leave it.",
+          "At the thirty and sixty day marks, send a short note with what was done, what you noticed and what you recommend for next season. A board that sees a plan renews the contract before the bid season starts.",
         ],
       },
       {
@@ -9289,7 +9572,7 @@ export const articles: Article[] = [
       "One message to plan customers in late winter fills the first weeks.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -9329,6 +9612,29 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "calendar",
+        h2: "The slow-season calendar",
+        paras: [
+          "Off-season marketing works best when the offer matches the month:",
+        ],
+        bullets: [
+          "September: leaf removal and final cuts, with prices on the site.",
+          "October: aeration, overseeding and bed clean-up, booked before the leaves fall.",
+          "November: gutters, holiday lighting and the last clean-up.",
+          "December to January: design and hardscape quotes for spring, when nobody is calling about patios.",
+          "February: the plan-customer message and the first exterior quotes for the season.",
+        ],
+      },
+      {
+        id: "profile",
+        h2: "Keep the profile and the site alive in winter",
+        paras: [
+          "A profile with no new photos since August looks closed. Post autumn clean-up and design photos through the quiet months, and answer questions in the profile the same way. A homeowner planning a spring project in January will find the crew that looks active.",
+          "Update the home page when the season changes: the banner and the first offer should match the month. Link the winter services to the plan page so one visit can sell the spring plan too.",
+          "Use the quiet weeks to ask every plan customer for a review and to fix the slow pages. The work you do in January is what fills the calendar in March.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What not to do",
         paras: [
@@ -9340,6 +9646,15 @@ export const articles: Article[] = [
           "Dropping the profile and the site until March.",
           "Buying leads in a month when nobody searches.",
           "Taking a winter contract outside your equipment.",
+        ],
+      },
+      {
+        id: "measure",
+        h2: "Use the quiet weeks to read the numbers",
+        paras: [
+          "The slow season is the best time to look at what worked. Open your Google profile insights and count calls and direction requests by month. Compare spring with summer and see which jobs brought the calls.",
+          "Check which pages got visits in Search Console and which queries brought people in. If a page gets visits and no calls, the page needs a clearer price or a better button, not more text.",
+          "Then pick one thing to fix before spring: the slowest page, the missing price range or the profile hour that nobody keeps. One fix in January is worth more than ten changes in the busy week of April.",
         ],
       },
       {
@@ -9422,7 +9737,7 @@ export const articles: Article[] = [
       "The estimate usually dies from silence, so follow up on a schedule.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 7,
     sections: [
       {
@@ -9479,6 +9794,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "reviews",
+        h2: "Reviews that name the material and the room",
+        paras: [
+          "A review that says they laid vinyl plank in our basement in two days tells the next homeowner which material you install, how fast you work and what the room looked like. A generic five-star line tells them nothing.",
+          "Ask the day the room is finished and the furniture is back, with a text link. Suggest one sentence: the material, the room and the town. Never write the wording for them or offer a discount for a review.",
+          "Put the best three reviews on every material page. A homeowner comparing two installers reads the review that names the same floor she wants.",
+        ],
+      },
+      {
+        id: "showroom",
+        h2: "The sample bag that closes the sale",
+        paras: [
+          "Flooring is bought by looking and touching. Bring three samples in the budget range to the estimate, leave them with the customer for three days and book a date to collect them.",
+          "While you are there, photograph the room and the light. Send a message two days later with a photo of a similar finished room and one question: is the colour settled, or is the date the problem.",
+          "Collect the samples in person for the rooms you want. The visit is the second chance to answer questions and to ask for the deposit. Many quotes that go quiet are lost at the sample stage, not at the price.",
+        ],
+      },
+      {
         id: "skip",
         h2: "What to skip",
         paras: [
@@ -9523,8 +9856,8 @@ export const articles: Article[] = [
         a: "Publish a range per square foot with removal and prep listed separately. It filters the callers who cannot afford the job and it answers the first question every buyer has.",
       },
       {
-        q: "Are shared flooring leads worth it?",
-        a: "Rarely. The same lead goes to several companies and the price is high for a considered purchase. Your own photos, reviews and follow-up bring better jobs.",
+        q: "Which flooring contractor marketing ideas work best for a small installer?",
+        a: "Give each material its own page with your own finished-room photos and a price range. Offer a sample visit, not just an estimate, and ask for reviews that name the material and the room. Follow up on every quote at day two, day seven and day twenty-one.",
       },
       {
         q: "How do I compete with a big box store?",
@@ -9582,7 +9915,7 @@ export const articles: Article[] = [
       "Ask for the review after the install, when the room is back together.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -9622,6 +9955,24 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "area",
+        h2: "The showroom, the service area and the hours",
+        paras: [
+          "If customers visit your showroom, show the address and keep the hours exact. A buyer who drives across town to a locked door leaves a review that stays. If you install only and carry samples in the van, set a service area instead and name the towns you cover.",
+          "Add the materials and the work to the services list: hardwood installation, vinyl plank, laminate, tile, carpet, removal and disposal, subfloor repair. Add a short description to each.",
+          "Set a phone number that gets answered, and add the link to your sample request form. A homeowner who is ready to book a sample at 9pm will do it from the profile if you let her.",
+        ],
+      },
+      {
+        id: "questions",
+        h2: "Questions, messages and the sample request",
+        paras: [
+          "Buyers ask the same few questions before they call: how long does an install take, can you lay new floor over the old one, do you move furniture, what does removal cost. Put those answers in the profile's Q and A and in the description.",
+          "Then turn on messages and check them daily. Reply with one useful line and a question about the room. A quick reply that asks about the room leads to a sample visit more often than a price list.",
+          "Ask for the sample request as the next step in every reply. A sample visit is easier for the homeowner to say yes to than a full quote, and it puts you in the house.",
+        ],
+      },
+      {
         id: "skip",
         h2: "Mistakes to avoid",
         paras: [
@@ -9633,6 +9984,15 @@ export const articles: Article[] = [
           "A home address shown when nobody works there.",
           "No services, so the profile matches nothing.",
           "Reviews from family who never bought a floor.",
+        ],
+      },
+      {
+        id: "routine",
+        h2: "The weekly routine that keeps the profile working",
+        paras: [
+          "A profile does not stay strong by itself. Fifteen minutes a week is enough: add three photos of finished rooms, reply to every new review and answer one question in the profile.",
+          "Once a month, check that the hours, phone number and service area are still right, and that the services list matches what you sell this season. A wrong number or an old hour costs calls every week it stays.",
+          "Once a quarter, read the description again. If it still names the materials you install and the towns you cover, leave it. If not, update it and keep the first two lines short.",
         ],
       },
       {
@@ -9664,8 +10024,8 @@ export const articles: Article[] = [
         a: "After the install is finished and the furniture is back. That is when the customer is happiest and the room looks best in the photos.",
       },
       {
-        q: "Do profile posts help sell flooring?",
-        a: "They help when they answer a real question and link to a material page. One finished room a week is enough.",
+        q: "What should my flooring Google Business Profile include?",
+        a: "Start with flooring contractor as the main category, then add your showroom address or your service area and real hours. List the materials and work you do, and add finished-room photos. Ask for reviews that name the material and the room, and post once a week with a link to a material page.",
       },
     ],
     sources: [
@@ -9705,7 +10065,7 @@ export const articles: Article[] = [
     tradeHref: "/home-service-business-marketing",
     title: "How to Get More Flooring Customers",
     description:
-      "How flooring contractors get more customers: the four sources of work, samples in the home, material pages, reviews and a follow-up that wins the job.",
+      "How to get more flooring customers: the four sources of work, samples in the home, material pages, reviews and a follow-up that wins the job.",
     h1: "How to get more flooring customers",
     dek: "Flooring is a slow sale. The companies that follow up win it.",
     takeaways: [
@@ -9715,7 +10075,7 @@ export const articles: Article[] = [
       "Follow up three times after every estimate.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -9752,6 +10112,24 @@ export const articles: Article[] = [
           "A flooring buyer is waiting on samples, a partner or a budget. Silence means the next company.",
           "Send the quote the same day, then a useful message at day two, day seven and day twenty-one. A photo of a similar room in her material is the best follow-up you can send.",
           "Stop after three. Note the file, and send one message next season, because many flooring jobs move by months rather than weeks.",
+        ],
+      },
+      {
+        id: "material-pages",
+        h2: "The material pages that bring the plan",
+        paras: [
+          "Homeowners do not search for a flooring company first. They search the material and the room: vinyl plank for a basement, hardwood for a bedroom, tile for a bathroom, carpet for stairs.",
+          "Write one page per material, in the words a homeowner uses, with the honest answer: what it suits, how long it lasts, what the subfloor needs and a price range per square foot. Add photos of finished rooms, taken from the doorway with the trim complete.",
+          "Link each material page to the sample request and to one review that names the same material. A page that answers the question and offers a sample is the one that turns a search into a visit.",
+        ],
+      },
+      {
+        id: "reviews",
+        h2: "Reviews and the neighbour who sends the next job",
+        paras: [
+          "Ask the day the room is finished and the furniture is back. Send a link by text and ask for the material, the room and the town in one sentence.",
+          "Then ask for the next job in the same way you ask for the review: in person when the job is done, with a card. A neighbour who is thinking about the same floor wants to see your work in a house down the street before she calls anyone.",
+          "Give every finished job a simple door hanger for the four houses beside it: the before and after photo, the material and your number. One finished room can bring two more on the same street that season.",
         ],
       },
       {
@@ -9793,8 +10171,8 @@ export const articles: Article[] = [
         a: "One short introduction with two finished-room photos, a price range and your number. Then answer fast and send photos when the job is done. They refer the same name again.",
       },
       {
-        q: "How long does a flooring job take to sell?",
-        a: "Often weeks, sometimes months. That is why the follow-up and the seasonal message matter. A buyer who is not ready today may book in spring.",
+        q: "How long does it take to get more flooring customers?",
+        a: "Winning a flooring job often takes weeks from the first search to the deposit. The homeowner compares materials and waits for samples. Send the quote the same day and follow up on day two, day seven and day twenty-one. Many lost jobs go quiet at the sample stage.",
       },
       {
         q: "Should I sell material only or material and install?",
@@ -9848,7 +10226,7 @@ export const articles: Article[] = [
       "Show the install: who does it, how long, and what happens to the old floor.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-26",
+    dateModified: "2026-12-30",
     readMinutes: 6,
     sections: [
       {
@@ -9900,6 +10278,44 @@ export const articles: Article[] = [
           "Compress every photo. Large galleries slow the site and most of your visitors are on a phone in a store aisle or a kitchen.",
           "Aim for the main content in about 2.5 seconds, which is Google's guidance. Convert photos to a modern format and keep one hero image, not a slider.",
           "Test on mobile data. If the sample form takes more than a minute to reach, fix the layout before you add more pages.",
+        ],
+      },
+      {
+        id: "material-page",
+        h2: "The material page that answers the question",
+        paras: [
+          "Each material page should answer what a homeowner wants to know before she books: what it suits, how long it lasts, what the subfloor needs, how long the install takes and a price range per square foot.",
+          "Add three finished-room photos taken from the doorway and one close-up of the trim or transition. Write the caption with the material and the room, such as vinyl plank in a finished basement, two-day install.",
+          "End the page with one button: request samples. Not contact us, not learn more. One clear next step.",
+        ],
+      },
+      {
+        id: "leave-out",
+        h2: "What to leave off a flooring site",
+        paras: [
+          "These slow the site or lose the buyer:",
+        ],
+        bullets: [
+          "Manufacturer logo walls and catalogue pages with no rooms or prices.",
+          "Stock rooms from a brochure instead of your own finished jobs.",
+          "A permanent sale price that teaches buyers to wait.",
+          "A contact form with six fields and no sample option.",
+          "A gallery of forty photos that takes ten seconds to load on a phone.",
+        ],
+      },
+      {
+        id: "launch",
+        h2: "A checklist before you launch",
+        paras: [
+          "Read the site on a phone in the room you would install a floor for. Check these:",
+        ],
+        bullets: [
+          "The material pages show a price range per square foot and a sample button.",
+          "Each page has at least three finished-room photos from the doorway.",
+          "The removal, prep and trim costs are listed, not hidden in a quote.",
+          "The sample form asks for the room, the material and two photos.",
+          "The phone number is a button, and a test request reached your phone the same day.",
+          "The site loads in about 2.5 seconds on mobile data.",
         ],
       },
       {

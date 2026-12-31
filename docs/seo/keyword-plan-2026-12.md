@@ -373,6 +373,48 @@ one offer and the CTA "Book a Free 15-Minute Call".
   link each.
 - GBP, referrals, missed-call text-back and lead-generation queries stay parked.
 
+## Second expansion round, 30 Dec 2026
+
+Same tactics, applied to the 18 remaining thin trade posts, plus one body link.
+Not deployed yet. Every post below keeps its URL and H1, 5 FAQs, 3 sources, the
+$297 offer and the CTA "Book a Free 15-Minute Call". `dateModified` set to
+2026-12-30.
+
+For each post: two or three practical sections added before the offer (reviews,
+seasonal reminders, pricing, sample visits, Q and A, checklists), and one FAQ
+question rewritten to carry the target phrase. FAQ wording was then polished on
+30 Dec 2026 so each question reads as a real owner question, not a keyword list.
+
+| Post | Total words | Sections | FAQ now carries phrase |
+| --- | --- | --- | --- |
+| /blog/handyman-google-business-profile | 1,315 | 11 | yes |
+| /blog/handyman-referrals-and-repeat-work | 1,095 | 10 | yes (answer + description) |
+| /blog/painting-google-business-profile | 975 | 9 | yes |
+| /blog/how-to-get-more-painting-customers | 1,006 | 10 | yes |
+| /blog/cleaning-business-marketing-ideas | 1,175 | 10 | yes |
+| /blog/how-to-get-cleaning-clients | 968 | 8 | yes |
+| /blog/house-cleaning-google-business-profile | 923 | 8 | yes |
+| /blog/cleaning-business-website-checklist | 875 | 9 | already had it |
+| /blog/how-to-get-commercial-cleaning-contracts | 876 | 8 | already had it |
+| /blog/landscaping-marketing-ideas | 1,133 | 10 | yes |
+| /blog/landscaping-google-business-profile | 921 | 8 | yes |
+| /blog/how-to-get-landscaping-clients | 864 | 8 | yes |
+| /blog/commercial-landscaping-and-hoa-contracts | 913 | 9 | already had it |
+| /blog/landscaping-slow-season-marketing | 918 | 9 | already had it |
+| /blog/flooring-contractor-marketing-ideas | 1,049 | 10 | yes |
+| /blog/flooring-google-business-profile | 940 | 9 | yes |
+| /blog/how-to-get-more-flooring-customers | 912 | 8 | yes (description too) |
+| /blog/flooring-contractor-website-checklist | 882 | 9 | already had it |
+| /blog/handyman-google-business-profile related | - | - | added handyman-referrals-and-repeat-work |
+
+Also: a body link from `/blog/painting-contractor-marketing-ideas` to
+`/blog/hvac-marketing-ideas` and `/blog/electrician-marketing-ideas`, so neither
+has only one link pointing at it.
+
+Still parked: the 11 general posts (their queries are held by Google help pages,
+YouTube, Reddit or lead sellers), the 30 city posts (homeowner searches), and
+the trade posts that are already on page 1.
+
 ## Next posts, in order
 
 1. **deck builder marketing ideas** — next candidate. Check for an AI Overview
