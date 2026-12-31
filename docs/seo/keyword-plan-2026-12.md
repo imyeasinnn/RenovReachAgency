@@ -577,3 +577,51 @@ more inbound related links, `dateModified` 2026-12-31.
 
 All 17 keep 5 FAQs, 3 safe sources, one offer and the CTA "Book a Free 15-Minute
 Call". Titles stay 46 characters or fewer and descriptions 160 or fewer.
+
+## Ranking check, 31 Dec 2026 (after fix round deploy `a272190a`)
+
+Method: Startpage (Google results, US English), keyword only, no brand name.
+Pages 1 and 2 for all 25 expanded posts, then pages 3 and 4 for the rest.
+Startpage does not show AI Overviews. Positions move between reads.
+
+### In the results
+
+Page 1:
+- /blog/painting-estimate-follow-up — #1 (was #14)
+- /blog/painting-slow-season-marketing — #3 (was #9)
+- /blog/flooring-estimate-follow-up — #6 (not on pages 1–2 before)
+
+Page 2:
+- /blog/handyman-marketing-ideas — #12 (same)
+- /blog/handyman-marketing-for-one-person-business — #14 (same)
+- /blog/cleaning-business-website-checklist — #19 (same)
+
+Pages 3 and 4:
+- /blog/handyman-website-checklist — #21 (not in 1–40 before)
+- /blog/cleaning-business-marketing-ideas — #27 (not in 1–40 before)
+- /blog/how-to-get-landscaping-clients — #37 (was #32)
+
+### Not in positions 1 to 40 (16 posts)
+
+handyman-google-business-profile, handyman-referrals-and-repeat-work,
+painting-contractor-marketing-ideas (was #16), painting-google-business-profile,
+how-to-get-more-painting-customers, how-to-get-cleaning-clients,
+house-cleaning-google-business-profile, how-to-get-commercial-cleaning-contracts,
+landscaping-marketing-ideas, landscaping-google-business-profile,
+commercial-landscaping-and-hoa-contracts, landscaping-slow-season-marketing,
+flooring-contractor-marketing-ideas, flooring-google-business-profile,
+how-to-get-more-flooring-customers, flooring-contractor-website-checklist.
+
+### Notes
+
+- The fix round went live hours before this check. Google may not have
+  re-crawled the 17 changed posts yet, and Search Console indexing requests
+  are still on the owner.
+- Up: painting-estimate-follow-up, painting-slow-season-marketing,
+  flooring-estimate-follow-up, handyman-website-checklist,
+  cleaning-business-marketing-ideas.
+- Down or gone: painting-contractor-marketing-ideas (#16 to not in 1–40),
+  how-to-get-landscaping-clients (#32 to #37).
+- Not checked: Google AI Overviews (blocked from this VM), real positions
+  and clicks in Search Console.
+- Next check: in 1 to 2 weeks, after indexing requests are processed.
