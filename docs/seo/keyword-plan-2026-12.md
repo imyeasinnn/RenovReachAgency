@@ -492,3 +492,88 @@ contracts, 4 more landscaping posts, and all 5 flooring posts.
 
 So of the 25 expanded posts, 6 are on pages 1 or 2, 2 more are on pages 3 or 4,
 and 17 are below position 40 or not shown.
+
+## Fix round for the expanded posts below page 2, 31 Dec 2026
+
+Not deployed yet. Notes from comparing the 8 expanded posts on pages 1 to 4 with
+the 17 below position 40.
+
+### What the ranking posts have that the others lack
+
+1. Depth: the 8 ranked posts average about 1,000 words and 9 to 11 sections. Five
+   of the 17 low posts had 8 sections and under 900 words, so they were the
+   thinnest pages in the set.
+2. Internal links: the ranked posts have 2 to 5 inbound related links and up to 4
+   inbound body links. Six low posts had 0 body links in and 2 related links in.
+   `flooring-contractor-website-checklist` had only 1 related link in.
+3. Phrase in a heading or first block: several low posts had the target phrase in
+   the title only, not in a section heading or the opening lines.
+4. Query type: `google business profile`, `handyman referrals`, `commercial
+   cleaning contracts`, `flooring contractor website` and `HOA and commercial
+   landscaping contracts` are held by Google help pages, YouTube, marketplaces or
+   national sites. Links and depth will move these slowly.
+
+### Fixes made in `lib/articles.ts` (uncommitted)
+
+One new practical section added to each of the 8 thinnest low posts. Each new
+section carries the target phrase in its heading or first lines, stays before the
+offer, and keeps the 5 FAQs, 3 sources and one CTA. New `dateModified`:
+2026-12-31.
+
+| Post | New section | Words after |
+| --- | --- | --- |
+| /blog/flooring-contractor-website-checklist | What a flooring contractor website should say about the install | 1,071 |
+| /blog/how-to-get-commercial-cleaning-contracts | Proof that wins commercial cleaning contracts from bigger firms | 1,068 |
+| /blog/commercial-landscaping-and-hoa-contracts | Show the board proof behind your HOA and commercial landscaping bid | 1,115 |
+| /blog/landscaping-slow-season-marketing | Use the off-season to get landscaping marketing ready for spring | 1,097 |
+| /blog/how-to-get-cleaning-clients | One referral usually brings two more cleaning clients | 1,151 |
+| /blog/how-to-get-more-flooring-customers | Turn one flooring job into more flooring customers | 1,085 |
+| /blog/house-cleaning-google-business-profile | How to check your house cleaning Google Business Profile from a phone | 1,111 |
+| /blog/landscaping-google-business-profile | Show a landscaping Google Business Profile to the right towns | 1,121 |
+
+Related links added (source to target), mostly from posts on pages 1 to 4:
+
+| From | Added link to |
+| --- | --- |
+| handyman-marketing-for-one-person-business | handyman-google-business-profile |
+| handyman-marketing-ideas | handyman-referrals-and-repeat-work |
+| handyman-website-checklist | handyman-referrals-and-repeat-work |
+| painting-slow-season-marketing | painting-google-business-profile |
+| painting-google-business-profile | how-to-get-more-painting-customers |
+| cleaning-business-website-checklist | how-to-get-cleaning-clients |
+| how-to-get-commercial-cleaning-contracts | house-cleaning-google-business-profile, cleaning-business-marketing-ideas |
+| house-cleaning-google-business-profile | how-to-get-commercial-cleaning-contracts |
+| landscaping-marketing-ideas | landscaping-slow-season-marketing |
+| landscaping-slow-season-marketing | landscaping-google-business-profile |
+| landscaping-google-business-profile | commercial-landscaping-and-hoa-contracts |
+| flooring-contractor-website-checklist | flooring-google-business-profile |
+| flooring-google-business-profile | flooring-contractor-website-checklist |
+| how-to-get-more-flooring-customers | flooring-contractor-website-checklist |
+
+Result: no expanded post has fewer than 3 inbound related links. Body links were
+also added inside the new sections to the next post in the same trade.
+
+### Still open
+
+- Backlinks and domain age: there is no outreach in this repo and none of the
+  pages can win a Google-held query by editing alone.
+- Confirm indexing for the 16 changed posts in Search Console.
+- Re-check pages 1 to 4 in one to two weeks.
+
+### Remaining 5 low posts, same fix, 31 Dec 2026 (uncommitted)
+
+The other 5 expanded posts below page 2 had no new section yet. Each now has one
+new practical section, with the target phrase in its heading or first lines, so
+all 17 low posts carry the same treatment: 9 to 12 sections, 1,000+ words, 3 or
+more inbound related links, `dateModified` 2026-12-31.
+
+| Post | New section | Words after |
+| --- | --- | --- |
+| /blog/handyman-google-business-profile | Check your handyman Google Business Profile once a month | 1,521 |
+| /blog/handyman-referrals-and-repeat-work | A card that makes handyman referrals easy to pass on | 1,291 |
+| /blog/how-to-get-more-painting-customers | How to get more painting customers from each finished job | 1,220 |
+| /blog/cleaning-business-marketing-ideas | The cleaning business marketing ideas that work on the phone | 1,388 |
+| /blog/flooring-contractor-marketing-ideas | The flooring contractor marketing ideas that close the room | 1,246 |
+
+All 17 keep 5 FAQs, 3 safe sources, one offer and the CTA "Book a Free 15-Minute
+Call". Titles stay 46 characters or fewer and descriptions 160 or fewer.

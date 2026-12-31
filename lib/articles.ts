@@ -6357,7 +6357,7 @@ export const articles: Article[] = [
       "The same house has more work in it. Ask for it on the invoice, not in a newsletter.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       {
@@ -6524,6 +6524,7 @@ export const articles: Article[] = [
       "handyman-website-checklist",
       "contractor-website-not-getting-leads",
       "fence-company-marketing-ideas",
+      "handyman-referrals-and-repeat-work",
     ],
   },
   {
@@ -6545,7 +6546,7 @@ export const articles: Article[] = [
       "Photos and reviews are the two parts most handymen leave empty.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       {
@@ -6645,6 +6646,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "check",
+        h2: "Check your handyman Google Business Profile once a month",
+        paras: [
+          "A profile drifts. Hours change, a service is dropped, a photo goes stale, and the listing still says what you did last year. Ten minutes a month keeps it accurate.",
+          "Open the profile on your phone and check four things: the phone number rings you, the hours match this month, the top three services are the jobs you want, and the newest photo is from the past thirty days.",
+          "Then read the reviews and answer every new one in a sentence. A reply that names the job, such as gutter cleaning or door repair, tells the next reader what you do without sounding like an ad.",
+          "If the profile is new, ask five past customers for a review in the first month. The first reviews carry the most weight.",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -6725,7 +6736,7 @@ export const articles: Article[] = [
       "Leave out sliders, stock photos, badges you did not earn and long paragraphs about you.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -6890,6 +6901,7 @@ export const articles: Article[] = [
       "handyman-marketing-for-one-person-business",
       "handyman-marketing-ideas",
       "handyman-google-business-profile",
+      "handyman-referrals-and-repeat-work",
     ],
   },
   {
@@ -6911,7 +6923,7 @@ export const articles: Article[] = [
       "Do not buy leads until the free parts are done.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -7065,6 +7077,7 @@ export const articles: Article[] = [
       "handyman-marketing-ideas",
       "handyman-website-checklist",
       "handyman-referrals-and-repeat-work",
+      "handyman-google-business-profile",
     ],
   },
   {
@@ -7086,7 +7099,7 @@ export const articles: Article[] = [
       "Realtors and small landlords refer the same name again if you answer fast.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -7177,6 +7190,17 @@ export const articles: Article[] = [
           "Week two: add the two invoice lines and one follow-up message a month later.",
           "Month one: five realtor or landlord introductions with one photo and one price.",
           "Month two: review requests on every visit, and the neighbour question at the end of each job.",
+        ],
+      },
+      {
+        id: "card",
+        h2: "A card that makes handyman referrals easy to pass on",
+        paras: [
+          "A happy customer cannot refer you if she has lost your number. Leave something behind on every job: a fridge card with your name, the phone and one line on what you fix.",
+          "Write the line in the words a customer uses: drywall, doors, trim and small repairs. She will read it to a friend on the phone.",
+          "Add a small note on the card: thank you for the referral. Then hand over two cards, one for her and one for a neighbor. Most handyman referrals start at a kitchen table or a mailbox, not online.",
+          "Keep the card simple. No QR code, no long list of services, no price. The card has one job: get your number onto her fridge.",
+          "The rest of the routine is in [handyman marketing ideas](/blog/handyman-marketing-ideas).",
         ],
       },
       {
@@ -7448,7 +7472,7 @@ export const articles: Article[] = [
       "Reviews that name the job and the town carry more weight than a number.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -7588,6 +7612,7 @@ export const articles: Article[] = [
       "painting-contractor-marketing-ideas",
       "google-business-profile-for-contractors",
       "painting-estimate-follow-up",
+      "how-to-get-more-painting-customers",
     ],
   },
   {
@@ -7609,7 +7634,7 @@ export const articles: Article[] = [
       "A follow-up on the estimate is free and most painters skip it.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -7696,6 +7721,17 @@ export const articles: Article[] = [
           "Week two: the interior and exterior pages with photos and a price range.",
           "Month one: a review request on every job and the estimate follow-up on the calendar.",
           "Month two: five realtor or property manager introductions, and the first past-customer message.",
+        ],
+      },
+      {
+        id: "neighbor",
+        h2: "How to get more painting customers from each finished job",
+        paras: [
+          "The cheapest painting lead is the neighbor who watched the crew work for three days. She already knows how you start, how clean you leave the site and how you treat the house.",
+          "So finish the job on purpose. Clean the site, walk the owner through the work, and leave a short note in the mailbox for the next door neighbor with your number and one photo of the room.",
+          "Ask for the next room before you leave the driveway. A hall, a trim job or the garage takes less selling than a new customer, and it fills a slow week.",
+          "Then ask for a review while the job is fresh. A review with the town and the room, such as interior painting in a two-story house, brings painting customers who search the same job in the same area.",
+          "For the full list, see [painting contractor marketing ideas](/blog/painting-contractor-marketing-ideas).",
         ],
       },
       {
@@ -7945,7 +7981,7 @@ export const articles: Article[] = [
       "Do not discount. Sell the jobs that only happen indoors.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -8090,6 +8126,7 @@ export const articles: Article[] = [
       "painting-estimate-follow-up",
       "how-to-get-more-painting-customers",
       "landscaping-slow-season-marketing",
+      "painting-google-business-profile",
     ],
   },
   {
@@ -8111,7 +8148,7 @@ export const articles: Article[] = [
       "Trust is the sale: a team photo, a named owner and a clear check-in process.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       {
@@ -8211,6 +8248,17 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "phone",
+        h2: "The cleaning business marketing ideas that work on the phone",
+        paras: [
+          "A homeowner with a dirty house does not read a website. She calls the first cleaner whose phone a person answers. That single habit wins more jobs than any flyer.",
+          "Answer the phone with the business name and your name, then ask three questions: how many rooms, how often and when. Give a price range before she asks, and offer the first visit date.",
+          "If you miss the call, send a text back within a minute: this is the name, sorry we missed you, we can clean on these days. A quick text turns a missed call into a booked visit more often than a voicemail.",
+          "Track where each new client came from in a notebook. After two months you will know which idea brings the weekly plans and which one only brings one-off cleans.",
+          "The website side is in [cleaning business website checklist](/blog/cleaning-business-website-checklist).",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -8290,7 +8338,7 @@ export const articles: Article[] = [
       "Keep clients by booking the next visit before you leave.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -8363,6 +8411,16 @@ export const articles: Article[] = [
           "A discount that makes the plan unprofitable at the price you wanted.",
           "A site with no price and no area.",
           "Taking a client forty minutes away because the day is empty.",
+        ],
+      },
+      {
+        id: "referral",
+        h2: "One referral usually brings two more cleaning clients",
+        paras: [
+          "Ask for the referral at the right moment: right after you finish a deep clean, when the house looks the way the client wanted. Say one sentence: if a neighbor asks who cleans your home, will you give them my number?",
+          "Leave two cards on the counter with the quote. People do not remember a number on a text, but they hand a card to a neighbor at the mailbox.",
+          "Then make the referral easy to keep: the same day, the same time and the same cleaner every visit. Most new clients in the first year come from one street, and one happy client on that street is worth more than any ad.",
+          "The profile work that makes the name easy to find is in [house cleaning Google Business Profile](/blog/house-cleaning-google-business-profile).",
         ],
       },
       {
@@ -8445,7 +8503,7 @@ export const articles: Article[] = [
       "Ask for the review after the second clean, when the plan is real.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -8517,6 +8575,15 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "questions",
+        h2: "How to check your house cleaning Google Business Profile from a phone",
+        paras: [
+          "Most homeowners see your profile on a phone, so check it there. Open Google Maps in a private window, search your business name, and look at what shows first: the category, the photo, the phone number and the first review.",
+          "Read the profile as a stranger would. If the first photo is a blurry kitchen from a year ago, replace it. If the service list still leaves out move-out cleans, add it. If the hours say open when you do not answer, change them.",
+          "Do this once a month and after any new service. Ask a friend in the same town to search from her phone too, because the profile looks different from a street or two away.",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -8575,6 +8642,7 @@ export const articles: Article[] = [
       "cleaning-business-marketing-ideas",
       "google-business-profile-for-contractors",
       "how-to-get-cleaning-clients",
+      "how-to-get-commercial-cleaning-contracts",
     ],
   },
   {
@@ -8596,7 +8664,7 @@ export const articles: Article[] = [
       "One short booking form with the size of the home and the frequency.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -8747,6 +8815,7 @@ export const articles: Article[] = [
       "cleaning-business-marketing-ideas",
       "house-cleaning-google-business-profile",
       "contractor-website-design-checklist",
+      "how-to-get-cleaning-clients",
     ],
   },
   {
@@ -8768,7 +8837,7 @@ export const articles: Article[] = [
       "Keep the account with a named contact and a monthly check.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -8845,6 +8914,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "proof",
+        h2: "Proof that wins commercial cleaning contracts from bigger firms",
+        paras: [
+          "A property manager who already uses a national cleaner will not switch for a lower price. She switches when the current crew is late, misses a bathroom or sends a new face each week. That is the gap a small company fills.",
+          "Build a folder for the meeting: a reference letter from your best account, a sample schedule, the name of the person who answers at night, and a short list of what your crew does in each room. Show the folder at the walk-through, not after.",
+          "Ask for the building, not the whole portfolio. One office or one clinic is a fair test for both sides, and it turns into three sites when the first one runs clean.",
+          "The first steps for finding those buildings sit in [how to get cleaning clients](/blog/how-to-get-cleaning-clients).",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -8903,6 +8982,7 @@ export const articles: Article[] = [
       "cleaning-business-marketing-ideas",
       "how-to-get-cleaning-clients",
       "cleaning-business-website-checklist",
+      "house-cleaning-google-business-profile",
     ],
   },
   {
@@ -8924,7 +9004,7 @@ export const articles: Article[] = [
       "Offer the plan on the install invoice, when the yard is fresh and the money is spent.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       {
@@ -9082,6 +9162,7 @@ export const articles: Article[] = [
       "how-to-get-landscaping-clients",
       "commercial-landscaping-and-hoa-contracts",
       "fence-company-marketing-ideas",
+      "landscaping-slow-season-marketing",
     ],
   },
   {
@@ -9103,7 +9184,7 @@ export const articles: Article[] = [
       "Ask for the review after the first visit, when the change is visible.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -9175,6 +9256,15 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "local",
+        h2: "Show a landscaping Google Business Profile to the right towns",
+        paras: [
+          "A landscaper who serves six towns is not in one place, and the profile should say so. List each town in the service area, with the ZIP codes if the towns are small. Do not list a town you would not drive to for a full day of work.",
+          "For each town where you have done several jobs, keep one real photo of the finished yard and the town in its caption. A profile with photos from the same street in every town looks local. A profile with photos from five towns looks like a company from the next county.",
+          "Add the landscape services one at a time and match them to your site. A service you do not list on the profile does not show in the map result for it.",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -9233,6 +9323,7 @@ export const articles: Article[] = [
       "landscaping-marketing-ideas",
       "landscaping-slow-season-marketing",
       "how-to-get-landscaping-clients",
+      "commercial-landscaping-and-hoa-contracts",
     ],
   },
   {
@@ -9408,7 +9499,7 @@ export const articles: Article[] = [
       "Keep the contract with one named contact and one monthly report.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -9493,6 +9584,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "proof",
+        h2: "Show the board proof behind your HOA and commercial landscaping bid",
+        paras: [
+          "Boards and property managers vote on paper, not on the walk-through. Give them one page they can read without you in the room: the schedule by month, the crew size, the name of the foreman, the phone number for a complaint, and two photos of work you did on a similar site.",
+          "Price the first year in clear lines: mowing and edging, beds, mulch, pruning, irrigation checks and snow or leaf work. A board can cut one line and keep the rest, which makes your bid easier to accept than one round number.",
+          "Bring the page to the next board meeting and leave a copy. A board that lost your bid this year will call the company that left one behind.",
+          "If the board asks for grounds work outside the bid, price it the same way. A clear extra is easier to sell than a bigger base price.",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -9572,7 +9673,7 @@ export const articles: Article[] = [
       "One message to plan customers in late winter fills the first weeks.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -9658,6 +9759,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "cash",
+        h2: "Use the off-season to get landscaping marketing ready for spring",
+        paras: [
+          "The quiet weeks are the only time you can do the work that the spring rush always pushes back. Fix the site now, while the phone is silent: price notes on each service page, ten new photos from the past season, and your five best reviews written on the home page.",
+          "Then look at the calls from last summer. Write down the jobs you turned down and the weeks you had nothing to do. That list tells you what to sell in the off-season.",
+          "Line up spring booking with one message to past customers in late January. Give a real date for an estimate, and offer the first ten mows before the grass starts.",
+          "The general ideas are in [landscaping marketing ideas](/blog/landscaping-marketing-ideas).",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -9716,6 +9827,7 @@ export const articles: Article[] = [
       "landscaping-marketing-ideas",
       "how-to-get-landscaping-clients",
       "painting-slow-season-marketing",
+      "landscaping-google-business-profile",
     ],
   },
   {
@@ -9737,7 +9849,7 @@ export const articles: Article[] = [
       "The estimate usually dies from silence, so follow up on a schedule.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       {
@@ -9836,6 +9948,17 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "quotes",
+        h2: "The flooring contractor marketing ideas that close the room",
+        paras: [
+          "Flooring is a slow sale, and most quotes sit for weeks while the homeowner compares samples. The installer who follows up first usually wins the room.",
+          "Send a message two days after the quote with one useful thing: a photo of a similar room, the delivery time for the material or a reminder that the price holds for thirty days.",
+          "Then call once a week later. Ask one question: which room are you starting with? The answer tells you if the job is real or still a wish list.",
+          "Keep a simple list of open quotes with the date of the visit and the date of the next call. A list of ten open quotes is worth more than a hundred new visitors to the site.",
+          "The quote itself is covered in [flooring estimate follow up](/blog/flooring-estimate-follow-up).",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -9915,7 +10038,7 @@ export const articles: Article[] = [
       "Ask for the review after the install, when the room is back together.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -10054,6 +10177,7 @@ export const articles: Article[] = [
       "flooring-contractor-marketing-ideas",
       "google-business-profile-for-contractors",
       "how-to-get-more-flooring-customers",
+      "flooring-contractor-website-checklist",
     ],
   },
   {
@@ -10075,7 +10199,7 @@ export const articles: Article[] = [
       "Follow up three times after every estimate.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -10147,6 +10271,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "repeat",
+        h2: "Turn one flooring job into more flooring customers",
+        paras: [
+          "A finished install is the best ad you own. Take photos before, during and after, in the same light. Ask how the floor is holding up after thirty days, then ask for the next job: the hall, the stairs or the rental unit.",
+          "Put the client on a short list for the next two years. A flooring customer often comes back for another room, and the second job costs nothing to win.",
+          "Try the trades: a painter, drywaller or plumber who works in the same homes sees the next floor before you do. Offer a simple thank-you for each job, and keep a card in the van.",
+          "The steps for the quote itself are in [flooring estimate follow up](/blog/flooring-estimate-follow-up).",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -10205,6 +10339,7 @@ export const articles: Article[] = [
       "flooring-contractor-marketing-ideas",
       "flooring-estimate-follow-up",
       "flooring-google-business-profile",
+      "flooring-contractor-website-checklist",
     ],
   },
   {
@@ -10226,7 +10361,7 @@ export const articles: Article[] = [
       "Show the install: who does it, how long, and what happens to the old floor.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 6,
     sections: [
       {
@@ -10319,6 +10454,16 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "plan",
+        h2: "What a flooring contractor website should say about the install",
+        paras: [
+          "The visitor already knows the flooring. What she does not know is how the job works in her house. A flooring contractor website that explains the install answers that before she calls.",
+          "Give the install its own section on every material page: how long the rooms are out of use, who moves the furniture, when the old floor comes up, and what the crew cleans at the end of the day.",
+          "Add the small print that saves an argument: who buys the trim, what happens to a subfloor that is not flat, and when the final payment is due. Written plainly, these lines win calls from people who have been surprised before.",
+          "Once the site is live, use the steps in [flooring estimate follow up](/blog/flooring-estimate-follow-up) to turn quotes into booked jobs.",
+        ],
+      },
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -10377,6 +10522,7 @@ export const articles: Article[] = [
       "flooring-contractor-marketing-ideas",
       "contractor-website-design-checklist",
       "how-to-get-more-flooring-customers",
+      "flooring-google-business-profile",
     ],
   },
   {
