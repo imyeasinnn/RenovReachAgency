@@ -445,3 +445,50 @@ the trade posts that are already on page 1.
    impressions but no clicks (that is a title problem, not a content problem).
 3. Rewrite the title and description of any page with impressions but a click
    rate under 2%.
+
+## Ranking check, 31 Dec 2026 (after FAQ polish deploy)
+
+Keyword-only searches, no brand name. Startpage (Google results) on pages 1 and 2,
+for the target query of all 25 expanded trade posts (7 in round one, 18 in round
+two). Google's own page still blocks this server, so AI Overviews could not be
+checked.
+
+### In the results
+
+| Post | Target query | Position |
+| --- | --- | --- |
+| /blog/painting-slow-season-marketing | painting marketing slow season | #9, page 1 |
+| /blog/handyman-marketing-ideas | handyman marketing ideas | #12, page 2 |
+| /blog/handyman-marketing-for-one-person-business | handyman marketing plan one person | #14, page 2 |
+| /blog/painting-estimate-follow-up | painting estimate follow up | #14, page 2 |
+| /blog/painting-contractor-marketing-ideas | painting contractor marketing ideas | #16, page 2 |
+| /blog/cleaning-business-website-checklist | cleaning business website checklist | #19, page 2 |
+
+`painting estimate follow up` showed no hit on the first read and #14 on a recheck
+a few minutes later. Results move.
+
+### Not on pages 1 or 2 (19 posts)
+
+handyman website, handyman one-person, handyman GBP, handyman referrals, painting
+GBP, more painting customers, pest control seo checklist, cleaning marketing
+ideas, how to get cleaning clients, house cleaning GBP, commercial cleaning
+contracts, landscaping (5), flooring (5). `pest control seo checklist` (#18) and
+`what should a handyman website include` (#21) were on page 2 on 30 Dec and were
+not on pages 1 or 2 in this check.
+
+### Pages 3 and 4 check, 31 Dec 2026
+
+Pages 3 and 4 checked for the 19 expanded posts that were not on pages 1 or 2.
+
+| Post | Target query | Position |
+| --- | --- | --- |
+| /blog/pest-control-seo-checklist | pest control seo checklist | #27, page 3 |
+| /blog/how-to-get-landscaping-clients | how to get landscaping clients | #32, page 4 |
+
+The other 17 were not in positions 21 to 40: handyman website, handyman GBP,
+handyman referrals, painting GBP, more painting customers, cleaning marketing
+ideas, how to get cleaning clients, house cleaning GBP, commercial cleaning
+contracts, 4 more landscaping posts, and all 5 flooring posts.
+
+So of the 25 expanded posts, 6 are on pages 1 or 2, 2 more are on pages 3 or 4,
+and 17 are below position 40 or not shown.
