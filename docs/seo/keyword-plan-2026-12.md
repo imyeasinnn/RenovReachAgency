@@ -625,3 +625,36 @@ how-to-get-more-flooring-customers, flooring-contractor-website-checklist.
 - Not checked: Google AI Overviews (blocked from this VM), real positions
   and clicks in Search Console.
 - Next check: in 1 to 2 weeks, after indexing requests are processed.
+
+## Strengthen /blog/painting-contractor-marketing-ideas, 31 Dec 2026
+
+After the fix round deploy this post fell from #16 to outside positions 1–40.
+Compared with the two painting posts that rank (painting-estimate-follow-up #1,
+painting-slow-season-marketing #3):
+
+| | contractor-marketing-ideas | estimate-follow-up | slow-season |
+| --- | --- | --- | --- |
+| Words | 1,358 | 1,167 | 1,107 |
+| Sections | 11 | 9 | 9 |
+| Out related links | 3 | 3 | 5 |
+| In related links | 4 | 5 | 2 |
+| Target phrase in body or H2 | no (title, H1 and 1 FAQ only) | yes | yes |
+
+The gap was not depth. The exact phrase "painting contractor marketing ideas"
+was only in the title, the H1 and one FAQ. It was not in any paragraph or H2.
+Related links out were 3 against 5 on slow-season.
+
+### Changes made (31 Dec 2026)
+
+- New section before renov-reach: "Painting contractor marketing ideas for the
+  first 30 days" (5 paragraphs, a week-by-week plan, link to
+  painting-estimate-follow-up). The phrase is now in that H2 and twice in the
+  section text.
+- Added the phrase in a sentence at the top of the nine-point list.
+- Added 2 related links out: contractor-review-requests-without-fake-reviews,
+  google-business-profile-for-contractors (now 5 out).
+- `dateModified` 2026-12-31. H1, title and FAQ count kept.
+
+Result: 1,561 words, 12 sections, 5 FAQs, 3 safe sources, 5 related links out,
+4 in, title 35 chars, description 160 chars. Phrase now appears 4 times in the
+body. tsc and build pass. Position not checked after deploy yet.

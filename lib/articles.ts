@@ -7283,7 +7283,7 @@ export const articles: Article[] = [
       "Most painting estimates die from silence, not price. Follow up on a set schedule.",
     ],
     datePublished: "2026-12-26",
-    dateModified: "2026-12-30",
+    dateModified: "2026-12-31",
     readMinutes: 7,
     sections: [
       {
@@ -7300,6 +7300,7 @@ export const articles: Article[] = [
         h2: "The nine-point list",
         paras: [
           "Score your setup against each line.",
+          "These painting contractor marketing ideas work for a crew of one to six. Pick the two lines with the lowest score and fix those first.",
         ],
         bullets: [
           "A profile with painter as the main category and the jobs you want in the services list.",
@@ -7392,6 +7393,18 @@ export const articles: Article[] = [
         ],
       },
       {
+        id: "first-month",
+        h2: "Painting contractor marketing ideas for the first 30 days",
+        paras: [
+          "The best painting contractor marketing ideas are the ones you can start this week without a new tool. Use this 30-day plan to turn a quiet calendar into booked estimates.",
+          "Days 1 to 7: fix the Google profile. Set Painter as the main category, list the jobs you want, add ten before and after photos with the town in the caption, and ask five past customers for a review.",
+          "Days 8 to 14: write two pages, interior and exterior. Each page needs a price range, four photos and one clear call to action. Link both pages from the home page footer.",
+          "Days 15 to 21: make the written estimate and the three follow-up messages. Send the next estimate the same evening, and put the day two, day seven and day twenty-one notes on the calendar.",
+          "Days 22 to 30: call five realtors, two property managers and five past customers. Offer one real date for a winter interior job. Then read [painting estimate follow-up](/blog/painting-estimate-follow-up) and copy the message that fits.",
+        ],
+      },
+
+      {
         id: "renov-reach",
         h2: "How Renov Reach helps",
         paras: [
@@ -7451,6 +7464,8 @@ export const articles: Article[] = [
       "painting-google-business-profile",
       "painting-estimate-follow-up",
       "how-to-get-more-painting-customers",
+      "contractor-review-requests-without-fake-reviews",
+      "google-business-profile-for-contractors",
     ],
   },
   {
