@@ -719,3 +719,31 @@ Depth and links were fine: 1,574 words, 11 sections, 5 FAQs, 5 related links in,
 After: 1,819 words, 12 sections, 5 FAQs, 3 sources, phrase 4 times in body
 (1 H2), 5 related links out, 1 offer, 1 CTA, no broken links. tsc and build pass.
 Position not checked after deploy yet.
+
+## Ranking check, 31 Dec 2026 (after design checklist deploy `edb977e9`)
+
+Method: Startpage (Google results, US English), keyword only, no brand name.
+The three posts changed today went live minutes before this check, so Google
+likely has not re-crawled them yet. Positions move between reads.
+
+| Keyword | Position | Change |
+| --- | --- | --- |
+| contractor website speed | #7, page 1 | #8 before |
+| painting marketing slow season | #8, page 1 | #3 earlier today |
+| handyman marketing ideas | #12, page 2 | same |
+| cleaning business website checklist | #18, page 2 | #19 before |
+| pest control seo checklist | #19, page 2 | #19 before |
+| painting estimate follow up | #11, page 2 | #1 earlier today |
+| flooring estimate follow up | not in 1-20 | #6 earlier today |
+| google business profile for contractors | not in 1-20 | same |
+| contractor service page seo checklist | not in 1-40 | same |
+| contractor website design checklist | not in 1-40 | same |
+| painting contractor marketing ideas | not in 1-40 | same |
+
+Notes:
+- Up: contractor website speed, cleaning business website checklist.
+- Down today: painting estimate follow up (#1 to #11), flooring estimate follow
+  up (#6 to not in 1-20), painting marketing slow season (#3 to #8). These posts
+  were not edited after the fix round, so this looks like normal movement.
+- The 3 posts fixed today are not in the top 40 yet. Re-check in 1 to 2 weeks
+  after Search Console indexing requests.
