@@ -747,3 +747,64 @@ Notes:
   were not edited after the fix round, so this looks like normal movement.
 - The 3 posts fixed today are not in the top 40 yet. Re-check in 1 to 2 weeks
   after Search Console indexing requests.
+
+## Search Console data, 24 hours (shared by user, 1 Jan 2027)
+
+Source: Google Search Console > Performance, 24 hours, Web, United States.
+This is real Google data, unlike the Startpage checks. Clicks are 0 on every
+row. Impressions are small. Average position is the mean over the impressions
+in the window, so a row with 2 impressions can hide one result at #4 and one at
+#15.
+
+| Query | Impressions | Avg position |
+| --- | --- | --- |
+| seo corpus christi | 2 | 6.5 |
+| handyman what to look for | 2 | 9.5 |
+| seo for contractors texas | 2 | 9.5 |
+| landscape marketing ideas san antonio tx | 5 | 11.4 |
+| 200 amp service upgrade indianapolis | 2 | 11.5 |
+| swamp cooler conversion el paso | 6 | 12.8 |
+| contractor seo el paso | 2 | 13.0 |
+| missed call text back for plumbers | 2 | 13.0 |
+| contractor website checklist | 4 | 14.0 |
+| swamp cooler to refrigerated air el paso | 2 | 15.5 |
+| landscaping marketing ideas illinois | 5 | 16.0 |
+| evaporative cooler conversion el paso | 2 | 16.0 |
+| contractor seo indianapolis | 3 | 17.3 |
+| electrician marketing | 3 | 20.7 |
+| cleaning business marketing | 2 | 21.5 |
+| handyman keywords | 2 | 21.5 |
+| missed call text back for roofing companies | 3 | 22.7 |
+| marketing ideas for cleaning business | 2 | 23.5 |
+| marketing for painting contractor | 3 | 25.7 |
+| website performance report for contractors | 2 | 27.0 |
+| seo services for home service contractors | 4 | 29.5 |
+| landscape marketing ideas texas | 3 | 34.0 |
+| lawn care marketing | 7 | 34.4 |
+| pest control profile | 2 | 35.0 |
+| seo for home service contractors | 7 | 36.7 |
+| contractor seo oklahoma city | 2 | 37.5 |
+| google business profile for painters | 4 | 37.8 |
+| electrician marketing ideas | 3 | 38.7 |
+| contractor seo (row cut off) | 2 | 39.5 |
+| google business profile for contractors | 17 | 40.5 |
+| commercial cleaning contracts | 2 | 44.5 |
+| hoa landscaping contract | 2 | 48.5 |
+| kitchen remodeling leads | 4 | 57.0 |
+| google business profile optimization for contractors | 4 | 70.8 |
+
+Read:
+- The site is indexed and shows for real buying searches in several trades and
+  cities. Impressions exist, but no clicks yet.
+- About 131 impressions in 24 hours. That is too small for page 1 to pay yet.
+- The best rows are city and trade searches at positions 6 to 16: "seo corpus
+  christi" (6.5), "handyman what to look for" (9.5), "seo for contractors texas"
+  (9.5), "landscape marketing ideas san antonio tx" (11.4), "200 amp service
+  upgrade indianapolis" (11.5), "swamp cooler conversion el paso" (12.8).
+  These are one to two pages away from top 10 and are the first place to expect
+  clicks.
+- The two biggest impression rows sit deep: "google business profile for
+  contractors" (17, 40.5) and "seo for home service contractors" (7, 36.7).
+  Both match posts that were already fixed or are on the tracking list.
+- Most rows carry 2 to 4 impressions. Do not read order in the table as a
+  trend. Use a 28-day window next time.
