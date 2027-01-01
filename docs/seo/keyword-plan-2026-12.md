@@ -808,3 +808,59 @@ Read:
   Both match posts that were already fixed or are on the tracking list.
 - Most rows carry 2 to 4 impressions. Do not read order in the table as a
   trend. Use a 28-day window next time.
+
+## Full ranking check, 1 Jan 2027 (all tracked keywords)
+
+Method: Startpage (Google results, US English), keyword only, no brand name,
+pages 1 to 4 (positions 1 to 40). Google's own page still blocks this server,
+so AI Overviews were not checked. 46 keywords: the 25 expanded trade posts,
+16 general or trade posts, and 5 queries from the Search Console screenshot.
+
+### In positions 1 to 40 (11)
+
+| Keyword | Position | Page |
+| --- | --- | --- |
+| flooring estimate follow up | #3 | 1 |
+| contractor website design checklist | #5 | 1 |
+| painting estimate follow up | #10 | 1 |
+| contractor website not getting leads | #10 | 1 |
+| handyman marketing plan one person | #11 | 2 |
+| contractor website checklist | #11 | 2 |
+| cleaning business website checklist | #14 | 2 |
+| pest control seo checklist | #16 | 2 |
+| what should a handyman website include | #21 | 3 |
+| pressure washing marketing ideas | #29 | 3 |
+| handyman google business profile | #39 | 4 |
+
+### Not in positions 1 to 40 (35)
+
+Painting: painting marketing slow season, painting contractor marketing ideas,
+painting business google business profile, how to get more painting customers.
+Handyman: handyman marketing ideas, handyman referrals.
+Cleaning: cleaning business marketing ideas, how to get cleaning clients, house
+cleaning google business profile, how to get commercial cleaning contracts.
+Landscaping: landscaping marketing ideas, landscaping google business profile,
+how to get landscaping clients, HOA and commercial landscaping contracts,
+landscaping off season marketing.
+Flooring: flooring contractor marketing ideas, flooring google business profile,
+how to get more flooring customers, flooring contractor website.
+General: contractor website speed, contractor service page seo checklist,
+google business profile for contractors, fence company marketing ideas, pest
+control google business profile, how to get more pest control customers, garage
+door repair marketing ideas, lawn care marketing ideas, hvac marketing ideas,
+electrician marketing ideas, missed call text back, kitchen remodel leads.
+From the GSC screenshot: seo for home service contractors, seo corpus christi,
+handyman what to look for, seo for contractors texas.
+
+### Notes
+
+- Best three: flooring estimate follow up (#3), contractor website design
+  checklist (#5), painting estimate follow up (#10). All three rank for a
+  specific job question, not a broad "marketing ideas" phrase.
+- Contractor website speed was #7 on 31 Dec and is not in 1-40 today. Check
+  again before editing that post; Startpage moves.
+- The broad "marketing ideas" phrases (handyman, cleaning, landscaping,
+  flooring, hvac, electrician, lawn care) are all out of 1-40.
+- GSC shows real Google impressions for some queries that Startpage does not
+  show in 1-40 (seo corpus christi at 6.5, seo for contractors texas at 9.5,
+  handyman what to look for at 9.5). Startpage is a proxy, not Google.
